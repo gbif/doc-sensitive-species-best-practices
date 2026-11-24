@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: sensitive-species-guide\n"
 "POT-Creation-Date: 2026-11-19 11:47+0000\n"
-"PO-Revision-Date: 2026-11-20 22:30\n"
+"PO-Revision-Date: 2026-11-24 14:17\n"
 "Last-Translator: \n"
 "Language-Team: French\n"
 "Language: fr_FR\n"
@@ -1150,69 +1150,69 @@ msgstr "Généralisation"
 #. type: Plain text
 #: 400.en.adoc:24
 msgid "One of the most common requirements for generalizing sensitive biodiversity information is to generalize the spatial locality or <<geographic-coordinates,geographic coordinates>> (https://doi.org/10.15468/doc-gg7h-s853[Chapman and Wieczorek 2020]). Traditionally this has been done in many ways, and there has been little consistency in methodologies and very little documentation as to what has been done in each case. This has considerably reduced the value of the data for analysis, and often users are unaware that the data has even been modified."
-msgstr ""
+msgstr "L'une des exigences les plus courantes pour la généralisation d'informations sensibles sur la biodiversité est la généralisation de la localisation spatiale ou des <<geographic-coordinates,coordonnées géographiques>> (https://doi.org/10.15468/doc-gg7h-s853[Chapman and Wieczorek 2020]). Traditionnellement, cette généralisation s'effectue de diverses manières, avec un manque d'homogénéité des méthodologies et une documentation insuffisante sur les opérations réalisées. Cela réduit considérablement la valeur des données pour l'analyse, et souvent, les utilisateurs ignorent même que les données ont été modifiées."
 
 #. type: Plain text
 #: 400.en.adoc:26
 msgid "<<generalization,Generalization>> (at least in a spatial sense) is usually of one of two types, namely:"
-msgstr ""
+msgstr "<<generalization,Généralisation>> (au moins au sens spatial) est généralement de l'un des deux types suivants :"
 
 #. type: Plain text
 #: 400.en.adoc:28
 msgid "Generalization to a grid (metric or geographic)"
-msgstr ""
+msgstr "Généralisation à une grille (métrique ou géographique)"
 
 #. type: Plain text
 #: 400.en.adoc:29
 msgid "Generalization to a polygon (socio-political region, country, biogeographic region, watershed)"
-msgstr ""
+msgstr "Généralisation à une grille (métrique ou géographique)"
 
 #. type: Plain text
 #: 400.en.adoc:31
 msgid "Many respondents to the survey (https://doi.org/10.35035/vs84-0p13[Chapman 2006^]) argued for the simplicity of generalization to a grid. The reasons given included:"
-msgstr ""
+msgstr "De nombreux participants au sondage (https://doi.org/10.35035/vs84-0p13[Chapman 2006^]) ont plaidé en faveur de la simplicité de la généralisation à une grille. Parmi les raisons invoquées :"
 
 #. type: Plain text
 #: 400.en.adoc:33
 msgid "the simplicity of being able to vary the scale for different categories of sensitivity,"
-msgstr ""
+msgstr "la simplicité de pouvoir faire varier l'échelle pour différentes catégories de sensibilité,"
 
 #. type: Plain text
 #: 400.en.adoc:34
 msgid "the ease of maintenance and training, and"
-msgstr ""
+msgstr "la facilité d'entretien et de formation, et"
 
 #. type: Plain text
 #: 400.en.adoc:35
 msgid "the simplicity of creating suitable documentation."
-msgstr ""
+msgstr "la simplicité de la création d'une documentation appropriée."
 
 #. type: Plain text
 #: 400.en.adoc:37
 msgid "Generalizing to a grid, while protecting the exact locations of sensitive taxa, also provides data in a format that is still useable for a majority of users, especially where a standard grid is used."
-msgstr ""
+msgstr "La généralisation à une grille, tout en protégeant l'emplacement exact des taxons sensibles, fournit également des données dans un format qui reste utilisable par la majorité des utilisateurs, notamment lorsqu'une grille standard est utilisée."
 
 #. type: Block title
 #: 400.en.adoc:39
 #, no-wrap
 msgid "Two generalization methods: a) a geographic grid where all records are referenced to the bottom left-hand (SE) corner; b) a metric grid where all records are referenced to the centroid."
-msgstr ""
+msgstr "Deux méthodes de généralisation : a) une grille géographique où tous les enregistrements sont référencés dans le coin inférieur gauche (SE) ; b) une grille métrique où tous les enregistrements sont référencés au centroïde."
 
 #. type: Target for macro image
 #: 400.en.adoc:40
 #, no-wrap
 msgid "img/web/figure-01.jpg"
-msgstr ""
+msgstr "img/web/figure-01.jpg"
 
 #. type: Plain text
 #: 400.en.adoc:43
 msgid "<<figure-01,Figure 1>> shows two methods that are commonly used to grid data. The first (recommended here) is a geographic grid (e.g. cartographic grids such as those based on geographic coordinates), the second-a metric grid (e.g. Europe Equal Area Grid 2001 – https://epsg.io/19986[EPSG:19986]). How each of these should be handled with respect to determining location and uncertainty, see https://doi.org/10.15468/doc-gg7h-s853[Chapman and Wieczorek (2020)]. We recommend the use of a geographic grid, as discussed below, because of the ease of preparation and documentation, and because biological data being shared via the Darwin Core standard (https://doi.org/10.1371/journal.pone.0029715[Wieczorek et al. 2012]) would need to be converted from a metric grid to a geographic grid before publication, with subsequent loss of precision. However, as noted in https://doi.org/10.15468/doc-gg7h-s853[Chapman and Wieczorek (2020)],"
-msgstr ""
+msgstr "<<figure-01,Figure 1>> montre deux méthodes couramment utilisées pour griller les données. La première (recommandée ici) est une grille géographique (par exemple des grilles cartographiques telles que celles basées sur des coordonnées géographiques), la seconde une grille métrique (par exemple Europe Equal Area Grid 2001 – https://epsg.io/19986[EPSG:19986]). Comment chacun de ces éléments doit être traité en ce qui concerne la détermination de l'emplacement et de l'incertitude, voir https://doi.org/10.15468/doc-gg7h-s853[Chapman et Wieczorek (2020)]. Nous recommandons l'utilisation d'une grille géographique, comme indiqué ci-dessous, en raison de la facilité de préparation et de documentation, et parce que les données biologiques partagées via la norme Darwin Core (https://doi.org/10.1371/journal.pone.0029715[Wieczorek et al. 2012]) devraient être converties d'une grille métrique en une grille géographique avant publication, avec une perte de précision ultérieure. Cependant, comme indiqué dans https://doi.org/10.15468/doc-gg7h-s853[Chapman et Wieczorek (2020)],"
 
 #. type: Plain text
 #: 400.en.adoc:46
 msgid "using the southwest corner as the coordinate for a point-radius georeference is wasteful, since the geographic radial would be from there to the farthest corner, which would be twice as far as it would be if the center of the grid cell was used instead. In any case, the characteristics of the grid should be recorded with the locality information."
-msgstr ""
+msgstr "utiliser le coin sud-ouest comme coordonnée pour un géoréférencement par rayon est inutile, car le rayon géographique s'étendrait de ce point jusqu'au coin le plus éloigné, soit deux fois plus loin que si l'on utilisait le centre de la cellule de la grille. Dans tous les cas, les caractéristiques de la grille doivent être enregistrées avec les informations de localisation."
 
 #. type: Plain text
 #: 400.en.adoc:48
