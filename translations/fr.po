@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: sensitive-species-guide\n"
 "POT-Creation-Date: 2026-11-19 11:47+0000\n"
-"PO-Revision-Date: 2026-11-24 14:17\n"
+"PO-Revision-Date: 2026-11-24 15:59\n"
 "Last-Translator: \n"
 "Language-Team: French\n"
 "Language: fr_FR\n"
@@ -1217,44 +1217,44 @@ msgstr "utiliser le coin sud-ouest comme coordonnée pour un géoréférencement
 #. type: Plain text
 #: 400.en.adoc:48
 msgid "Where data is generalized to a geographic or biogeographic region (a polygon), the data has less usability for many analyses, but was seen by many as a more secure way of ‘hiding’ sensitive data locations. Currently, GBIF.org has only limited ability to incorporate polygon data. There are some parallels with this method with the reporting of census results in many countries where summaries are reported using Statistical Local Areas or census tracts to restrict possible identification of individuals (https://www.abs.gov.au/AUSSTATS/abs@.nsf/bb8db737e2af84b8ca2571780015701e/23d04985e1786824ca25720b0002bb18!OpenDocument[Australian Bureau of Statistics 2006]). A key difference is that with census data results are summarized over many individuals within a region, whereas with biological data we want to hide the location of a single entity within an area. It does de facto produce a summary, but this is not the primary intent. One problem with this method is that there is no guarantee that political (or even biogeographic) boundaries will remain constant over time and this further reduces the value of the data for many purposes. This has already been found to be a problem when comparing census data over time where census districts or tracts have altered. (https://doi.org/10.1080/01615440.2011.563228[Noble et al. 2011])."
-msgstr ""
+msgstr "Lorsque des données sont généralisées à une région géographique ou biogéographique (un polygone), leur utilité pour de nombreuses analyses s'en trouve réduite. Cette méthode était cependant perçue par beaucoup comme un moyen plus sûr de « cacher » les données sensibles. Actuellement, GBIF.org ne permet que partiellement d'intégrer des données polygonales. On observe des similarités avec la publication des résultats de recensement dans de nombreux pays, où les synthèses sont présentées par zones statistiques locales ou secteurs de recensement afin de limiter l'identification des individus (https://www.abs.gov.au/AUSSTATS/abs@.nsf/bb8db737e2af84b8ca2571780015701e/23d04985e1786824ca25720b0002bb18!OpenDocument[Australian Bureau of Statistics 2006]). Une différence majeure réside dans le fait que les données de recensement sont agrégées pour de nombreux individus au sein d'une région, tandis que les données biologiques visent à masquer l'emplacement d'une entité unique dans une zone donnée. Cette méthode produit certes un résumé, mais ce n'est pas son objectif principal. L'un de ses problèmes réside dans l'absence de garantie quant à la constance des frontières politiques (voire biogéographiques) au fil du temps, ce qui réduit d'autant plus la valeur des données pour de nombreuses applications. Ce problème a déjà été constaté lors de la comparaison de données de recensement sur plusieurs années, notamment lorsque les districts ou les secteurs de recensement ont évolué. (https://doi.org/10.1080/01615440.2011.563228[Noble et al. 2011])."
 
 #. type: Plain text
 #: 400.en.adoc:50
 msgid "If georeferences are given for data that is generalized to a biogeographic or political region, the result can be quite misleading – a coastal species, for example, may end up with a georeference that is hundreds of kilometres inland, reducing usefulness for analysis or data cleaning. Making such data available without suitable documentation can lead to quite disastrous results for users. It is often better in some cases to not supply a georeference, but if one is supplied, then documentation should be clear with either a large Uncertainty Radius, or well documented Spatial Fit (see discussion under <<s-spatial-fit,Spatial fit>> below)."
-msgstr ""
+msgstr "Si des géoréférences sont attribuées à des données généralisées à une région biogéographique ou politique, le résultat peut être très trompeur : une espèce côtière, par exemple, pourrait se retrouver géoréférencée à des centaines de kilomètres à l’intérieur des terres, ce qui réduirait considérablement l’utilité des données pour l’analyse ou le nettoyage. La mise à disposition de telles données sans documentation adéquate peut avoir des conséquences désastreuses pour les utilisateurs. Dans certains cas, il est préférable de ne pas fournir de géoréférence ; cependant, si une géoréférence est fournie, la documentation doit être claire, avec soit un rayon d’incertitude important, soit une adéquation spatiale bien documentée (voir la discussion sous <<s-spatial-fit,Ajustement spatial>> ci-dessous)."
 
 #. type: Plain text
 #: 400.en.adoc:52
 msgid "Good practice dictates that whatever you do to generalize the data that you document it so that users of the data know what reliance they can place in it. Note, that when documenting what has been done, it is essential that both the coordinates and the coordinate uncertainty in meters be recorded. How this is best done can be seen in the Georeferencing Quick Reference Guide (https://doi.org/10.35035/e09p-h128[Zermoglio et al. 2020])."
-msgstr ""
+msgstr "Les bonnes pratiques exigent que toute opération de généralisation des données soit documentée, afin que les utilisateurs sachent quel degré de confiance ils peuvent accorder à ces données. Il est essentiel, lors de cette documentation, d’indiquer à la fois les coordonnées et l’incertitude associée à ces coordonnées (exprimée en mètres). Le Guide de référence rapide sur le géoréférencement (https://doi.org/10.35035/e09p-h128[Zermoglio et al. 2020]) illustre la meilleure façon de procéder."
 
 #. type: Plain text
 #: 400.en.adoc:54
 msgid "I recommend that data providers who are generalizing their data do so using a standard methodology (see below), and to document this accordingly. As most biodiversity data is currently made available using <<decimal-degrees,decimal degrees>> (https://doi.org/10.15468/doc-gg7h-s853[Chapman and Wieczorek 2020]), the recommended method means that protocols such as Darwin Core (https://doi.org/10.1371/journal.pone.0029715[Wieczorek et al. 2012]) do not need modification, other than to allow for suitable metadata documentation."
-msgstr ""
+msgstr "Je recommande aux fournisseurs de données qui généralisent leurs données de le faire en utilisant une méthodologie normalisée (voir ci-dessous) et de documenter cette démarche en conséquence. Comme la majeure partie des données sur la biodiversité est actuellement diffusée en <<decimal-degrees,degrés décimaux>> (https://doi.org/10.15468/doc-gg7h-s853[Chapman et Wieczorek 2020]), la méthode recommandée permet d’utiliser des protocoles tels que Darwin Core (https://doi.org/10.1371/journal.pone.0029715[Wieczorek et al. 2012]) sans qu’aucune modification ne soit nécessaire, si ce n’est pour permettre une documentation appropriée des métadonnées."
 
 #. type: Plain text
 #: 400.en.adoc:56
 msgid "The method recommended below allows for several levels of <<generalization>> that conform to Categories 1–4 described in <<table-01,Table 1>>."
-msgstr ""
+msgstr "La méthode recommandée ci-dessous permet plusieurs niveaux de <<generalization,généralisation>> qui correspondent aux catégories 1 à 4 décrites dans le <<table-01,Tableau 1>>."
 
 #. type: Plain text
 #: 400.en.adoc:58
 msgid "The recommended method for <<generalization>> is:"
-msgstr ""
+msgstr "La méthode recommandée pour la <<generalization,généralisation>> est :"
 
 #. type: Named 'caption' AttributeList argument for style 'caption'
 #: 400.en.adoc:60
 #, no-wrap
 msgid "Table 7. "
-msgstr ""
+msgstr "Tableau 7. "
 
 #. type: Block title
 #: 400.en.adoc:61
 #, no-wrap
 msgid "Method of generalizing geographic coordinates."
-msgstr ""
+msgstr "Méthode de généralisation des coordonnées géographiques."
 
 #. type: Table
 #: 400.en.adoc:69
@@ -1265,7 +1265,12 @@ msgid "| Category | Sensitivity | Georeference\n"
 "| *Category 3* | Medium | Geographic coordinates rounded to 0.01 degree\n"
 "| *Category 4* | Low | Geographic coordinates rounded to 0.001 degree\n"
 "| *Not sensitive* | Not sensitive | Geographic coordinates unrestricted\n"
-msgstr ""
+msgstr "| Catégorie | Sensibilité | Géoréférencement\n"
+"| *Catégorie 1* | Extrême | Coordonnées géographiques non divulguées; les données peuvent être diffusées par bassin versant, biorégion ou comté, arrondies au degré près (1), etc. \n"
+"| *Catégorie 2* | Élevée | Coordonnées géographiques arrondies au 0,1 degré près\n"
+"| *Catégorie 3* | Moyenne | Coordonnées géographiques arrondies au 0,01 degré près\n"
+"| *Catégorie 4* | Faible | Coordonnées géographiques arrondies au 0,001 degré près\n"
+"| *Non sensible* | Non sensible | Coordonnées géographiques sans restriction"
 
 #. type: Plain text
 #: 400.en.adoc:72
@@ -1276,43 +1281,43 @@ msgstr "L’Institut national sud-africain de la biodiversité, en appliquant en
 #: 400.en.adoc:73
 #, no-wrap
 msgid "Documentation"
-msgstr ""
+msgstr "Documentation"
 
 #. type: Plain text
 #: 400.en.adoc:76
 msgid "It is important to document the method and level of <<generalization>> so that users are aware of what has been done to the data, and what reliability they may be able to place in the data.  Currently, neither https://www.tdwg.org/standards/dwc/[Darwin Core] nor the https://www.tdwg.org/standards/abcd/[ABCD] protocols provide fields for the recommended metadata.  It has been proposed that these protocols be modified to accept such metadata (see <<afterword,Afterword>>), but in the meantime, it is recommended that the information be recorded using existing https://dwc.tdwg.org/terms/[Darwin Core terms] at the record-level (e.g., https://dwc.tdwg.org/terms/#dwc:informationWithheld[dwc:informationWithheld], https://dwc.tdwg.org/terms/#dwc:dataGeneralizations[dwc:dataGeneralizations] or any of the 'Remarks' fields)."
-msgstr ""
+msgstr "Il est important de documenter la méthode et le niveau de <<generalization,généralisation>> afin que les utilisateurs sachent quelles opérations ont été effectuées sur les données et quel degré de fiabilité ils peuvent leur accorder. À l’heure actuelle, ni le protocole https://www.tdwg.org/standards/dwc/[Darwin Core] ni le protocole https://www.tdwg.org/standards/abcd/[ABCD] ne prévoient de champs pour les métadonnées recommandées. Il a été proposé de modifier ces protocoles pour permettre l’intégration de telles métadonnées (voir <<afterword,Postface>>) ; toutefois, en attendant, il est recommandé d’inscrire cette information en utilisant les https://dwc.tdwg.org/terms/[termes Darwin Core] existants au niveau de l’enregistrement (p. ex. https://dwc.tdwg.org/terms/#dwc:informationWithheld[dwc:informationWithheld], https://dwc.tdwg.org/terms/#dwc:dataGeneralizations[dwc:dataGeneralizations] ou l’un des champs de type « remarques »)."
 
 #. type: Plain text
 #: 400.en.adoc:78
 msgid "As far as the <<generalization>> of georeferencing data is concerned it is important to record that the data has been generalized using a ‘decimal geographic grid’ and record both:"
-msgstr ""
+msgstr "En ce qui a trait à la <<generalization,généralisation>> des données géoréférencées, il est important d’indiquer que les données ont été généralisées au moyen d’une « grille géographique décimale » et de préciser les éléments suivants :"
 
 #. type: Plain text
 #: 400.en.adoc:80
 msgid "Precision of the data provided (e.g. 0.1 degree; 0.001 degree, etc.)"
-msgstr ""
+msgstr "Précision des données fournies (p. ex. 0,1 degré; 0,001 degré, etc.)"
 
 #. type: Plain text
 #: 400.en.adoc:81
 msgid "Precision of the data stored or held (e.g. 0.0001 degree, 0.1 minute, 1 second, 100m square, etc.)"
-msgstr ""
+msgstr "Précision des données stockées ou conservées (p. ex. 0,0001 degré, 0,1 minute, 1 seconde, carré de 100 m, etc.)"
 
 #. type: Plain text
 #: 400.en.adoc:83
 msgid "The recommendations for metadata for inclusion in the https://dwc.tdwg.org/terms/#location[Darwin Core Location Class] (TDWG 2018) are set out in the <<Afterword>>. Once they (or similar) have been adopted, then it is recommended that the appropriate fields be recorded and distributed with the data."
-msgstr ""
+msgstr "Les recommandations relatives aux métadonnées à inclure dans la classe https://dwc.tdwg.org/terms/#location[Location du Darwin Core] (TDWG 2018) sont présentées dans la <<afterword,Postface>>. Une fois ces recommandations (ou des recommandations similaires) adoptées, il est conseillé de saisir les champs pertinents et de les diffuser conjointement avec les données."
 
 #. type: Title ===
 #: 400.en.adoc:84
 #, no-wrap
 msgid "Duplicates and GUIDS"
-msgstr ""
+msgstr "Doublons et GUIDS"
 
 #. type: Plain text
 #: 400.en.adoc:87
 msgid "With plants, especially, and with other taxa (like insects), collectors often gather multiple specimens (duplicates or parts of sets)—usually on the order of four to six, though examples of more than 80 have been cited (Paul Morris 2007, personal communication, April)—with these duplicates or parts of sets often sent to many institutions around the world. One problem that arises is originating institutions may lose control of what happens to the information (including locality information) distributed to collections from those secondary institutions – remembering that the duplicates may have been distributed prior to the taxon being identified as sensitive."
-msgstr ""
+msgstr "Dans le cas des plantes, notamment, ainsi que d’autres taxons (comme les insectes), les collecteurs rassemblent souvent plusieurs spécimens (des doubles ou des éléments d’une même série) — généralement de quatre à six, bien que des cas impliquant plus de 80 spécimens aient été signalés (Paul Morris, communication personnelle, avril 2007). Ces doubles ou éléments de série sont souvent distribués auprès de nombreuses institutions à travers le monde. Un problème survient alors : les institutions d’origine risquent de perdre le contrôle sur le devenir des renseignements (y compris les données sur la localité) transmis aux collections de ces institutions secondaires. Il faut garder à l’esprit que ces doubles peuvent avoir été distribués avant même que le taxon ne soit classé comme sensible."
 
 #. type: Plain text
 #: 400.en.adoc:89
