@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: sensitive-species-guide\n"
 "POT-Creation-Date: 2026-11-19 11:47+0000\n"
-"PO-Revision-Date: 2026-12-03 02:51\n"
+"PO-Revision-Date: 2026-12-03 04:33\n"
 "Last-Translator: \n"
 "Language-Team: French\n"
 "Language: fr_FR\n"
@@ -1563,89 +1563,89 @@ msgstr "minimiser les préjudices en restreignant explicitement l’accès à ce
 #. type: Plain text
 #: 700.en.adoc:25
 msgid "assisting State and federal authorities with their obligations under Freedom of Information"
-msgstr ""
+msgstr "aider les autorités étatiques et fédérales à s’acquitter de leurs obligations en matière d’accès à l’information"
 
 #. type: Plain text
 #: 700.en.adoc:26
 msgid "assisting State and federal authorities with Australia’s international trade obligations"
-msgstr ""
+msgstr "aider les autorités des États et les autorités fédérales à l’égard des obligations de l’Australie en matière de commerce international"
 
 #. type: Plain text
 #: 700.en.adoc:27
 msgid "assisting with the sharing of data held in trust by a custodian, where there is an agreement or expectation that this data will not be misused"
-msgstr ""
+msgstr "contribuer au partage de données détenues en fiducie par un dépositaire, lorsqu’il existe une entente ou une attente selon laquelle ces données ne feront pas l’objet d’une utilisation abusive"
 
 #. type: Plain text
 #: 700.en.adoc:28
 msgid "respect for the differences of approach to sensitive data in jurisdictions across Australia"
-msgstr ""
+msgstr "respect des différences d'approche à l'égard des données sensibles dans les juridictions de l'Australie"
 
 #. type: Plain text
 #: 700.en.adoc:29
 msgid "respect for privacy and restrictions to personal information"
-msgstr ""
+msgstr "respect de la vie privée et restrictions relatives aux renseignements personnels"
 
 #. type: Plain text
 #: 700.en.adoc:31
 msgid "Unfortunately, to date, each Australian State has different individual policies on what taxa are regarded as sensitive, and on how data on sensitive taxa are shared. Discussion on the development of a national list of sensitive taxa is ongoing, but agreement on a consistent policy for sharing that data still seems to be some way off."
-msgstr ""
+msgstr "Malheureusement, à ce jour, chaque État australien applique des politiques distinctes quant aux taxons considérés comme sensibles et aux modalités de partage des données les concernant. Des discussions sont en cours en vue d’établir une liste nationale de taxons sensibles; toutefois, l’élaboration d’une politique uniforme pour le partage de ces données semble encore loin d’être concrétisée."
 
 #. type: Plain text
 #: 700.en.adoc:33
 msgid "The *Australian Department of the Environment* (https://www.environment.gov.au/system/files/resources/246e674a-feb1-4399-a678-be9f4b6a6800/files/sensitive-ecological-data-access-mgt-policy.pdf[Australian Government 2016^]) have adopted the levels of generalization as set out in this document and the policy document provides a number of well worked examples. The policy includes some additional guiding principles including:"
-msgstr ""
+msgstr "Le ministère de l’Environnement de l’Australie (https://www.environment.gov.au/system/files/resources/246e674a-feb1-4399-a678-be9f4b6a6800/files/sensitive-ecological-data-access-mgt-policy.pdf[Gouvernement australien 2016^]) a adopté les niveaux de généralisation présentés dans le présent document; le document de politique fournit par ailleurs plusieurs exemples détaillés. La politique énonce des principes directeurs supplémentaires, notamment :"
 
 #. type: Plain text
 #: 700.en.adoc:35
 #, no-wrap
 msgid "*Be accountable*: The decision to restrict access to data needs to be justifiable, consistent and repeatable and abide by relevant legislation, regulations or policy. \n"
-msgstr ""
+msgstr "*Assumer ses responsabilités* : La décision de restreindre l’accès aux données doit être justifiable, cohérente et reproductible, et se conformer aux lois, règlements ou politiques pertinents.\n"
 
 #. type: Plain text
 #: 700.en.adoc:36
 #, no-wrap
 msgid "*Decisions made closest to source*: The data custodian should have responsibility for determining whether ecological data should be classified as sensitive. \n"
-msgstr ""
+msgstr "*Décisions prises au plus près de la source* : Le responsable des données devrait être chargé de déterminer si les données écologiques doivent être classées comme sensibles.\n"
 
 #. type: Plain text
 #: 700.en.adoc:37
 #, no-wrap
 msgid "*Retain the original data*: Data custodians must retain an unaltered original version of the ecological data and safeguard this original version.\n"
-msgstr ""
+msgstr "*Conserver les données originales* : Les responsables des données doivent conserver une version originale inaltérée des données écologiques et protéger cette version originale.\n"
 
 #. type: Plain text
 #: 700.en.adoc:38
 #, no-wrap
 msgid "*Transparency*: Documentation should be linked to the data and must be available to all users of the data. Documentation ensures potential data users understand what data exists, why it was classed as sensitive and how it has been altered or protected. \n"
-msgstr ""
+msgstr "*Transparence* : La documentation doit être liée aux données et être accessible à tous les utilisateurs de celles-ci. Elle permet aux utilisateurs potentiels de comprendre quelles données existent, pourquoi elles ont été classées comme sensibles et comment elles ont été modifiées ou protégées.\n"
 
 #. type: Plain text
 #: 700.en.adoc:39
 #, no-wrap
 msgid "*Respect dataset restrictions*: Data custodians should not release data that has not been processed in accordance with this policy\n"
-msgstr ""
+msgstr "*Respecter les restrictions relatives aux ensembles de données* : Les responsables des données ne doivent pas diffuser de données qui n’ont pas été traitées conformément à la présente politique\n"
 
 #. type: Plain text
 #: 700.en.adoc:40
 #, no-wrap
 msgid "*Review over time*: Data custodians should do regular reviews (every 2–5 years) on datasets to determine if their context has changed. What is currently considered sensitive data may not be sensitive in the future.\n"
-msgstr ""
+msgstr "*Examen périodique* : Les responsables des données devraient effectuer des examens réguliers (tous les 2 à 5 ans) des ensembles de données afin de déterminer si leur contexte a évolué. Des données actuellement considérées comme sensibles pourraient ne plus l’être à l’avenir.\n"
 
 #. type: Plain text
 #: 700.en.adoc:42
 msgid "One principle that is emphasized by the policy is that if data on the identified sensitivities (e.g. location) is already publicly available, then it is unlikely that data can be considered sensitive."
-msgstr ""
+msgstr "Un principe mis en avant par la politique est que, si des données relatives aux sensibilités relevées (p. ex. l’emplacement) sont déjà accessibles au public, il est peu probable que ces données puissent être considérées comme sensibles."
 
 #. type: Plain text
 #: 700.en.adoc:44
 msgid "The *New South Wales Office of Environment and Heritage* (https://www.environment.nsw.gov.au/resources/nature/SensitiveSpeciesPolicyDEC09.pdf[DECCW 2007^], https://www.environment.nsw.gov.au/topics/animals-and-plants/wildlife-management/wildlife-policies-and-guidelines/sensitive-species-data[OEH 2019a^]) notes that “some threatened species are very sensitive to disturbance and exploitation. Information about the location of these species is considered ‘sensitive’ and OEH will not provide it to third parties, with some limited exceptions. Precise locational information about sensitive species is exempt from freedom of information requests.” Their sensitive data policy has three categorized levels:"
-msgstr ""
+msgstr "Le *New South Wales Office of Environment and Heritage* (https://www.environment.nsw.gov.au/resources/nature/SensitiveSpeciesPolicyDEC09.pdf[DECCW 2007^], https://www.environment.nsw.gov.au/topics/animals-and-plants/wildlife-management/wildlife-policies-and-guidelines/sensitive-species-data[OEH 2019a^]) souligne que « certaines espèces menacées sont très sensibles aux perturbations et à l’exploitation. Les renseignements concernant l’emplacement de ces espèces sont considérés comme « sensibles » et l’OEH ne les communique pas à des tiers, sauf dans des cas très limités. Les données précises sur la localisation des espèces sensibles sont soustraites aux demandes d’accès à l’information. » Sa politique relative aux données sensibles prévoit trois niveaux de classification :"
 
 #. type: delimited block _
 #: 700.en.adoc:48
 #, no-wrap
 msgid "*Category 1*: Species of high biological significance, for which no records will be provided at all. The reason for non-disclosure is that the species is highly threatened by exploitation/disease or other identifiable threats, and even general locality information may threaten the taxon. The famed Wollemi pine falls into this category.\n"
-msgstr ""
+msgstr "*Catégorie 1* : Espèces d’une grande importance biologique pour lesquelles aucune donnée ne sera communiquée. Cette non-divulgation se justifie par le fait que ces espèces sont gravement menacées par l’exploitation, la maladie ou d’autres menaces identifiables; même des renseignements généraux sur leur localisation pourraient mettre le taxon en péril. Le célèbre pin de Wollemi figure dans cette catégorie.\n"
 
 #. type: delimited block _
 #: 700.en.adoc:51
@@ -1907,25 +1907,25 @@ msgstr ""
 #: afterword.en.adoc:47 afterword.en.adoc:57
 #, no-wrap
 msgid "0 = 1 degree +\n"
-msgstr ""
+msgstr "0 = 1 degré +\n"
 
 #. type: Table
 #: afterword.en.adoc:48 afterword.en.adoc:58
 #, no-wrap
 msgid "1 = 0.1 degree +\n"
-msgstr ""
+msgstr "1 = 0,1 degré +\n"
 
 #. type: Table
 #: afterword.en.adoc:49 afterword.en.adoc:59
 #, no-wrap
 msgid "2 = 0.01 degree +\n"
-msgstr ""
+msgstr "2 = 0,01 degré +\n"
 
 #. type: Table
 #: afterword.en.adoc:50 afterword.en.adoc:60
 #, no-wrap
 msgid "3 = 0.001 degree +\n"
-msgstr ""
+msgstr "3 = 0,001 degré +\n"
 
 #. type: Table
 #: afterword.en.adoc:56
