@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: sensitive-species-guide\n"
 "POT-Creation-Date: 2026-11-19 11:47+0000\n"
-"PO-Revision-Date: 2026-12-01 01:21\n"
+"PO-Revision-Date: 2026-12-03 02:51\n"
 "Last-Translator: \n"
 "Language-Team: French\n"
 "Language: fr_FR\n"
@@ -1478,87 +1478,87 @@ msgstr "Lors de l’atelier d’experts, il a été indiqué que les enjeux tech
 #. type: Plain text
 #: 600.en.adoc:10
 msgid "The main issue is in determining who the authorized users should be and how to determine who are bona fide users and who are not. This is a difficult issue and one that will need to be explored over time. It is not something that can be recommended in this best practices document; however the earlier report (https://doi.org/10.35035/rajc-t668[Chapman 2007^]) did make a number of recommendations on how this issue may be further explored."
-msgstr ""
+msgstr "La question principale consiste à déterminer qui devraient être les utilisateurs autorisés, ainsi que la façon de distinguer les utilisateurs légitimes de ceux qui ne le sont pas. Il s’agit d’une question complexe qui devra être approfondie au fil du temps. Bien qu’elle ne puisse faire l’objet d’une recommandation dans le présent document sur les pratiques exemplaires, le rapport précédent (https://doi.org/10.35035/rajc-t668[Chapman 2007^]) formulait toutefois plusieurs recommandations sur la manière d’approfondir cette question."
 
 #. type: Title ==
 #: 700.en.adoc:1
 #, no-wrap
 msgid "Implementations"
-msgstr ""
+msgstr "Mises en œuvre"
 
 #. type: Plain text
 #: 700.en.adoc:4
 msgid "Since the publication of the _Guide_ (https://doi.org/10.15468/doc-b02j-gt10[Chapman and Grafton 2008^]), several countries, state and local jurisdictions have developed their own sensitive taxa data policies. Jurisdictions often have individual circumstances (legal, ethical, practical, etc.) that may dictate the way their own policies need to be implemented. In developing your own policies, in addition to relying on this document, you may wish to look at those jurisdictional policies. I would caution, however, in diverting too far away from the criteria and principles laid out in this document, due to the complications that may arise in sharing data, especially through aggregating and publishing initiatives such as GBIF. The main purpose of this document is to encourage the adoption and use of standardized methodologies. Most of the jurisdictional documents will, of necessity, go further than this document which is only based around generalization. This document does not go into other aspects such as the privacy of individuals, licensing, etc. Any derived works should be made publicly accessible and clearly lay out the policies with respect to the publication and sharing of data. Where policies differ to those documented here, those differences should be noted along with explanations as to the reasons for differing."
-msgstr ""
+msgstr "Depuis la publication du _Guide_ (https://doi.org/10.15468/doc-b02j-gt10[Chapman et Grafton 2008^]), plusieurs pays, États et administrations locales ont élaboré leurs propres politiques concernant les données sur les taxons sensibles. Ces administrations font souvent face à des situations particulières (d’ordre juridique, éthique, pratique, etc.) qui peuvent dicter la manière dont leurs politiques doivent être mises en œuvre. Lorsque vous élaborerez vos propres politiques, vous pourriez, en plus de vous appuyer sur le présent document, examiner celles adoptées par ces administrations. Je vous conseille toutefois de faire preuve de prudence si vous vous éloignez trop des critères et des principes énoncés ici, car cela pourrait entraîner des complications lors du partage des données, notamment dans le cadre d’initiatives d’agrégation et de publication telles que le GBIF. L’objectif principal de ce document est d’encourager l’adoption et l’utilisation de méthodologies normalisées. La plupart des politiques adoptées par les administrations vont, par nécessité, plus loin que le présent document, qui repose essentiellement sur une approche de généralisation. Ce document n’aborde pas d’autres aspects, comme la protection des renseignements personnels ou les questions de licences. Toute œuvre dérivée devrait être rendue accessible au public et exposer clairement les politiques en matière de publication et de partage des données. Lorsque des politiques diffèrent de celles présentées ici, ces divergences doivent être signalées, accompagnées d’une explication des raisons qui les justifient."
 
 #. type: Plain text
 #: 700.en.adoc:6
 msgid "The *South African National Biodiversity Institute* (SANBI) has listed four types of data on sensitive taxa that may need to be restricted (http://biodiversityadvisor.sanbi.org/wp-content/uploads/2012/09/SANBI-Biodiversity-Information-Policy-Series-Digital-Access-to-Sensitive-Taxon.pdf[SANBI 2010]):"
-msgstr ""
+msgstr "Le *South African National Biodiversity Institute* (SANBI) a répertorié quatre types de données concernant des taxons sensibles dont l’accès pourrait devoir être restreint (http://biodiversityadvisor.sanbi.org/wp-content/uploads/2012/09/SANBI-Biodiversity-Information-Policy-Series-Digital-Access-to-Sensitive-Taxon.pdf[SANBI 2010]) :"
 
 #. type: Plain text
 #: 700.en.adoc:8
 #, no-wrap
 msgid "*Data on population sizes* or numbers of a sensitive taxon or its populations that might influence the rarity value or commercial value of the taxon;\n"
-msgstr ""
+msgstr "*Données sur la taille des populations* ou les effectifs d’un taxon sensible, ou de ses populations, susceptibles d’influer sur la valeur liée à la rareté ou la valeur commerciale du taxon;\n"
 
 #. type: Plain text
 #: 700.en.adoc:9
 #, no-wrap
 msgid "*Data about the habitat and ecosystem* of a sensitive taxon that may allow the locality of the taxon to be inferred;\n"
-msgstr ""
+msgstr "*Données sur l’habitat et l’écosystème* d’un taxon sensible, susceptibles de permettre de déduire la localité de ce taxon;\n"
 
 #. type: Plain text
 #: 700.en.adoc:10
 #, no-wrap
 msgid "*Geo-referenced data* about a sensitive taxon (including precise locational data, descriptions of locations and/or localities and point locality coordinates) that may allow populations to be located; \n"
-msgstr ""
+msgstr "*Données géoréférencées* concernant un taxon sensible (y compris des données de localisation précises, des descriptions de lieux et/ou de localités, ainsi que des coordonnées géographiques ponctuelles) qui pourraient permettre de localiser des populations;\n"
 
 #. type: Plain text
 #: 700.en.adoc:11
 #, no-wrap
 msgid "*Records of specimens* in collections or observation records (including the name of the collector, the collector specimen number, taxon identity, the locality description, coordinates more precise than a quarter-degree-square, population size, date of collection, collector of the specimen, and any habitat information associated with the specimen), that with analysis may allow a population to be located. The record may refer to a single specimen, or a sample, which includes several or many specimens with identical collecting details. All specimen/observation records for a sensitive taxon, no matter when collected, would be equally restricted. \n"
-msgstr ""
+msgstr "Les *données sur les spécimens conservés* dans des collections ou les données d’observation (incluant le nom du collecteur, le numéro de spécimen attribué par celui-ci, l’identité du taxon, la description de la localité, des coordonnées plus précises qu’un carré d’un quart de degré, la taille de la population, la date de collecte, le nom du collecteur et toute information sur l’habitat associée au spécimen) qui, après analyse, pourraient permettre de localiser une population. Ces données peuvent se rapporter à un spécimen unique ou à un échantillon composé de plusieurs spécimens ayant fait l’objet de conditions de collecte identiques. Toutes les données sur les spécimens ou les observations concernant un taxon sensible, quelle que soit la date de collecte, seraient assujetties aux mêmes restrictions. \n"
 
 #. type: Plain text
 #: 700.en.adoc:13
 msgid "SANBI have not adopted the categorizations recommended here, adopting just the one level of generalization at what they call QDS (Quarter Degree Square) or about 25 km by 25 km (see discussion in http://biodiversityadvisor.sanbi.org/wp-content/uploads/2017/06/20160819-NSSL-Workshop-Report.pdf[SANBI 2016^])."
-msgstr ""
+msgstr "Le SANBI n’a pas adopté les catégorisations recommandées ici; il a retenu un seul niveau de généralisation, soit ce qu’il appelle le « QDS » (*Quarter Degree Square*), correspondant à une superficie d’environ 25 km sur 25 km (voir la discussion dans http://biodiversityadvisor.sanbi.org/wp-content/uploads/2017/06/20160819-NSSL-Workshop-Report.pdf[SANBI 2016^])."
 
 #. type: Plain text
 #: 700.en.adoc:15
 msgid "The *Atlas of Living Australia* (ALA) has developed a policy that places sensitive taxa into three categories (https://support.ala.org.au/support/solutions/articles/6000195500-what-is-sensitive-data-[ALA 2018a^]):"
-msgstr ""
+msgstr "L’*Atlas of Living Australia* (ALA) a élaboré une politique qui classe les taxons sensibles en trois catégories (https://support.ala.org.au/support/solutions/articles/6000195500-what-is-sensitive-data-[ALA 2018a^]) :"
 
 #. type: Plain text
 #: 700.en.adoc:17
 msgid "conservation, e.g. the locations of threatened species"
-msgstr ""
+msgstr "conservation, p. ex. l’emplacement des espèces menacées"
 
 #. type: Plain text
 #: 700.en.adoc:18
 msgid "biosecurity, e.g. unverified sightings of pests not previously recorded in Australia"
-msgstr ""
+msgstr "biosécurité, p. ex. signalements non vérifiés de ravageurs jamais observés auparavant en Australie"
 
 #. type: Plain text
 #: 700.en.adoc:19
 msgid "privacy, e.g. specimens collected on private property, collectors names, etc."
-msgstr ""
+msgstr "confidentialité, p. ex. spécimens recueillis sur une propriété privée, noms des collecteurs, etc."
 
 #. type: Plain text
 #: 700.en.adoc:21
 msgid "This policy is based on a set of guiding principles (https://www.ala.org.au/wp-content/uploads/2010/07/ALA-sensitive-data-report-and-proposed-policy-v1.1.pdf[Tann and Flemons 2009^]):"
-msgstr ""
+msgstr "Cette politique repose sur un ensemble de principes directeurs (https://www.ala.org.au/wp-content/uploads/2010/07/ALA-sensitive-data-report-and-proposed-policy-v1.1.pdf[Tann et Flemons 2009^]) :"
 
 #. type: Plain text
 #: 700.en.adoc:23
 msgid "making scientific data readily accessible"
-msgstr ""
+msgstr "rendre les données scientifiques facilement accessibles"
 
 #. type: Plain text
 #: 700.en.adoc:24
 msgid "minimizing harm by explicitly restricting access to selected sensitive information"
-msgstr ""
+msgstr "minimiser les préjudices en restreignant explicitement l’accès à certains renseignements sensibles"
 
 #. type: Plain text
 #: 700.en.adoc:25
