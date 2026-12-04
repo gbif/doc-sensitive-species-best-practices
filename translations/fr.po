@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: sensitive-species-guide\n"
 "POT-Creation-Date: 2026-11-19 11:47+0000\n"
-"PO-Revision-Date: 2026-12-04 04:00\n"
+"PO-Revision-Date: 2026-12-04 12:36\n"
 "Last-Translator: \n"
 "Language-Team: French\n"
 "Language: fr_FR\n"
@@ -1983,7 +1983,7 @@ msgstr ""
 #. type: Plain text
 #: glossary.en.adoc:7
 msgid "refers to the process of determining which individuals can be afforded different access rights for authentication and data access."
-msgstr ""
+msgstr "désigne le processus consistant à déterminer quels individus peuvent se voir accorder des droits d’accès différenciés pour l’authentification et l’accès aux données."
 
 #. type: Labeled list
 #: glossary.en.adoc:7
@@ -1994,7 +1994,7 @@ msgstr ""
 #. type: Plain text
 #: glossary.en.adoc:8
 msgid "degrees expressed as a single real number (e.g. −22.343456). Note that latitudes south of the equator are negative, as are longitudes west of the prime meridian to −180 degrees."
-msgstr ""
+msgstr "degrés exprimés sous la forme d’un nombre réel unique (p. ex. −22,343456). Notez que les latitudes situées au sud de l’équateur sont négatives, tout comme les longitudes situées à l’ouest du méridien d’origine, jusqu’à −180 degrés."
 
 #. type: Labeled list
 #: glossary.en.adoc:8
@@ -2005,7 +2005,7 @@ msgstr ""
 #. type: Plain text
 #: glossary.en.adoc:9
 msgid "refers here to any modifications carried out to source data to conceal sensitive content, typically by reducing the precision of the data (such as reporting at the level of a watershed, grid or county, citing just the nearest named place, or by deleting some parts of the data). In geographic terms it refers to the conversion of a geographic representation to one with less resolution and less information content; traditionally associated with a change in scale. Also referred elsewhere to as: _fuzzying_, _dummying-up_, etc."
-msgstr ""
+msgstr "désigne ici toute modification apportée aux données sources visant à dissimuler du contenu sensible, généralement par une réduction de la précision des données (p. ex. en effectuant des regroupements à l’échelle d’un bassin versant, d’une grille ou d’un comté, en indiquant seulement le lieu nommé le plus proche, ou en supprimant certaines parties des données). Dans un contexte géographique, cela renvoie à la conversion d’une représentation géographique en une autre offrant une résolution plus faible et une teneur en information réduite; ce processus est traditionnellement associé à un changement d’échelle. On utilise également d’autres termes pour désigner ce concept, notamment « _floutage_ », « _simplification_ », etc."
 
 #. type: Labeled list
 #: glossary.en.adoc:9
@@ -2016,7 +2016,7 @@ msgstr ""
 #. type: Plain text
 #: glossary.en.adoc:10
 msgid "a measurement of a location on the earth's surface expressed in degrees of latitude and longitude."
-msgstr ""
+msgstr "une mesure d’un emplacement à la surface de la Terre, exprimée en degrés de latitude et de longitude."
 
 #. type: Labeled list
 #: glossary.en.adoc:10
@@ -2027,7 +2027,7 @@ msgstr ""
 #. type: Plain text
 #: glossary.en.adoc:11
 msgid "human activities or processes that have had, are having or may have an adverse impact on the status of the taxon under assessed. Examples include unsustainable fishing or logging, hunting, harvesting, agriculture, housing developments, among others (see https://www.iucnredlist.org/resources/threat-classification-scheme[IUCN 2020^])."
-msgstr ""
+msgstr "activités ou processus humains qui ont eu, ont ou pourraient avoir une incidence néfaste sur la situation du taxon évalué. Il peut s’agir, par exemple, de la pêche ou de l’exploitation forestière non durables, de la chasse, de la récolte, de l’agriculture ou du développement résidentiel (voir https://www.iucnredlist.org/resources/threat-classification-scheme[UICN 2020^])."
 
 #. type: Labeled list
 #: glossary.en.adoc:11
