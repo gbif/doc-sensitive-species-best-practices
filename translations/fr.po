@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: sensitive-species-guide\n"
 "POT-Creation-Date: 2026-11-19 11:47+0000\n"
-"PO-Revision-Date: 2026-12-04 02:49\n"
+"PO-Revision-Date: 2026-12-04 04:00\n"
 "Last-Translator: \n"
 "Language-Team: French\n"
 "Language: fr_FR\n"
@@ -1872,24 +1872,24 @@ msgstr "Toute liste de taxons potentiellement sensibles sur le plan environnemen
 #: afterword.en.adoc:22
 #, no-wrap
 msgid "Metadata recommendations"
-msgstr ""
+msgstr "Recommandations relatives aux métadonnées"
 
 #. type: Plain text
 #: afterword.en.adoc:25
 msgid "A number of recommendations have been made to Biodiversity Information Standards (TDWG) for the inclusion of extra fields to the https://dwc.tdwg.org/terms/#location[Darwin Core Location Class^] (TDWG 2018). The recommendations included:"
-msgstr ""
+msgstr "Un certain nombre de recommandations ont été formulées auprès de Biodiversity Information Standards (TDWG) concernant l’ajout de champs supplémentaires à la classe « Location » du Darwin Core (https://dwc.tdwg.org/terms/#location[Darwin Core Location Class^]) (TDWG 2018). Ces recommandations comprenaient :"
 
 #. type: Named 'caption' AttributeList argument for style 'caption'
 #: afterword.en.adoc:28
 #, no-wrap
 msgid "Table 8. "
-msgstr ""
+msgstr "Tableau 8. "
 
 #. type: Block title
 #: afterword.en.adoc:29
 #, no-wrap
 msgid "Recommendations on extension to Darwin Core for Sensitive Taxa"
-msgstr ""
+msgstr "Recommandations concernant l'extension du noyau de Darwin aux taxons sensibles"
 
 #. type: Table
 #: afterword.en.adoc:46
@@ -1901,7 +1901,13 @@ msgid "| Field | Comments\n\n"
 "| sensitiveDateForReview | A date field documenting when the sensitive nature of the date should be reviewed. Especially important where the sensitivity is just awaiting publication of results, etc.\n\n"
 "a| precisionDataProvided \n\n"
 "a| The scale or the precision of the data made available via the Darwin Core record – may be done as coordinate precision, e.g.\n\n"
-msgstr ""
+msgstr "| Champ | Commentaires\n\n"
+"| dataSensitiveIndicator | Indicateur (O/N) précisant si l’observation est sensible.\n\n"
+"| dataSensitiveReason | La raison principale pour laquelle les données sont considérées comme sensibles. Le format suggéré est soit une liste de sélection dont les valeurs sont tirées des critères 1 à 4 ci-dessus, soit un champ texte regroupant les énoncés 1a à 4g associés à ces critères.\n\n"
+"| dataSensitiveComments | Renseignements supplémentaires en texte libre concernant la ou les raisons, ou la justification, ayant mené à déterminer la pertinence des critères pour cet enregistrement, tel que recommandé ci-dessus.\n\n"
+"| sensitiveDateForReview | Champ de date indiquant quand le caractère sensible de l’enregistrement devrait être réévalué. Ceci est particulièrement important lorsque la sensibilité est temporaire (p. ex. en attendant la publication des résultats).\n\n"
+"a| precisionDataProvided \n\n"
+"a| L’échelle ou la précision des données rendues accessibles par l’entremise de l’enregistrement Darwin Core; peut être exprimée sous forme de précision des coordonnées, p. ex.\n\n"
 
 #. type: Table
 #: afterword.en.adoc:47 afterword.en.adoc:57
@@ -1933,20 +1939,23 @@ msgstr "3 = 0,001 degré +\n"
 msgid "4 = 0.0001 degree +\n\n"
 "a| precisionDataStored \n\n"
 "a| The scale or the precision of the data stored or retained by the data custodian – may be done as coordinate precision, e.g.\n\n"
-msgstr ""
+msgstr "4 = 0,0001 degré +\n\n"
+"a| précision des données stockées \n\n"
+"a| L’échelle ou la précision des données stockées ou conservées par le responsable des données – peut être exprimée sous forme de précision des coordonnées, p. ex.\n\n"
 
 #. type: Table
 #: afterword.en.adoc:61
 #, no-wrap
 msgid "4 = 0.0001 degree +\n"
-msgstr ""
+msgstr "4 = 0,0001 degré +\n"
 
 #. type: Table
 #: afterword.en.adoc:65
 #, no-wrap
 msgid "etc. +\n\n"
 "or maybe more free text – such as ‘1 minute’, ‘0.1 minute’, ‘1 second’ – depending on how data is stored.\n\n"
-msgstr ""
+msgstr "etc. +\n\n"
+"ou peut-être davantage de texte libre – comme « 1 minute », « 0,1 minute », « 1 seconde » – selon la façon dont les données sont stockées.\n\n"
 
 #. type: Title ==
 #: glossary.en.adoc:2
@@ -1958,12 +1967,12 @@ msgstr "Glossaire"
 #: glossary.en.adoc:5
 #, no-wrap
 msgid "[[authentication]]authentication"
-msgstr ""
+msgstr "[[authentication]]authentification"
 
 #. type: Plain text
 #: glossary.en.adoc:6
 msgid "refers to the determination of a user's identity, as well as determining what a user is authorized to access. The most common form of authentication is user-name and password, although this also provides the lowest level of security."
-msgstr ""
+msgstr "désigne l’établissement de l’identité d’un utilisateur, ainsi que la détermination des éléments auxquels cet utilisateur est autorisé à accéder. La forme d’authentification la plus courante consiste à utiliser un nom d’utilisateur et un mot de passe; il s’agit toutefois de la méthode offrant le niveau de sécurité le plus faible."
 
 #. type: Labeled list
 #: glossary.en.adoc:6
@@ -2347,12 +2356,12 @@ msgstr "[[zermoglio]] Zermoglio PFF, Chapman AD, Wieczorek JR, Luna MC, Bloom DA
 #: annex-a.en.adoc:2
 #, no-wrap
 msgid "Annex 1: Scenarios using Criteria 1 and 2 as Triggers"
-msgstr ""
+msgstr "Annexe 1 : Scénarios utilisant les critères 1 et 2 comme déclencheurs"
 
 #. type: Plain text
 #: annex-a.en.adoc:5
 msgid "The following sets of scenarios show how the criteria statements given in the Chapter on <<Determining sensitivity>> may be used to develop summary statements for documenting the reasons why a taxon may be regarded as sensitive. Summary statements should also include supporting rationale, such as specific types of harm, etc. For example, in scenario B, the full statement may read something like:"
-msgstr ""
+msgstr "Les séries de scénarios suivantes illustrent comment les énoncés de critères présentés au chapitre <<Détermination de la sensibilité>> peuvent servir à élaborer des énoncés sommaires justifiant pourquoi un taxon peut être considéré comme sensible. Ces énoncés sommaires devraient également inclure une justification à l’appui, telle que la mention de types de préjudices particuliers, etc. Par exemple, dans le scénario B, l’énoncé complet pourrait se lire comme suit :"
 
 #. type: Plain text
 #: annex-a.en.adoc:8
@@ -2368,7 +2377,7 @@ msgstr ""
 #: annex-a.en.adoc:11
 #, no-wrap
 msgid "Criterion 1"
-msgstr ""
+msgstr "Critère 1"
 
 #. type: Table
 #: annex-a.en.adoc:22
@@ -2376,7 +2385,9 @@ msgstr ""
 msgid "|Scenario A\n\n"
 "|1a: There is no significant risk of a harmful human activity.\n\n"
 "|*The taxon is not sensitive.*\n\n"
-msgstr ""
+msgstr "|Scénario A\n\n"
+"|1a : Il n’existe aucun risque important lié à une activité humaine néfaste.\n\n"
+"|*Le taxon n’est pas sensible.*\n\n"
 
 #. type: Table
 #: annex-a.en.adoc:36
@@ -2386,7 +2397,11 @@ msgid "|*Scenario B*\n"
 "|1d: There is currently no established evidence of actual harm to the taxon. \n\n"
 "|1f: Availability of biodiversity data will not increase the likelihood of the harmful human activity taking place.\n\n"
 "|*The taxon could be at risk from harm but likelihood of harm is not affected by data availability.*\n\n"
-msgstr ""
+msgstr "|*Scénario B*\n"
+"|1a : Le taxon est exposé à un risque découlant d’activités humaines nuisibles. \n\n"
+"|1d : Il n’existe actuellement aucune preuve établie de dommages réels causés au taxon. \n\n"
+"|1f : La disponibilité de données sur la biodiversité n’augmentera pas la probabilité que ces activités humaines nuisibles se produisent.\n\n"
+"|*Le taxon pourrait être exposé à un risque de dommages, mais la probabilité que ces dommages surviennent n’est pas influencée par la disponibilité des données.*\n\n"
 
 #. type: Table
 #: annex-a.en.adoc:51
@@ -2396,7 +2411,11 @@ msgid "|*Scenario C*\n\n"
 "|1d: There is currently no established evidence of actual harm to the taxon.\n\n"
 "|1e: Availability of biodiversity data will increase the likelihood of the harmful human activity taking place.\n\n"
 "|*The taxon could be at risk from harm and the likelihood of harm is affected by data availability.*\n\n"
-msgstr ""
+msgstr "|*Scénario C*\n\n"
+"|1a : Le taxon est exposé à un risque découlant d’activités humaines nuisibles. \n\n"
+"|1d : Il n’existe actuellement aucune preuve établie de dommages réels causés au taxon.\n\n"
+"|1e : La disponibilité de données sur la biodiversité augmentera la probabilité que l’activité humaine nuisible se produise.\n\n"
+"|*Le taxon pourrait être exposé à un risque de dommages, et la probabilité que ces dommages surviennent est influencée par la disponibilité des données.*\n\n"
 
 #. type: Table
 #: annex-a.en.adoc:66
@@ -2406,7 +2425,11 @@ msgid "|*Scenario D*\n\n"
 "|1c: There is established evidence of actual or recent harm to the taxon.\n\n"
 "|1f: Availability of biodiversity data will not increase the likelihood of the harmful human activity taking place.\n\n"
 "|*The taxon is at risk from harm and there is evidence to support this, but occurrence is not affected by data availability.*\n\n"
-msgstr ""
+msgstr "|*Scénario D*\n\n"
+"|1a : Le taxon est menacé par une activité humaine néfaste. \n\n"
+"|1c : Il existe des preuves établies de dommages réels ou récents causés au taxon.\n\n"
+"|1f : La disponibilité de données sur la biodiversité n’augmentera pas la probabilité que l’activité humaine néfaste se produise.\n\n"
+"|*Le taxon est exposé à des risques de dommages, ce qui est étayé par des preuves; toutefois, la survenance de ces risques n’est pas influencée par la disponibilité des données.*\n\n"
 
 #. type: Table
 #: annex-a.en.adoc:81
@@ -2416,13 +2439,17 @@ msgid "|*Scenario E*\n\n"
 "|1c: There is established evidence of actual harm to the taxon.\n\n"
 "|1e: Availability of biodiversity data will increase the likelihood of the harmful human activity taking place.\n\n"
 "|*The taxon is at risk from harm, there is evidence to support this, and occurrence is affected by data availability.*\n\n"
-msgstr ""
+msgstr "|*Scénario E*\n\n"
+"|1a : Le taxon est menacé par une activité humaine néfaste.\n\n"
+"|1c : Il existe des preuves établies de dommages réels causés au taxon.\n\n"
+"|1e : La disponibilité de données sur la biodiversité augmentera la probabilité que l’activité humaine néfaste se produise.\n\n"
+"|*Le taxon est exposé à des risques de dommages, des preuves viennent étayer ce constat, et la disponibilité des données influe sur sa présence.*\n\n"
 
 #. type: Title ===
 #: annex-a.en.adoc:83
 #, no-wrap
 msgid "Criterion 2"
-msgstr ""
+msgstr "Critère 2"
 
 #. type: Table
 #: annex-a.en.adoc:96
@@ -2431,7 +2458,10 @@ msgid "|*Scenario F*\n\n"
 "|2b: The taxon is not significantly vulnerable to the harmful human activity.\n\n"
 "|2d: The taxon is not vulnerable to harmful human activity over its total range and/or there are areas where the taxon is not at significant risk.\n\n"
 "|*The taxon is not significantly vulnerable to the harmful activity, and is not vulnerable to that activity over its total range and there are areas where the taxon is not at significant risk from that activity.*\n\n"
-msgstr ""
+msgstr "|*Scénario F*\n\n"
+"|2b : Le taxon n’est pas vulnérable de façon significative à l’activité humaine néfaste.\n\n"
+"|2d : Le taxon n’est pas vulnérable à l’activité humaine néfaste sur l’ensemble de son aire de répartition et/ou il existe des zones où le taxon n’est pas exposé à un risque important.\n\n"
+"|*Le taxon n’est pas vulnérable de façon significative à l’activité néfaste, n’est pas vulnérable à cette activité sur l’ensemble de son aire de répartition, et il existe des zones où le taxon n’est pas exposé à un risque important lié à cette activité.*\n\n"
 
 #. type: Table
 #: annex-a.en.adoc:109
@@ -2440,7 +2470,10 @@ msgid "|*Scenario G*\n\n"
 "|2a: The taxon has characteristics that make it significantly vulnerable to the harmful human activity.\n\n"
 "|2d: The taxon is not vulnerable to harmful human activity over its total range and/or there are areas where the taxon is not at significant risk.\n\n"
 "|*The taxon is significantly vulnerable to the harmful activity, but is not vulnerable to that activity over its total range and there are areas where the taxon is not at significant risk from that activity.*\n\n"
-msgstr ""
+msgstr "|*Scénario G*\n\n"
+"|2a : Le taxon présente des caractéristiques qui le rendent considérablement vulnérable à l’activité humaine néfaste.\n\n"
+"|2d : Le taxon n’est pas vulnérable à l’activité humaine néfaste dans l’ensemble de son aire de répartition et/ou il existe des zones où le taxon n’est pas exposé à un risque important.\n\n"
+"|*Le taxon est considérablement vulnérable à l’activité néfaste, mais ne l’est pas dans l’ensemble de son aire de répartition; de plus, il existe des zones où le taxon n’est pas exposé à un risque important lié à cette activité.*\n\n"
 
 #. type: Table
 #: annex-a.en.adoc:122
@@ -2449,5 +2482,8 @@ msgid "|*Scenario H*\n\n"
 "|2a: The taxon has characteristics that make it significantly vulnerable to the harmful human activity.\n\n"
 "|2c: The taxon is vulnerable to harmful human activity over its total range. \n\n"
 "|*The taxon is significantly vulnerable to the harmful activity, and is vulnerable to that activity over its total range.*\n\n"
-msgstr ""
+msgstr "|*Scénario H*\n\n"
+"|2a : Le taxon présente des caractéristiques qui le rendent considérablement vulnérable à l’activité humaine néfaste.\n\n"
+"|2c : Le taxon est vulnérable à l’activité humaine néfaste sur l’ensemble de son aire de répartition. \n\n"
+"|*Le taxon est considérablement vulnérable à l’activité néfaste et est vulnérable à cette activité sur l’ensemble de son aire de répartition.*\n\n"
 
