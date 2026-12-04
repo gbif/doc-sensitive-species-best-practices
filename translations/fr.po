@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: sensitive-species-guide\n"
 "POT-Creation-Date: 2026-11-19 11:47+0000\n"
-"PO-Revision-Date: 2026-12-03 04:33\n"
+"PO-Revision-Date: 2026-12-04 01:51\n"
 "Last-Translator: \n"
 "Language-Team: French\n"
 "Language: fr_FR\n"
@@ -1651,7 +1651,7 @@ msgstr "*Catégorie 1* : Espèces d’une grande importance biologique pour lesq
 #: 700.en.adoc:51
 #, no-wrap
 msgid "*Category 2*: Species considered to be at serious risk from threats such as disturbance or exploitation. For species in this category, geographic coordinates of sightings will be supplied ‘denatured’, in order to generalize the locality. Exceptions to this rule may be granted to some government agencies, or for certain research purposes.\n"
-msgstr ""
+msgstr "*Catégorie 2* : Espèces considérées comme étant exposées à un risque sérieux en raison de menaces telles que le dérangement ou l’exploitation. Pour les espèces de cette catégorie, les coordonnées géographiques des observations seront fournies sous une forme « modifiée » afin de généraliser la localisation. Des exceptions à cette règle peuvent être accordées à certains organismes gouvernementaux ou dans le cadre de travaux de recherche particuliers.\n"
 
 #. type: delimited block _
 #: 700.en.adoc:54
