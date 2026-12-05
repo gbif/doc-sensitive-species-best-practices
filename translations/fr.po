@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: sensitive-species-guide\n"
 "POT-Creation-Date: 2026-11-19 11:47+0000\n"
-"PO-Revision-Date: 2026-12-04 12:36\n"
+"PO-Revision-Date: 2026-12-05 16:08\n"
 "Last-Translator: \n"
 "Language-Team: French\n"
 "Language: fr_FR\n"
@@ -1468,12 +1468,12 @@ msgstr "Comme l’a recommandé l’atelier d’experts et comme l’ont soulign
 #. type: Plain text
 #: 600.en.adoc:6
 msgid "It was also agreed at the workshop that it is not the role of GBIF to manage the identification, verification or <<authorization>> of users, nor to control <<authentication>> or log-on at the Data Portal, but it may have a role in providing guidance and a suitable authentication method to the Nodes."
-msgstr "Il a également été convenu, lors de l’atelier, que le rôle du GBIF ne consiste pas à gérer l’identification, la vérification ou l’<<authorization, autorisation>> des utilisateurs, ni à contrôler l’<<authentication, authentification>> ou la connexion au portail de données; toutefois, il pourrait jouer un rôle en fournissant des orientations ainsi qu’une méthode d’authentification appropriée aux nœuds."
+msgstr "Il a également été convenu, lors de l’atelier, que le rôle du GBIF ne consiste pas à gérer l’identification, la vérification ou l’<< autorisation, autorisation>> des utilisateurs, ni à contrôler l’<<authentication, authentification>> ou la connexion au portail de données; toutefois, il pourrait jouer un rôle en fournissant des orientations ainsi qu’une méthode d’authentification appropriée aux nœuds."
 
 #. type: Plain text
 #: 600.en.adoc:8
 msgid "It was reported at the experts’ workshop that the technical issues relating to the authentication of a group or individual, and the use of roles, etc. is not a difficult task. There are several well established protocols and working systems for <<authentication>> in use and these could easily be adapted for use by data providers."
-msgstr "Lors de l’atelier d’experts, il a été indiqué que les enjeux techniques liés à l’authentification d’un groupe ou d’une personne, à l’utilisation de rôles, etc., ne posent pas de difficulté particulière. Il existe déjà plusieurs protocoles et systèmes fonctionnels bien établis en matière d’<<authentication, authentification>>; ceux-ci pourraient facilement être adaptés pour les fournisseurs de données."
+msgstr "Lors de l’atelier d’experts, il a été indiqué que les enjeux techniques liés à l’authentification d’un groupe ou d’une personne, à l’utilisation de rôles, etc., ne posent pas de difficulté particulière. Il existe déjà plusieurs protocoles et systèmes fonctionnels bien établis en matière d’<<authentification, authentification>>; ceux-ci pourraient facilement être adaptés pour les fournisseurs de données."
 
 #. type: Plain text
 #: 600.en.adoc:10
@@ -1967,7 +1967,7 @@ msgstr "Glossaire"
 #: glossary.en.adoc:5
 #, no-wrap
 msgid "[[authentication]]authentication"
-msgstr "[[authentication]]authentification"
+msgstr "[[authentification]]authentification"
 
 #. type: Plain text
 #: glossary.en.adoc:6
@@ -1978,7 +1978,7 @@ msgstr "désigne l’établissement de l’identité d’un utilisateur, ainsi q
 #: glossary.en.adoc:6
 #, no-wrap
 msgid "[[authorization]]authorization"
-msgstr ""
+msgstr "[[autorisation]]autorisation"
 
 #. type: Plain text
 #: glossary.en.adoc:7
@@ -1989,7 +1989,7 @@ msgstr "désigne le processus consistant à déterminer quels individus peuvent 
 #: glossary.en.adoc:7
 #, no-wrap
 msgid "[[decimal-degrees]]decimal degrees"
-msgstr ""
+msgstr "[[decimal-degrees]]degrés décimaux"
 
 #. type: Plain text
 #: glossary.en.adoc:8
@@ -2000,7 +2000,7 @@ msgstr "degrés exprimés sous la forme d’un nombre réel unique (p. ex. −22
 #: glossary.en.adoc:8
 #, no-wrap
 msgid "[[generalization]]generalization"
-msgstr ""
+msgstr "[[generalization]]généralisation"
 
 #. type: Plain text
 #: glossary.en.adoc:9
@@ -2011,7 +2011,7 @@ msgstr "désigne ici toute modification apportée aux données sources visant à
 #: glossary.en.adoc:9
 #, no-wrap
 msgid "[[geographic-coordinates]]geographic coordinates"
-msgstr ""
+msgstr "[[geographic-coordinates]]coordonnées géographiques"
 
 #. type: Plain text
 #: glossary.en.adoc:10
@@ -2022,7 +2022,7 @@ msgstr "une mesure d’un emplacement à la surface de la Terre, exprimée en de
 #: glossary.en.adoc:10
 #, no-wrap
 msgid "[[harmful-human-activity]]harmful human activity"
-msgstr ""
+msgstr "[[harmful-human-activity]]activité humaine néfaste"
 
 #. type: Plain text
 #: glossary.en.adoc:11
@@ -2033,56 +2033,56 @@ msgstr "activités ou processus humains qui ont eu, ont ou pourraient avoir une 
 #: glossary.en.adoc:11
 #, no-wrap
 msgid "[[precision]]precision"
-msgstr ""
+msgstr "[[precision]]précision"
 
 #. type: Plain text
 #: glossary.en.adoc:12
 msgid "describes the finest unit of measurement used to express a value (e.g. if a record is reported to the nearest second, the precision is 1/3600th of a degree; if a decimal degree is reported to two decimal places, the precision is 0.01 of a degree)."
-msgstr ""
+msgstr "décrit la plus petite unité de mesure utilisée pour exprimer une valeur (p. ex. si une donnée est indiquée à la seconde près, la précision est de 1/3600e de degré; si un degré décimal est indiqué avec deux décimales, la précision est de 0,01 degré)."
 
 #. type: Labeled list
 #: glossary.en.adoc:12
 #, no-wrap
 msgid "[[randomization]]randomization"
-msgstr ""
+msgstr "[[randomization]]randomisation"
 
 #. type: Plain text
 #: glossary.en.adoc:13
 msgid "refers to a deliberate haphazard arrangement of observations so as to obscure their true location. Randomization leads to a falsification of the data. Also referred to as _falsifying_."
-msgstr ""
+msgstr "désigne une disposition délibérément désordonnée des observations, visant à masquer leur emplacement réel. La randomisation entraîne une falsification des données. On parle aussi de _falsification_."
 
 #. type: Labeled list
 #: glossary.en.adoc:13
 #, no-wrap
 msgid "[[record-level-metadata]]record-level metadata"
-msgstr ""
+msgstr "[[record-level-metadata]]métadonnées au niveau de l’enregistrement"
 
 #. type: Plain text
 #: glossary.en.adoc:14
 msgid "refers to documentation at the level of a record rather than for a complete dataset. In this document it largely refers to documentation of the sensitivity status of the record (or the species of which it is a part) along with access constraints pertaining to the record and details of any generalization of the data."
-msgstr ""
+msgstr "désigne la documentation effectuée au niveau d’une donnée individuelle plutôt que pour un ensemble de données complet. Dans le présent document, il s’agit principalement de la documentation relative au statut de sensibilité de la donnée (ou de l’espèce à laquelle elle se rapporte), aux restrictions d’accès qui lui sont applicables, ainsi qu’aux détails concernant toute généralisation des données."
 
 #. type: Labeled list
 #: glossary.en.adoc:14
 #, no-wrap
 msgid "[[sensitive-data]]sensitive data"
-msgstr ""
+msgstr "[[sensitive-data]]données sensibles"
 
 #. type: Plain text
 #: glossary.en.adoc:15
 msgid "any data, that because of their nature, a data provider does not want to make available in their raw state, e.g. precise localities of endangered taxa."
-msgstr ""
+msgstr "toute donnée qui, en raison de sa nature, ne peut être rendue disponible par le fournisseur sous sa forme brute, par exemple, la localisation précise de taxons en péril."
 
 #. type: Labeled list
 #: glossary.en.adoc:15
 #, no-wrap
 msgid "[[spatial-fit]]spatial fit"
-msgstr ""
+msgstr "[[spatial-fit]]ajustement spatial"
 
 #. type: Plain text
 #: glossary.en.adoc:16
 msgid "a measure of how well one geometric representation matches another geometric representation as a ratio of the area of the larger of the two to the area of the smaller one (see <<figure-02,Figure 2>>) (https://doi.org/10.15468/doc-2zpf-zf42[Chapman and Wieczorek 2006^] & https://doi.org/10.15468/doc-gg7h-s853[Chapman and Wieczorek 2020^])."
-msgstr ""
+msgstr "une mesure du degré de correspondance entre deux représentations géométriques, exprimée par le rapport entre l’aire de la plus grande des deux représentations et l’aire de la plus petite (voir <<figure-02,Figure 2>>) (https://doi.org/10.15468/doc-2zpf-zf42[Chapman et Wieczorek 2006^] & https://doi.org/10.15468/doc-gg7h-s853[Chapman et Wieczorek 2020^])."
 
 #. type: Title ==
 #: acknowledgements.en.adoc:1
@@ -2093,12 +2093,12 @@ msgstr "Remerciements"
 #. type: Plain text
 #: acknowledgements.en.adoc:4
 msgid "The earlier document (https://doi.org/10.15468/doc-b02j-gt10[Chapman and Grafton 2008]) acknowledged the many people who responded to the initial survey and who attended the workshops and who were valuable in the preparation of that document."
-msgstr ""
+msgstr "Le document précédent (https://doi.org/10.15468/doc-b02j-gt10[Chapman et Grafton 2008]) soulignait la contribution des nombreuses personnes qui ont répondu au sondage initial et participé aux ateliers, et dont l’apport a été précieux pour la préparation de ce document."
 
 #. type: Plain text
 #: acknowledgements.en.adoc:6
 msgid "In addition, I would now like to thank John Wieczorek and Paula Zermoglio, for the on-going support and advice, as well as staff at the GBIF Secretariat, especially Laura Russell and Kyle Copas who oversaw the project."
-msgstr ""
+msgstr "De plus, je voudrais maintenant remercier John Wieczorek et Paula Zermoglio pour leur soutien et leurs conseils continus, ainsi que le personnel du Secrétariat du GBIF, en particulier Laura Russell et Kyle Copas qui ont supervisé le projet."
 
 #. type: Title ==
 #: bibliography.en.adoc:2
@@ -2366,12 +2366,12 @@ msgstr "Les séries de scénarios suivantes illustrent comment les énoncés de 
 #. type: Plain text
 #: annex-a.en.adoc:8
 msgid "Taxa could be at risk from harm from disease carried on the wheels of forestry machinery but occurrence is not affected by data availability."
-msgstr ""
+msgstr "Des taxons pourraient être exposés à des risques de dommages causés par des maladies transportées sur les roues de la machinerie forestière, mais la survenue de ce phénomène n’est pas influencée par la disponibilité des données."
 
 #. type: Plain text
 #: annex-a.en.adoc:10
 msgid "This may apply to a species of plant in a forestry area susceptible to Phytophthora attack, the fungi being transferred on the wheels of forestry vehicles."
-msgstr ""
+msgstr "Cela peut s’appliquer à une espèce végétale présente dans une zone forestière vulnérable aux attaques de *Phytophthora*, le champignon étant transporté par les roues des véhicules forestiers."
 
 #. type: Title ===
 #: annex-a.en.adoc:11
