@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: sensitive-species-guide\n"
 "POT-Creation-Date: 2026-11-19 11:47+0000\n"
-"PO-Revision-Date: 2026-12-05 16:08\n"
+"PO-Revision-Date: 2026-12-07 16:18\n"
 "Last-Translator: \n"
 "Language-Team: French\n"
 "Language: fr_FR\n"
@@ -1468,7 +1468,7 @@ msgstr "Comme l’a recommandé l’atelier d’experts et comme l’ont soulign
 #. type: Plain text
 #: 600.en.adoc:6
 msgid "It was also agreed at the workshop that it is not the role of GBIF to manage the identification, verification or <<authorization>> of users, nor to control <<authentication>> or log-on at the Data Portal, but it may have a role in providing guidance and a suitable authentication method to the Nodes."
-msgstr "Il a également été convenu, lors de l’atelier, que le rôle du GBIF ne consiste pas à gérer l’identification, la vérification ou l’<< autorisation, autorisation>> des utilisateurs, ni à contrôler l’<<authentication, authentification>> ou la connexion au portail de données; toutefois, il pourrait jouer un rôle en fournissant des orientations ainsi qu’une méthode d’authentification appropriée aux nœuds."
+msgstr "Il a également été convenu, lors de l’atelier, que le rôle du GBIF ne consiste pas à gérer l’identification, la vérification ou l’<authorization> des utilisateurs, ni à contrôler l’<authentication> ou la connexion au portail de données; toutefois, il pourrait jouer un rôle en fournissant des orientations ainsi qu’une méthode d’authentification appropriée aux nœuds."
 
 #. type: Plain text
 #: 600.en.adoc:8
@@ -1978,7 +1978,7 @@ msgstr "désigne l’établissement de l’identité d’un utilisateur, ainsi q
 #: glossary.en.adoc:6
 #, no-wrap
 msgid "[[authorization]]authorization"
-msgstr "[[autorisation]]autorisation"
+msgstr "[[authorization]]autorisation"
 
 #. type: Plain text
 #: glossary.en.adoc:7
