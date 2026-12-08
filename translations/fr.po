@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: sensitive-species-guide\n"
 "POT-Creation-Date: 2026-12-08 07:18+0000\n"
-"PO-Revision-Date: 2026-12-08 12:21\n"
+"PO-Revision-Date: 2026-12-08 13:39\n"
 "Last-Translator: \n"
 "Language-Team: French\n"
 "Language: fr_FR\n"
@@ -20,7 +20,7 @@ msgstr ""
 #: index.en.adoc:1
 #, no-wrap
 msgid "Current Best Practices for Generalizing Sensitive Species Occurrence Data"
-msgstr "Les bonnes pratiques actuelles pour la généralisation des données d'occurrences d'espèces sensibles"
+msgstr "Les meilleures pratiques actuelles pour la généralisation des données d'occurrences d'espèces sensibles"
 
 #. type: Plain text
 #: index.en.adoc:3
@@ -53,7 +53,7 @@ msgstr "Suggestion de citation"
 #. type: Plain text
 #: colophon.en.adoc:11
 msgid "Chapman AD (2020) Current Best Practices for Generalizing Sensitive Species Occurrence Data. Copenhagen: GBIF Secretariat. https://doi.org/10.15468/doc-5jp4-5g10."
-msgstr "Chapman AD (2020) Les bonnes pratiques actuelles pour la généralisation des données d'occurrences d'espèces sensibles. Copenhagen: GBIF Secretariat. https://doi.org/10.15468/doc-5jp4-5g10."
+msgstr "Chapman AD (2020) Les meilleures pratiques actuelles pour la généralisation des données d'occurrences d'espèces sensibles. Copenhagen: GBIF Secretariat. https://doi.org/10.15468/doc-5jp4-5g10."
 
 #. type: Title ===
 #: colophon.en.adoc:12
@@ -103,7 +103,7 @@ msgstr "Licence"
 #. type: Plain text
 #: colophon.en.adoc:29
 msgid "The document _Current Best Practices for Generalizing Sensitive Species Occurrence Data_ is licensed under https://creativecommons.org/licenses/by-sa/4.0[Creative Commons Attribution-ShareAlike 4.0 Unported License]."
-msgstr "Le document _Les bonnes pratiques actuelles pour la généralisation des données sur les espèces sensibles_ est sous la licence https://creativecommons.org/licenses/by-sa/4.0[Creative Commons Attribution-Partage dans les Mêmes Conditions 4.0 Unported Licence]."
+msgstr "Le document _Les meilleures pratiques actuelles pour la généralisation des données sur les espèces sensibles_ est sous la licence https://creativecommons.org/licenses/by-sa/4.0[Creative Commons Attribution-Partage dans les Mêmes Conditions 4.0 Unported Licence]."
 
 #. type: Title ===
 #: colophon.en.adoc:30
