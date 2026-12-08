@@ -15,11 +15,11 @@ https://orcid.org/0000-0003-1700-6962[Arthur D. Chapman]
 
 === Translations
 
-== Spanish
+==== Spanish
 
 https://orcid.org/0000-0003-1070-1081[Ricardo Ortiz Gallego^], María Alejandra Meneses Giorgi, https://orcid.org/0000-0002-1632-9818[Camila Plata^] & https://orcid.org/0000-0002-6430-1422[Víctor Chocho Sánchez^]
 
-== French
+==== French
 
 https://orcid.org/0000-0003-3717-3223[Marc-Olivier Beausoleil^] & https://orcid.org/0000-0001-6902-1465[Anne-Sophie Archambeau^] 
 
