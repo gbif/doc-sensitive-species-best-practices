@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-12-08 07:16+0000\n"
+"POT-Creation-Date: 2026-12-08 07:18+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -98,8 +98,8 @@ msgstr ""
 #. type: Plain text
 #: colophon.en.adoc:25
 msgid ""
-"https://orcid.org/0000-0003-3717-3223[Marc-Olivier Beausoleil^] & "
-"https://orcid.org/0000-0001-6902-1465[Anne-Sophie Archambeau^]"
+"https://orcid.org/0000-0001-6902-1465[Anne-Sophie Archambeau^] & "
+"https://orcid.org/0000-0003-3717-3223[Marc-Olivier Beausoleil^]"
 msgstr ""
 
 #. type: Title ===
