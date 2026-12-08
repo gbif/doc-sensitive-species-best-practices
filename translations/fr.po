@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: sensitive-species-guide\n"
 "POT-Creation-Date: 2026-12-08 07:18+0000\n"
-"PO-Revision-Date: 2026-12-08 07:37\n"
+"PO-Revision-Date: 2026-12-08 12:21\n"
 "Last-Translator: \n"
 "Language-Team: French\n"
 "Language: fr_FR\n"
@@ -70,29 +70,29 @@ msgstr "https://orcid.org/0000-0003-1700-6962[Arthur D. Chapman]"
 #: colophon.en.adoc:16
 #, no-wrap
 msgid "Translations"
-msgstr ""
+msgstr "Traductions"
 
 #. type: Title ====
 #: colophon.en.adoc:18
 #, no-wrap
 msgid "Spanish"
-msgstr ""
+msgstr "Espagnol"
 
 #. type: Plain text
 #: colophon.en.adoc:21
 msgid "https://orcid.org/0000-0003-1070-1081[Ricardo Ortiz Gallego^], María Alejandra Meneses Giorgi, https://orcid.org/0000-0002-1632-9818[Camila Plata^] & https://orcid.org/0000-0002-6430-1422[Víctor Chocho Sánchez^]"
-msgstr ""
+msgstr "https://orcid.org/0000-0003-1070-1081[Ricardo Ortiz Gallego^], María Alejandra Meneses Giorgi, https://orcid.org/0000-0002-1632-9818[Camila Plata^] & https://orcid.org/0000-0002-6430-1422[Víctor Chocho Sánchez^]"
 
 #. type: Title ====
 #: colophon.en.adoc:22
 #, no-wrap
 msgid "French"
-msgstr ""
+msgstr "Français"
 
 #. type: Plain text
 #: colophon.en.adoc:25
 msgid "https://orcid.org/0000-0001-6902-1465[Anne-Sophie Archambeau^] & https://orcid.org/0000-0003-3717-3223[Marc-Olivier Beausoleil^]"
-msgstr ""
+msgstr "https://orcid.org/0000-0001-6902-1465[Anne-Sophie Archambeau^] et https://orcid.org/0000-0003-3717-3223[Marc-Olivier Beausoleil^]"
 
 #. type: Title ===
 #: colophon.en.adoc:26
