@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: sensitive-species-guide\n"
 "POT-Creation-Date: 2026-11-19 11:47+0000\n"
-"PO-Revision-Date: 2026-12-07 16:18\n"
+"PO-Revision-Date: 2026-12-08 06:54\n"
 "Last-Translator: \n"
 "Language-Team: French\n"
 "Language: fr_FR\n"
@@ -1468,12 +1468,12 @@ msgstr "Comme l’a recommandé l’atelier d’experts et comme l’ont soulign
 #. type: Plain text
 #: 600.en.adoc:6
 msgid "It was also agreed at the workshop that it is not the role of GBIF to manage the identification, verification or <<authorization>> of users, nor to control <<authentication>> or log-on at the Data Portal, but it may have a role in providing guidance and a suitable authentication method to the Nodes."
-msgstr "Il a également été convenu, lors de l’atelier, que le rôle du GBIF ne consiste pas à gérer l’identification, la vérification ou l’<authorization> des utilisateurs, ni à contrôler l’<authentication> ou la connexion au portail de données; toutefois, il pourrait jouer un rôle en fournissant des orientations ainsi qu’une méthode d’authentification appropriée aux nœuds."
+msgstr "Il a également été convenu, lors de l’atelier, que le rôle du GBIF ne consiste pas à gérer l’identification, la vérification ou l’<autorisation> des utilisateurs, ni à contrôler l’<authentification> ou la connexion au portail de données; toutefois, il pourrait jouer un rôle en fournissant des orientations ainsi qu’une méthode d’authentification appropriée aux nœuds."
 
 #. type: Plain text
 #: 600.en.adoc:8
 msgid "It was reported at the experts’ workshop that the technical issues relating to the authentication of a group or individual, and the use of roles, etc. is not a difficult task. There are several well established protocols and working systems for <<authentication>> in use and these could easily be adapted for use by data providers."
-msgstr "Lors de l’atelier d’experts, il a été indiqué que les enjeux techniques liés à l’authentification d’un groupe ou d’une personne, à l’utilisation de rôles, etc., ne posent pas de difficulté particulière. Il existe déjà plusieurs protocoles et systèmes fonctionnels bien établis en matière d’<<authentification, authentification>>; ceux-ci pourraient facilement être adaptés pour les fournisseurs de données."
+msgstr "Lors de l’atelier d’experts, il a été indiqué que les enjeux techniques liés à l’authentification d’un groupe ou d’une personne, à l’utilisation de rôles, etc., ne posent pas de difficulté particulière. Il existe déjà plusieurs protocoles et systèmes fonctionnels bien établis en matière d’<<authentification>>; ceux-ci pourraient facilement être adaptés pour les fournisseurs de données."
 
 #. type: Plain text
 #: 600.en.adoc:10
