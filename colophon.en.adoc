@@ -21,7 +21,7 @@ https://orcid.org/0000-0003-1070-1081[Ricardo Ortiz Gallego^], María Alejandra 
 
 ==== French
 
-https://orcid.org/0000-0003-3717-3223[Marc-Olivier Beausoleil^] & https://orcid.org/0000-0001-6902-1465[Anne-Sophie Archambeau^] 
+https://orcid.org/0000-0001-6902-1465[Anne-Sophie Archambeau^] & https://orcid.org/0000-0003-3717-3223[Marc-Olivier Beausoleil^]
 
 === Licence
 
