@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: sensitive-species-guide\n"
 "POT-Creation-Date: 2026-12-08 07:18+0000\n"
-"PO-Revision-Date: 2026-12-11 14:18\n"
+"PO-Revision-Date: 2026-12-11 15:40\n"
 "Last-Translator: \n"
 "Language-Team: French\n"
 "Language: fr_FR\n"
@@ -162,7 +162,7 @@ msgstr "Introduction"
 #. type: Plain text
 #: introduction.en.adoc:4
 msgid "The unprotected distribution of Sensitive Primary Species Occurrence Data (for example the exact localities of rare, endangered or commercially valuable taxa) was a concern of https://www.gbif.org[GBIF] – the Global Biodiversity Information Facility – from its beginning. The GBIF Secretariat has a vested interest in making data available via its portals, but at the same time respecting the wishes of data providers to restrict information on sensitive taxa. In early 2006, GBIF initiated a process to address this issue, especially in relation to data to be shared through the GBIF network and made visible through https://www.gbif.org[GBIF.org^] and other data aggregating initiatives."
-msgstr "La distribution non protégée des données primaires d'occurrences d'espèces sensibles (par exemple la localisation exacte des espèces rares, des taxons en danger ou à valeur commerciale) était une préoccupation du https://www.gbif.org[GBIF] – Global Biodiversity Information Facility - (Système mondial d'information sur la biodiversité) depuis ses débuts. Le secrétariat du GBIF a tout intérêt à rendre les données disponibles via ses portails, tout en respectant la volonté des fournisseurs de données de restreindre l'information sur les taxons sensibles. Début 2006, le GBIF a initié un processus pour résoudre ce problème, particulièrement en ce qui concerne les données partagées via le réseau GBIF et rendues visibles via https://www.gbif.org[GBIF.org^] et d'autres initiatives d'agrégation des données."
+msgstr "La distribution non protégée des données primaires d'occurrences d'espèces sensibles (par exemple la localisation exacte des espèces rares, des taxons en danger ou à valeur commerciale) était une préoccupation du https://www.gbif.org[GBIF] – Global Biodiversity Information Facility - (Système mondial d'information sur la biodiversité) depuis ses débuts. Le Secrétariat du GBIF a un intérêt marqué à rendre les données disponibles via ses portails, tout en respectant la volonté des fournisseurs de données de restreindre l'accès aux informations sur les taxons sensibles. Début 2006, le GBIF a initié un processus pour résoudre ce problème, particulièrement en ce qui concerne les données partagées via le réseau GBIF et rendues visibles via https://www.gbif.org[GBIF.org^] et d'autres initiatives d'agrégation des données."
 
 #.  Previous edition uses "Generalising" spelling
 #. type: Plain text
@@ -178,12 +178,12 @@ msgstr "Un rapport final sur le traitement des données primaires sur les occurr
 #. type: Plain text
 #: introduction.en.adoc:11
 msgid "The final step in that process was to develop a _Guide to Best Practices for Primary Species Occurrence Data_. That document was proposed as an overriding guideline for institutions, data providers and GBIF Nodes to use to develop their own in-house guidelines. Organizations and institutions were encouraged to produce their own internal documents that incorporated the practices outlined in the _Guide_ and related documents such as the https://doi.org/10.15468/doc-2zpf-zf42[_Guide to Best Practices for Georeferencing_^] (Chapman and Wieczorek 2006) and incorporate them into their own working environment. Unfortunately, not as many institutions have taken up the challenge and produced their own internal documents as we had hoped. Two key agencies that have done so, however, are SANBI in South Africa (http://biodiversityadvisor.sanbi.org/wp-content/uploads/2012/09/SANBI-Biodiversity-Information-Policy-Series-Digital-Access-to-Sensitive-Taxon.pdf[SANBI 2010^]) and the Atlas of Living Australia (https://www.ala.org.au/wp-content/uploads/2010/07/ALA-sensitive-data-report-and-proposed-policy-v1.1.pdf[Tann and Flemons 2009^], https://support.ala.org.au/support/solutions/articles/6000195500-what-is-sensitive-data-[ALA 2018a^]) (see <<Implementations,Implementations>>)."
-msgstr "La dernière étape de ce processus consistait à élaborer un _Guide des meilleures pratiques pour les données primaires sur les occurrences d'espèces_. Ce document a été proposé comme directive importante pour les institutions, les fournisseurs de données et les nœuds GBIF à utiliser pour élaborer leurs propres lignes directrices internes. Les organisations et les institutions ont été encouragées à produire leurs propres documents internes en prenant en compte les pratiques décrites dans le _Guide_ et les documents connexes tels que le https://doi.org/10.15468/doc-2zpf-zf42[_Guide des meilleures pratiques pour le géoréférencement_^] (Chapman et Wieczorek 2006) et les incorporer dans leur propre environnement de travail. Malheureusement, pas autant d'institutions que nous l'avions espéré n'ont relevé le défi et produit leurs propres documents internes. Toutefois, deux agences clés l'ont fait : SANBI en Afrique du Sud (https://opus.sanbi.org/bitstreams/adce370f-bbfe-4ee5-b869-f401efb416d9/download[SANBI 2010^]) et Atlas of Living Australia (https://www.ala.org.au/wp-content/uploads/2010/07/ALA-sensitive-data-report-and-proposed-policy-v1.1.pdf[Tann and Flemons 2009^], https://support.ala.org.au/support/solutions/articles/6000195500-what-is-sensitive-data-[ALA 2018a^]) (voir <<Implementations,Implementations>>)."
+msgstr "La dernière étape de ce processus consistait à élaborer un _Guide des meilleures pratiques pour les données primaires sur les occurrences d'espèces_. Ce document a été proposé comme ligne directrice prépondérante pour les institutions, les fournisseurs de données et les nœuds GBIF à utiliser pour élaborer leurs propres lignes directrices internes. Les organisations et les institutions ont été encouragées à produire leurs propres documents internes en prenant en compte les pratiques décrites dans le _Guide_ et les documents connexes tels que le https://doi.org/10.15468/doc-2zpf-zf42[_Guide des meilleures pratiques pour le géoréférencement_^] (Chapman et Wieczorek 2006) et les incorporer dans leur propre contexte professionel. Malheureusement, pas autant d'institutions que nous l'avions espéré n'ont relevé le défi et produit leurs propres documents internes. Toutefois, deux agences clés l'ont fait : SANBI en Afrique du Sud (https://opus.sanbi.org/bitstreams/adce370f-bbfe-4ee5-b869-f401efb416d9/download[SANBI 2010^]) et Atlas of Living Australia (https://www.ala.org.au/wp-content/uploads/2010/07/ALA-sensitive-data-report-and-proposed-policy-v1.1.pdf[Tann and Flemons 2009^], https://support.ala.org.au/support/solutions/articles/6000195500-what-is-sensitive-data-[ALA 2018a^]) (voir <<Implementations,Implementations>>)."
 
 #. type: Plain text
 #: introduction.en.adoc:13
 msgid "It is also important to understand the possible impact that approaches for restricting sensitive data may have on biodiversity science and, while restricting the availability or resolution of certain data, not overly restricting the uses to which the data may be put. For that reason, a set of principles are elucidated below. Key among these is the need to make biodiversity information freely available wherever possible, in the interests of science, the environment and biodiversity itself."
-msgstr "Il est également important de comprendre l'impact possible que les approches de restriction des données sensibles peuvent avoir sur la science de la biodiversité et, tout en limitant la disponibilité ou la résolution de certaines données, ne pas restreindre excessivement les utilisations pour lesquelles les données peuvent être faites. Pour cette raison, un ensemble de principes est expliqué ci-dessous. L'un des principaux entre eux est la nécessité de rendre l'information sur la biodiversité librement disponible dans la mesure du possible, dans l'intérêt de la science, de l'environnement et de la biodiversité elle-même."
+msgstr "Il est également important de comprendre l'impact possible que les approches de restriction des données sensibles peuvent avoir sur la science de la biodiversité et, tout en limitant la disponibilité ou la résolution de certaines données, ne pas restreindre excessivement les utilisations pour lesquelles les données peuvent être faites. Pour cette raison, un ensemble de principes est expliqué ci-dessous. L'un des plus importants est la nécessité de rendre l'information sur la biodiversité librement disponible dans la mesure du possible, dans l'intérêt de la science, de l'environnement et de la biodiversité elle-même."
 
 #. type: Plain text
 #: introduction.en.adoc:15
@@ -199,28 +199,28 @@ msgstr "Objectifs"
 #. type: Plain text
 #: introduction.en.adoc:19
 msgid "This document aims to provide best practice (or best current practice) for dealing with sensitive primary species occurrence data, and provide guidance on how to make as much data available without at the same time opening up the species to harm because data has been placed in the public domain."
-msgstr "Ce document vise à fournir les meilleures pratiques (ou les meilleures pratiques actuelles) pour traiter des données primaires d'occurrence d'espèces sensibles, et fournir des conseils sur la façon de mettre à disposition le plus de données sans en même temps exposer l'espèce à des dommages parce que les données ont été placées dans le domaine public."
+msgstr "Ce document vise à fournir les meilleures pratiques (ou les meilleures pratiques actuelles) pour traiter les données primaires d'occurrence d'espèces sensibles, et à fournir des conseils sur la manière de mettre à disposition le plus grand nombre possible de données sans pour autant exposer les espèces concernées à des risques liés au placement des données dans le domaine public."
 
 #. type: Plain text
 #: introduction.en.adoc:21
 msgid "It is now more than a decade since the first _Guide_ was published, and this new publication is designed to bring those practices up to date and to incorporate the experiences gained by institutions that have implemented the _Guide_ in whole or in part."
-msgstr "Cela fait maintenant plus d'une décennie que le premier _Guide_ a été publié, et cette nouvelle publication a pour but de mettre à jour ces pratiques et d'intégrer les expériences acquises par les institutions qui ont mis en œuvre le _Guide_ en tout ou partie."
+msgstr "Cela fait maintenant plus d'une décennie que le premier _Guide_ a été publié, et cette nouvelle publication a pour but de mettre à jour ces pratiques et d'intégrer les expériences acquises par les institutions qui ont mis en œuvre le _Guide_ en totalité ou en partie."
 
 #. type: Title ===
 #: introduction.en.adoc:22
 #, no-wrap
 msgid "Audience"
-msgstr "Publics"
+msgstr "Audience"
 
 #. type: Plain text
 #: introduction.en.adoc:25
 msgid "This work is designed for those who need, or want to know how they can best make as much data available on sensitive taxa as possible without that published data leading to harm to the species. This document is also for individuals or organizations faced with developing a policy on dealing with sensitive primary species occurrence data and writing in-house documentation consistent with current best practice."
-msgstr "Ce travail est conçu pour ceux qui ont besoin ou veulent savoir comment ils peuvent mettre au mieux à disposition autant de données que possible sur les taxons sensibles sans que ces données publiées ne nuisent à l'espèce. Ce document s'adresse également aux personnes ou aux organisations confrontées à l'élaboration d'une politique sur le traitement des données primaires d'occurrence d'espèces sensibles et à la rédaction d'une documentation interne conforme aux meilleures pratiques actuelles."
+msgstr "Ce travail est conçu pour ceux qui ont besoin ou veulent savoir comment ils peuvent partager au mieux autant de données que possible sur les taxons sensibles sans que les données publiées ne nuisent à l'espèce. Ce document s'adresse également aux personnes ou aux organisations devant élaborer une politique sur le traitement des données primaires d'occurrence d'espèces sensibles et rédiger une documentation interne conforme aux meilleures pratiques actuelles."
 
 #. type: Plain text
 #: introduction.en.adoc:27
 msgid "Above all, this document will help end users of the data to understand the implications of trying to use records that may have been generalized to protect sensitive species, and how to understand the meaning of generalization at different precisions."
-msgstr "Surtout, ce document aidera les utilisateurs finaux des données à comprendre les implications qu'il y a à essayer d'utiliser des enregistrements qui peuvent avoir été généralisés pour protéger les espèces sensibles, et comment comprendre le sens de cette généralisation à différentes précisions."
+msgstr "Surtout, ce document aidera les utilisateurs finaux des données à comprendre les implications qu'il y a d'essayer d'utiliser des enregistrements qui peuvent avoir été généralisés pour protéger les espèces sensibles, et comment comprendre le sens de cette généralisation à différentes précisions."
 
 #. type: Title ===
 #: introduction.en.adoc:28
@@ -231,7 +231,7 @@ msgstr "Périmètre d'application"
 #. type: Plain text
 #: introduction.en.adoc:31
 msgid "The term “best practice” generally refers to the best possible way of doing something. It is commonly used in the fields of business management, software engineering, and medicine, and increasingly in government. The term “current best practice” (or best current practice) is more specific in that it indicates the possibility for future developments and better practice. Due to the immaturity of this topic, this publication generally refers to “current” best practice and is sure to mature over time as more institutions adopt and adapt the principles outlined herein."
-msgstr "Le terme « meilleures pratiques » fait généralement référence à la meilleure façon de faire quelque chose. Il est couramment utilisé dans les domaines de la gestion d'entreprise, du génie logiciel et de la médecine, et de plus en plus dans l'administration publique. Le terme « meilleures pratiques actuelles » (ou meilleures pratiques courantes) est plus spécifique dans la mesure où il indique la possibilité de développements futurs et de meilleures pratiques. En raison de l'immaturité de ce sujet, cette publication fait généralement référence aux meilleures pratiques « actuelles » et est certaine de mûrir avec le temps, au fur et à mesure qu’un plus grand nombre d’institutions adopteront et adapteront les principes décrits dans cette dernière."
+msgstr "Le terme « meilleures pratiques » fait généralement référence à la meilleure façon de faire quelque chose. Il est couramment utilisé dans les domaines de la gestion d'entreprise, du génie logiciel et de la médecine, et de plus en plus dans l'administration publique. Le terme « meilleures pratiques actuelles » (ou meilleures pratiques courantes) est plus spécifique dans la mesure où il indique la possibilité de développements futurs et de meilleures pratiques. En raison de l'immaturité de ce sujet, cette publication fait généralement référence aux meilleures pratiques « actuelles » et est certaine de mûrir avec le temps, au fur et à mesure qu’un plus grand nombre d’institutions adopteront et adapteront les principes décrits ici."
 
 #. type: Plain text
 #: introduction.en.adoc:33
@@ -241,7 +241,7 @@ msgstr "Deux questions que ce document et le document précédent n'ont pas couv
 #. type: Plain text
 #: introduction.en.adoc:35
 msgid "Ethics and biodiversity is a topic that has received little coverage, although for hundreds of years biologists have followed implied ethics in their work. The management of data on sensitive data requires considerable ethical practice and in many cases, a lot of trust and collaboration. Often amateur biologists and citizen scientists are aware of the locations of sensitive taxa, and it is up to the biologists to work with these groups to ensure the continued survival of the species. This won’t always be possible as there will always be rogues, but collaboration can work. For example, working with amateur groups to ethically bring rare plants into cultivation so that there is less pressure on the wild populations."
-msgstr "Éthique et biodiversité est un sujet qui a été peu couvert, bien que depuis des centaines d'années, les biologistes aient suivi une éthique implicite dans leur travail. La gestion de données sur des données sensibles nécessite une pratique éthique considérable et, dans de nombreux cas, une grande confiance et une grande collaboration. Souvent, les biologistes amateurs et les scientifiques citoyens sont conscients des emplacements des taxons sensibles, et il appartient aux biologistes de travailler avec ces groupes pour assurer la survie de l'espèce. Cela ne sera pas toujours possible car il y aura toujours des voyous, mais la collaboration peut fonctionner. Par exemple, travailler avec des groupes amateurs pour mettre en culture des plantes rares, de manière éthique, afin de réduire la pression sur les populations sauvages."
+msgstr "Éthique et biodiversité est un sujet qui a été peu couvert, bien que depuis des centaines d'années, les biologistes aient suivi une éthique implicite dans leur travail. La gestion des données sensibles nécessite une pratique éthique considérable et, dans de nombreux cas, une grande confiance et une grande collaboration. Souvent, les biologistes amateurs et les scientifiques citoyens sont conscients des emplacements des taxons sensibles, et il appartient aux biologistes de travailler avec ces groupes pour assurer la survie de l'espèce. Cela ne sera pas toujours possible car il y aura toujours des personnes peu scrupuleuses, mais la collaboration peut fonctionner. Par exemple, travailler avec des groupes amateurs pour mettre en culture des plantes rares, de manière éthique, afin de réduire la pression sur les populations sauvages."
 
 #. type: Plain text
 #: introduction.en.adoc:37
@@ -261,7 +261,7 @@ msgstr "Dix-neuf ans après, les archéologues continuent à y être confrontés
 #. type: Plain text
 #: introduction.en.adoc:44
 msgid "This publication is largely focused on sensitive primary species occurrence data (e.g. museum and herbarium specimen data, observations, images, tracking data), but does have impacts on related data such as population sizes, numbers and viability, habitats and ecosystems, biogeography, traits, bycatch, biosecurity, etc."
-msgstr "Cette publication est essentiellement axée sur les données primaires d'occurrence d'espèces sensibles (par ex. les données de spécimens de muséum et d'herbarium, les observations, les images, les données de suivi), mais a des impacts sur les données connexes telles que tailles de population, nombres et viabilité, habitats et écosystèmes, biogéographie, traits, captures de pêche accessoire, biosécurité, etc."
+msgstr "Cette publication est essentiellement axée sur les données primaires d'occurrence d'espèces sensibles (par ex. les données de spécimens de muséum et d'herbarium, les observations, les images, les données de suivi), mais a des impacts sur les données connexes telles que tailles de population, nombres et viabilité, habitats et écosystèmes, biogéographie, traits, prises accessoires, biosécurité, etc."
 
 #. type: Plain text
 #: introduction.en.adoc:46
@@ -282,7 +282,7 @@ msgstr "L'information sur la biodiversité devraient être librement accessibles
 #. type: Plain text
 #: 100.en.adoc:6
 msgid "Below are a set of high-level principles related to the sharing of data generally and the sharing of sensitive data in particular."
-msgstr "Vous trouverez ci-dessous un ensemble de principes généraux relatifs au partage des données en général et, en particulier, au partage des données sensibles."
+msgstr "Vous trouverez ci-dessous un ensemble de principes généraux relatifs au partage des données en général et au partage des données sensibles en particulier."
 
 #. type: Plain text
 #: 100.en.adoc:8
@@ -307,7 +307,7 @@ msgstr "Toutes les données considérées comme sensibles doivent comporter une 
 #. type: Plain text
 #: 100.en.adoc:13
 msgid "Whenever a data provider receives an application for enhanced access to restricted data, they should avoid assuming continued sensitivity and use it as an opportunity to revisit the determination."
-msgstr "Chaque fois qu'un fournisseur de données reçoit une demande d'accès amélioré à des données restreintes, il doit éviter de présumer que la sensibilité continue et utiliser cette opportunité pour revoir sa décision."
+msgstr "Chaque fois qu'un fournisseur de données reçoit une demande pour un accès accru à des données restreintes, il doit éviter de présumer que la sensibilité persiste et profiter de cette opportunité pour réexaminer sa décision."
 
 #. type: Plain text
 #: 100.en.adoc:16
@@ -317,27 +317,27 @@ msgstr "Si la diffusion des données doit être restreinte, cette restriction ne
 #. type: Plain text
 #: 100.en.adoc:17
 msgid "Documentation is essential for many reasons, and where data have been restricted or generalized, it is important that the reason(s) for the categorization is recorded as metadata that remains with the record."
-msgstr "La documentation est essentielle pour de nombreuses raisons, et lorsque les données ont été restreintes ou généralisées, il est important que la ou les raisons de la catégorisation soient enregistrées en tant que métadonnées qui restent associées à l'enregistrement."
+msgstr "La documentation est essentielle pour de nombreuses raisons, et lorsque les données ont été restreintes ou généralisées, il est important que la ou les raisons de la catégorisation soient enregistrées dans les métadonnées associées à l'enregistrement."
 
 #. type: Plain text
 #: 100.en.adoc:18
 msgid "Where data is restricted or generalized for distribution (such as the name of a collector, textual locality information, etc.), this should be documented by replacing with appropriate wording − the field should not be left blank or null."
-msgstr "Lorsque les données sont restreintes ou généralisées pour la distribution (comme le nom d'un collecteur, des informations textuelles sur la localité, etc.), cela doit être documenté en remplaçant par une formulation appropriée - le champ ne doit pas être laissé vide ou nul."
+msgstr "Lorsque les données sont restreintes ou généralisées pour la distribution (comme le nom d'un collecteur, des informations textuelles sur la localité, etc.), ces informations doivent être remplacées par une formulation appropriée - le champ ne doit pas être laissé vide ou nul."
 
 #. type: Plain text
 #: 100.en.adoc:19
 msgid "There are extremely strong reasons *not* to restrict data on related collections (e.g. collector’s numbers in sequence, collector’s name, etc.) because of the restrictions this places on data quality and data validation procedures, etc."
-msgstr "Il existe des raisons extrêmement fortes pour *ne pas* restreindre les données sur les collections associées (par exemple, les numéros des collectionneurs dans l'ordre, le nom du collectionneur, etc.) en raison des restrictions que cela impose sur la qualité des données et les procédures de validation des données, etc."
+msgstr "Il existe des raisons extrêmement importantes pour *ne pas* restreindre les données sur les collections associées (par exemple, les numéros des collectionneurs dans l'ordre, le nom du collectionneur, etc.) en raison des restrictions que cela impose sur la qualité des données, les procédures de validation des données, etc."
 
 #. type: Plain text
 #: 100.en.adoc:20
 msgid "Users of sensitive data should comply with any and all restrictions of access that the data provider has placed on the data. If granted enhanced access to restricted information, users must not compromise or otherwise infringe the confidentiality of such information."
-msgstr "Les utilisateurs de données sensibles doivent respecter toutes les restrictions d'accès imposées par le fournisseur de données. S'ils bénéficient d'un accès étendu à des renseignements confidentiels, ils ne doivent en aucun cas compromettre ni enfreindre leur confidentialité."
+msgstr "Les utilisateurs de données sensibles doivent respecter toutes les restrictions d'accès imposées par le fournisseur de données. S'ils bénéficient d'un accès accru incluant des renseignements confidentiels, ils ne doivent en aucun cas compromettre ni enfreindre leur confidentialité."
 
 #. type: Plain text
 #: 100.en.adoc:21
 msgid "Data providers should respect the needs of data users to have access to data and documentation in order to determine the ‘fitness for use’ of the data and to ensure that analyses are robust and not misleading."
-msgstr "Les fournisseurs de données doivent respecter le besoin des utilisateurs d'accéder aux données et à la documentation afin de déterminer l'adéquation des données à l'utilisation et de s'assurer que les analyses sont robustes et non trompeuses."
+msgstr "Les fournisseurs de données doivent respecter le besoin des utilisateurs d'accéder aux données et à la documentation nécessaire pour déterminer l'aptitude à l'emploie des données et de s'assurer que les analyses sont robustes et fiables."
 
 #. type: Title ==
 #: 200.en.adoc:1
@@ -401,7 +401,7 @@ msgstr "Critères de détermination de la sensibilité "
 #. type: Plain text
 #: 200.en.adoc:23
 msgid "The National Biodiversity Network (NBN) in the UK (<<oin,Countryside Agencies OIN 2007>>), and the Department of Environment and Conservation in New South Wales, Australia (<<nsw,Department of Environment and Conservation 2007>>) developed detailed sensitivity criteria, and the previous version of this publication (https://doi.org/10.15468/doc-b02j-gt10[Chapman and Oliver 2008^]) relied heavily on the work of those two agencies. Since the publication of the previous _Guide_, both these agencies (https://www.environment.nsw.gov.au/resources/nature/SensitiveSpeciesPolicyDEC09.pdf[DECCW 2009^], https://nbn.org.uk/the-national-biodiversity-network/archive-information/data-exchange-principles/[NBN 2019a^], https://nbn.org.uk/sensitive-data/[NBN 2019b^], https://www.environment.nsw.gov.au/topics/animals-and-plants/wildlife-management/wildlife-policies-and-guidelines/sensitive-species-data[OEH 2019a^]) along with the South African National Biodiversity Institute (http://biodiversityadvisor.sanbi.org/wp-content/uploads/2012/09/SANBI-Biodiversity-Information-Policy-Series-Digital-Access-to-Sensitive-Taxon.pdf[SANBI 2010^], http://biodiversityadvisor.sanbi.org/wp-content/uploads/2017/06/20160819-NSSL-Workshop-Report.pdf[SANBI 2016^]), the Atlas of Living Australia (https://support.ala.org.au/support/solutions/articles/6000195500-what-is-sensitive-data-[ALA 2018a^]) and others, have given a lot of thought to criteria for determining sensitivity within their jurisdictions. Documentation from all of them have contributed greatly to this document."
-msgstr "Le Réseau national de la biodiversité (NBN) au Royaume-Uni (<<oin,Countryside Agencies OIN 2007>>) et le ministère de l'Environnement et de la Conservation de la Nouvelle-Galles du Sud, en Australie (<<nsw,Department of Environment and Conservation 2007>>) ont élaboré des critères de sensibilité détaillés, et la version précédente de cette publication (https://doi.org/10.15468/doc-b02j-gt10[Chapman et Oliver 2008^]) s'appuyait fortement sur les travaux de ces deux organismes. Depuis la publication du précédent _Guide_, ces deux organismes (https://www.environment.nsw.gov.au/topics/animals-and-plants/wildlife-management/wildlife-policies-and-guidelines/sensitive-species-data-policy-wildlife-management[DECCW 2009^], https://nbn.org.uk/the-national-biodiversity-network/archive-information/data-exchange-principles/[NBN 2019a^], https://nbn.org.uk/sensitive-data/[NBN 2019b^]) ainsi que l'Institut national sud-africain de la biodiversité (https://opus.sanbi.org/sanbiserver/api/core/bitstreams/56f77737-4ceb-4e95-8c13-1bd9a13bc373/content[SANBI 2010^], http://biodiversityadvisor.sanbi.org/wp-content/uploads/2017/06/20160819-NSSL-Workshop-Report.pdf[SANBI 2016^]), l'Atlas de la vie en Australie (https://support.ala.org.au/support/solutions/articles/6000195500-what-is-sensitive-data-[ALA 2018a^]) et d'autres encore, ont longuement réfléchi aux critères de détermination de la sensibilité dans leurs juridictions respectives. Leurs contributions documentaires ont grandement enrichi le présent document."
+msgstr "Le Réseau national de la biodiversité (NBN) au Royaume-Uni (<<oin,Countryside Agencies OIN 2007>>) et le ministère de l'Environnement et de la Conservation de la Nouvelle-Galles du Sud, en Australie (<<nsw,Department of Environment and Conservation 2007>>) ont élaboré des critères de sensibilité détaillés, et la version précédente de cette publication (https://doi.org/10.15468/doc-b02j-gt10[Chapman et Oliver 2008^]) s'appuyait fortement sur les travaux de ces deux organismes. Depuis la publication du précédent _Guide_, ces deux organismes (https://www.environment.nsw.gov.au/topics/animals-and-plants/wildlife-management/wildlife-policies-and-guidelines/sensitive-species-data-policy-wildlife-management[DECCW 2009^], https://nbn.org.uk/the-national-biodiversity-network/archive-information/data-exchange-principles/[NBN 2019a^], https://nbn.org.uk/sensitive-data/[NBN 2019b^]) ainsi que l'Institut national sud-africain de la biodiversité (https://opus.sanbi.org/sanbiserver/api/core/bitstreams/56f77737-4ceb-4e95-8c13-1bd9a13bc373/content[SANBI 2010^], http://biodiversityadvisor.sanbi.org/wp-content/uploads/2017/06/20160819-NSSL-Workshop-Report.pdf[SANBI 2016^]), l'Atlas de la vie en Australie (https://support.ala.org.au/support/solutions/articles/6000195500-what-is-sensitive-data-[ALA 2018a^]) et d'autres encore, ont longuement réfléchi aux critères de détermination de la sensibilité dans leurs juridictions respectives. Leurs contributions ont grandement enrichi le présent document."
 
 #. type: Plain text
 #: 200.en.adoc:25
@@ -440,7 +440,7 @@ msgstr "| 1. *Risque de préjudice* | Évaluation de la vulnérabilité du taxon
 #. type: Plain text
 #: 200.en.adoc:44
 msgid "A set of scenarios using Criteria 1 and 2 above to determine triggers for sensitivity of taxa is attached as an <<annex-01,Annex>> to this document."
-msgstr "Un ensemble de scénarios utilisant les critères 1 et 2 ci-dessus pour déterminer les déclencheurs de sensibilité des taxons est joint en tant qu'annexe <<annex-01,Annexe>> à ce document."
+msgstr "Un ensemble de scénarios utilisant les critères 1 et 2 ci-dessus pour déterminer les déclencheurs de sensibilité des taxons est joint en tant qu' <<annex-01,Annexe>> à ce document."
 
 #. type: Plain text
 #: 200.en.adoc:46
@@ -516,13 +516,13 @@ msgid "2+^s|1.1. Is the taxon subject to a harmful human activity?\n\n"
 msgstr "2+^s|1.1. Le taxon est-il soumis à une activité humaine nuisible ?\n\n"
 "^a|*OUI* +\n"
 "↓ +\n"
-"Document justificatif utilisant l’énoncé 1a : +\n"
+"Documentez en utilisant l’énoncé 1a : +\n"
 "_« Le taxon est menacé par une activité humaine nuisible. »_ +\n"
 "↓ +\n"
 "Passer à 1.2\n\n"
 "^a|*NON* +\n"
 "↓ +\n"
-"_« Document justificatif utilisant l’énoncé 1b : +\n"
+"_« Documentez en utilisant l’énoncé 1b : +\n"
 "Il n’existe aucun risque significatif d’activité humaine nuisible. »_ +\n"
 "↓ + \n"
 "*_Le taxon n’est pas sensible_* +\n"
@@ -531,26 +531,26 @@ msgstr "2+^s|1.1. Le taxon est-il soumis à une activité humaine nuisible ?\n\
 "2+^s|1.2. Existe-t-il des preuves établies d’occurrences actuelles ou récentes de l’activité humaine nuisible ?\n\n"
 "^a|*OUI* +\n"
 "↓ +\n"
-"Document justifiant la réponse en utilisant l'énoncé 1c : +\n"
+"Documentez à l'aide de l'énoncé 1c : +\n"
 "_« Il existe des preuves établies de dommages réels ou récents causés au taxon. »_ +\n"
 "↓ +\n"
 "Passer à la question 1.3\n\n"
 "^a|*NON* +\n"
 "↓ +\n"
-"Document justifiant la réponse en utilisant l'énoncé 1d : +\n"
+"Documentez en utilisant l'énoncé 1d : +\n"
 "_« Il n’existe actuellement aucune preuve établie de dommages réels causés au taxon. »_ +\n"
 "↓ +\n"
 "Passer à la question 1.3\n\n"
 "2+^s|1.3. La disponibilité de données connexes sur la biodiversité augmentera-t-elle la probabilité que l'activité humaine nuisible se produise ?\n\n"
 "^a|*OUI* +\n"
 "↓ +\n"
-"Document justifiant l'affirmation selon l'énoncé 1e : +\n"
+"Documentez à l'aide de l'énoncé 1e : +\n"
 "_« La disponibilité des données sur la biodiversité augmentera la probabilité que l'activité humaine nuisible se produise. »_ +\n"
 "↓ +\n"
 "<<table-03,Allez à 2>>\n\n"
 "^a|*NON* +\n"
 "↓ +\n"
-"Document justifiant l'affirmation selon l'énoncé 1f : +\n"
+"Documentez en utilisant l'énoncé 1f : +\n"
 "_« La disponibilité des données sur la biodiversité n'augmentera pas la probabilité que l'activité humaine nuisible se produise. »_ +\n"
 "↓ +\n"
 "<<table-03,Allez à 2>>\n\n"
@@ -604,26 +604,26 @@ msgid "2+^s|2.1. Does the taxon have characteristics that make it significantly 
 msgstr "2+^s|2.1. Le taxon a-t-il des caractéristiques qui le rendent particulièrement vulnérable aux activités humaines nuisibles ?\n\n"
 "^a|*OUI* +\n"
 "↓ +\n"
-"Document justifiant la réponse en utilisant l’énoncé 2a : +\n"
+"Documentez en utilisant l’énoncé 2a : +\n"
 "_« Le taxon présente des caractéristiques qui le rendent particulièrement vulnérable aux activités humaines nuisibles. »_ +\n"
 "↓ +\n"
 "Passer à la question 2.2\n\n"
 "^a|*NON* +\n"
 "↓ +\n"
-"Document justifiant la réponse en utilisant l’énoncé 2b : +\n"
+"Documentez en utilisant l’énoncé 2b : +\n"
 "_« Le taxon n'est pas particulièrement vulnérable aux activités humaines nuisibles. »_ +\n"
 "↓ +\n"
 "Passer à la question 2.2\n\n"
 "2+^s|2.2. Le taxon est-il vulnérable aux activités humaines nuisibles sur l’ensemble de son aire de répartition, ou existe-t-il des zones (comme des aires protégées ou d’autres régions du monde) où le taxon n’est pas exposé au même niveau de risque ?\n\n"
 "^a|*OUI* +\n"
 "↓ +\n"
-"Document justifiant la réponse en utilisant l'énoncé 2c : +\n"
+"Documentez en utilisant l'énoncé 2c : +\n"
 "_« Le taxon est vulnérable aux activités humaines nuisibles sur l'ensemble de son aire de répartition. »_ +\n"
 "↓ +\n"
 "<<table-04,Allez à 3>>\n\n"
 "^a|*NON* +\n"
 "↓ +\n"
-"Document justifiant la réponse en utilisant l'énoncé 2d : +\n"
+"Documentez en utilisant l'énoncé 2d : +\n"
 "_« Le taxon n'est pas vulnérable aux activités humaines nuisibles sur l'ensemble de son aire de répartition *et/ou* il existe des zones où le taxon est présent mais n'est pas exposé à un risque significatif. »_ +\n"
 "↓ +\n"
 "<<table-04,Allez à 3>>\n\n"
@@ -704,52 +704,52 @@ msgid "2+^s|3.1. Is the content and detail of the biodiversity data such that th
 msgstr "2+^s|3.1. Le contenu et le niveau de détail des données sur la biodiversité sont-ils tels que leur diffusion permettrait à quiconque de mener une activité nuisible sur le taxon ou l'attribut ?\n\n"
 "^a|*OUI* +\n"
 "↓ +\n"
-"Document justifiant la réponse en utilisant l'énoncé 3a : +\n"
+"Documentez en utilisant l'énoncé 3a : +\n"
 "_« Le contenu et le niveau de détail des données sont tels que leur diffusion permettrait à quiconque de mener une activité nuisible sur le taxon ou l'attribut. »_ +\n"
 "↓ +\n"
 "Passer à 3.2\n\n"
 "^a|*NON* +\n"
 "↓ +\n"
 "*Données non sensibles* +\n"
-"Document justifiant la réponse en utilisant l'énoncé 3b : +\n"
+"Documentez en utilisant l'énoncé 3b : +\n"
 "_« Le contenu et le niveau de détail des données, s'ils étaient diffusés, ne permettraient *pas* à quiconque de mener une activité nuisible sur le taxon ou l'attribut. »_ +\n"
 "↓ +\n"
 "<<table-05,Passer à 4>>\n\n"
 "2+^s|3.2. Ces renseignements sont-ils déjà dans le domaine public ou déjà connus des personnes ou des groupes susceptibles de mener l'activité nuisible ?\n\n"
 "^a|*OUI* +\n"
 "↓ +\n"
-"Document justifiant la réponse en utilisant l'énoncé 3d : +\n"
+"Documentez en utilisant l'énoncé 3d : +\n"
 "_« L'information est déjà dans le domaine public ou est déjà connue des personnes ou des groupes susceptibles de se livrer à des activités nuisibles. »_ +\n"
 "↓ +\n"
 "Passer à la question 3.3\n\n"
 "^a|*NON* +\n"
-"↓ + Document justifiant la réponse en utilisant l'énoncé 3c : +\n"
+"↓ + Documentez en utilisant l'énoncé 3c : +\n"
 "_« L'information n'est pas dans le domaine public et n'est *pas* déjà connue des personnes ou des groupes susceptibles de se livrer à des activités nuisibles. »_ +\n"
 "↓ +\n"
 "Passer à la question 3.3\n\n"
 "2+^s|3.3. La divulgation nuirait-elle à un partenariat ou à une relation (surtout lorsque le maintien de cette relation est essentiel à la réalisation d'un objectif de conservation précis) ?\n\n"
 "^a|*OUI* +\n"
 "↓ +\n"
-"Document justifiant la position en utilisant l'énoncé 3e : +\n"
+"Documentez en utilisant l'énoncé 3e : +\n"
 "_« La divulgation des données est *susceptible* de nuire à un partenariat ou à une relation dont le maintien est essentiel à la réalisation d'un objectif de conservation précis. »_ +\n"
 "↓ +\n"
 "Passer à la question 3.4\n\n"
 "^a|*NON* +\n"
 "↓ +\n"
-"Document justifiant la position en utilisant l'énoncé 3f : +\n"
-"_« La divulgation des données *ne nuira *pas* à un partenariat ou à une relation essentielle à la conservation. »_ +\n"
+"Documentez en utilisant l'énoncé 3f : +\n"
+"_« La divulgation des données ne nuira *pas* à un partenariat ou à une relation essentielle à la conservation. »_ +\n"
 "↓ +\n"
 "Passer à la question 3.4\n\n"
 "2+^s|3.4. La divulgation permettrait-elle de déterminer l'emplacement des éléments sensibles en les combinant avec d'autres sources d'information publiques ?\n\n"
 "^a|*OUI* +\n"
 "↓ +\n"
-"Document justifiant la réponse en utilisant l'affirmation 3g : +\n"
+"Documentez en utilisant l'affirmation 3g : +\n"
 "_« La divulgation *permettrait* de déterminer l'emplacement des fonctionnalités sensibles en la combinant avec d'autres sources d'information publiques. »_ +\n\n"
 "↓ +\n"
 "<<table-05,Allez à 4>>\n\n"
 "^a|*NON* +\n"
 "↓ +\n"
-"Document justifiant la réponse en utilisant l'affirmation 3h : +\n"
+"Documentez en utilisant l'affirmation 3h : +\n"
 "_« La divulgation *ne permettra pas* de déterminer l'emplacement des fonctionnalités sensibles en la combinant avec d'autres sources d'information publiques. »_ +\n"
 "↓ +\n"
 "<<table-05,Allez à 4>>\n\n"
@@ -827,7 +827,7 @@ msgid "2+^s|4.1. On balance, considering criteria 1 to 3 above and any important
 "*Not Environmentally Sensitive* +\n"
 "↓ +\n"
 "Data should be publicly released\n\n"
-msgstr "2+^s|4.1. Dans l’ensemble, compte tenu des critères 1 à 3 ci-dessus et de tout contexte plus large important, la rétention d’informations augmentera-t-elle le risque de préjudice environnemental ou de préjudice pour une personne vivante ?\n\n"
+msgstr "2+^s|4.1. Dans l’ensemble, compte tenu des critères 1 à 3 ci-dessus et de tout autre contexte important, la rétention d’informations augmentera-t-elle le risque de préjudice environnemental ou de préjudice pour une personne vivante ?\n\n"
 "^a|*OUI* +\n"
 "↓ +\n"
 "Documentez en utilisant la déclaration 4a : +\n"
@@ -840,25 +840,25 @@ msgstr "2+^s|4.1. Dans l’ensemble, compte tenu des critères 1 à 3 ci-dessus 
 "_« Dans l’ensemble, la divulgation des données n’augmentera pas le risque de dommages environnementaux ou de dommages à une personne vivante. »_ +\n"
 "↓ +\n"
 "Aller à 4.5\n\n"
-"2+^s|4.2. Le taxon est-il distinctif et d'une grande importance biologique, soumis à une forte menace d'exploitation/maladie ou à toute autre menace identifiable là où même des informations *générales* sur la localité peuvent menacer le taxon ? Ou la diffusion de n’importe quelle partie du disque pourrait-elle causer un *préjudice irréparable* à l’environnement ou à un individu ?\n\n"
+"2+^s|4.2. Le taxon est-il distinctif et d'une grande importance biologique, soumis à une forte menace d'exploitation/maladie ou à toute autre menace identifiable là où même des informations *générales* sur la localité peuvent menacer le taxon ? Ou la diffusion de n’importe quelle partie de la donnée pourrait-elle causer un *préjudice irréparable* à l’environnement ou à un individu ?\n\n"
 "^a|*OUI* +\n"
 "↓ +\n"
 "Documentez à l'aide de la déclaration 4c, en rassemblant toutes les justifications à l'appui et en documentant la décision de retenir les données : +\n"
-"_« L'espèce est une espèce distincte de haute importance biologique, est fortement menacée d'exploitation/maladie ou autre menace identifiable et même des renseignements généraux sur la localité peuvent menacer le taxon, ou la divulgation de ces informations pourrait causer des dommages irréparables à l'environnement, à un individu ou à une autre caractéristique. »_ +\n"
+"_« L'espèce est une espèce distincte de haute importance biologique, est fortement menacée d'exploitation/maladie ou autre menace identifiable et même des renseignements généraux sur la localité peuvent menacer le taxon, ou la divulgation de ces informations pourrait causer des dommages irréparables à l'environnement, à un individu ou à d'autres composants. »_ +\n"
 "*<<cat1,Catégorie 1>>*\n\n"
 "^a|*NON* +\n"
 "↓ +\n"
 "Aller à 4.3\n\n"
-"2+^s|4.3. Le taxon est-il tel que la fourniture d'emplacements précis à une profondeur inférieure à 0,1 degré (~ 10 km) le soumettrait à des menaces telles que la perturbation et l'exploitation ? Ou le dossier contient-il des informations très sensibles, dont la divulgation pourrait causer un *préjudice extrême* à un individu ou à l'environnement ?\n\n"
+"2+^s|4.3. Le taxon est-il tel que la fourniture d'emplacements précis à une profondeur inférieure à 0,1 degré (~ 10 km) le soumettrait à des menaces telles que la perturbation et l'exploitation ? Ou la donnée contient-elle des informations très sensibles, dont la divulgation pourrait causer un *préjudice extrême* à un individu ou à l'environnement ?\n\n"
 "^a|*OUI* +\n"
 "↓ +\n"
 "Documentez à l'aide de la déclaration 4d, en rassemblant toutes les justifications à l'appui et en documentant la décision de divulguer les données : +\n"
-"_« L'espèce est classée comme très sensible, et la fourniture de localisations précises soumettrait l'espèce à des menaces telles que la perturbation et l'exploitation, et/ou le registre comprend des informations très sensibles, dont la divulgation pourrait causer des dommages extrêmes à l'environnement ou à un individu. »_ +\n"
+"_« L'espèce est classée comme très sensible, et le partage de localisations précises soumettrait l'espèce à des menaces telles que la perturbation et l'exploitation, et/ou le registre comprend des informations très sensibles, dont la divulgation pourrait causer des dommages extrêmes à l'environnement ou à un individu. »_ +\n"
 "*<<cat2,Catégorie 2>>*\n\n"
 "^a|*NON* +\n"
 "↓ +\n"
 "Aller à 4.4\n\n"
-"2+^s|4.4. Le taxon est-il tel que la fourniture d'emplacements précis à une précision inférieure à 0,01 degré (~ 1 km) soumettrait l'espèce à des menaces telles que la collecte ou des dommages délibérés ? Ou le dossier contient-il des renseignements sensibles dont la divulgation pourrait causer un *préjudice* à un individu ou à l'environnement ?\n\n"
+"2+^s|4.4. Le taxon est-il tel que la fourniture d'emplacements précis à une précision inférieure à 0,01 degré (~ 1 km) soumettrait l'espèce à des menaces telles que la collecte ou des dommages délibérés ? Ou la donnée contient-elle des renseignements sensibles dont la divulgation pourrait causer un *préjudice* à un individu ou à l'environnement ?\n\n"
 "^a|*OUI* +\n"
 "↓ +\n"
 "Documentez à l'aide de la déclaration 4e, en rassemblant toutes les justifications à l'appui et en documentant la décision de divulguer les données : +\n"
