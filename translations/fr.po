@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: sensitive-species-guide\n"
 "POT-Creation-Date: 2026-12-08 07:18+0000\n"
-"PO-Revision-Date: 2026-12-18 09:45\n"
+"PO-Revision-Date: 2026-12-18 10:40\n"
 "Last-Translator: \n"
 "Language-Team: French\n"
 "Language: fr_FR\n"
@@ -1983,7 +1983,7 @@ msgstr "4 = 0,0001 degré +\n"
 msgid "etc. +\n\n"
 "or maybe more free text – such as ‘1 minute’, ‘0.1 minute’, ‘1 second’ – depending on how data is stored.\n\n"
 msgstr "etc. +\n\n"
-"ou peut-être davantage de texte libre – comme « 1 minute », « 0,1 minute », « 1 seconde » – selon la façon dont les données sont stockées.\n\n"
+"ou, peut-être, davantage de texte libre – comme « 1 minute », « 0,1 minute », « 1 seconde » – selon la façon dont les données sont stockées.\n\n"
 
 #. type: Title ==
 #: glossary.en.adoc:2
@@ -2033,7 +2033,7 @@ msgstr "[[generalization]]généralisation"
 #. type: Plain text
 #: glossary.en.adoc:9
 msgid "refers here to any modifications carried out to source data to conceal sensitive content, typically by reducing the precision of the data (such as reporting at the level of a watershed, grid or county, citing just the nearest named place, or by deleting some parts of the data). In geographic terms it refers to the conversion of a geographic representation to one with less resolution and less information content; traditionally associated with a change in scale. Also referred elsewhere to as: _fuzzying_, _dummying-up_, etc."
-msgstr "désigne ici toute modification apportée aux données sources visant à dissimuler du contenu sensible, généralement par une réduction de la précision des données (p. ex. en effectuant des regroupements à l’échelle d’un bassin versant, d’une grille ou d’un comté, en indiquant seulement le lieu nommé le plus proche, ou en supprimant certaines parties des données). Dans un contexte géographique, cela renvoie à la conversion d’une représentation géographique en une autre offrant une résolution plus faible et une teneur en information réduite; ce processus est traditionnellement associé à un changement d’échelle. On utilise également d’autres termes pour désigner ce concept, notamment « _floutage_ », « _simplification_ », etc."
+msgstr "désigne ici toute modification apportée aux données sources visant à dissimuler des contenus sensibles, généralement par une réduction de la précision des données (p. ex. en effectuant des regroupements à l’échelle d’un bassin versant, d’une grille ou d’un comté, en indiquant seulement le lieu nommé le plus proche, ou en supprimant certaines parties des données). Dans un contexte géographique, cela renvoie à la conversion d’une représentation géographique en une autre offrant une résolution plus faible et une teneur en information réduite; ce processus est traditionnellement associé à un changement d’échelle. On utilise également d’autres termes pour désigner ce concept, notamment « _floutage_ », « _simplification_ », etc."
 
 #. type: Labeled list
 #: glossary.en.adoc:9
@@ -2044,7 +2044,7 @@ msgstr "[[geographic-coordinates]]coordonnées géographiques"
 #. type: Plain text
 #: glossary.en.adoc:10
 msgid "a measurement of a location on the earth's surface expressed in degrees of latitude and longitude."
-msgstr "une mesure d’un emplacement à la surface de la Terre, exprimée en degrés de latitude et de longitude."
+msgstr "une mesure d’un emplacement sur la surface de la Terre, exprimée en degrés de latitude et de longitude."
 
 #. type: Labeled list
 #: glossary.en.adoc:10
@@ -2088,7 +2088,7 @@ msgstr "[[record-level-metadata]]métadonnées au niveau de l’enregistrement"
 #. type: Plain text
 #: glossary.en.adoc:14
 msgid "refers to documentation at the level of a record rather than for a complete dataset. In this document it largely refers to documentation of the sensitivity status of the record (or the species of which it is a part) along with access constraints pertaining to the record and details of any generalization of the data."
-msgstr "désigne la documentation effectuée au niveau d’une donnée individuelle plutôt que pour un ensemble de données complet. Dans le présent document, il s’agit principalement de la documentation relative au statut de sensibilité de la donnée (ou de l’espèce à laquelle elle se rapporte), aux restrictions d’accès qui lui sont applicables, ainsi qu’aux détails concernant toute généralisation des données."
+msgstr "désigne la documentation effectuée au niveau d’une donnée individuelle plutôt que pour un jeu de données complet. Dans le présent document, il s’agit principalement de la documentation relative au statut de sensibilité de la donnée (ou de l’espèce à laquelle elle se rapporte), aux restrictions d’accès qui lui sont applicables, ainsi qu’aux détails concernant toute généralisation des données."
 
 #. type: Labeled list
 #: glossary.en.adoc:14
@@ -2126,7 +2126,7 @@ msgstr "Le document précédent (https://doi.org/10.15468/doc-b02j-gt10[Chapman 
 #. type: Plain text
 #: acknowledgements.en.adoc:6
 msgid "In addition, I would now like to thank John Wieczorek and Paula Zermoglio, for the on-going support and advice, as well as staff at the GBIF Secretariat, especially Laura Russell and Kyle Copas who oversaw the project."
-msgstr "De plus, je voudrais maintenant remercier John Wieczorek et Paula Zermoglio pour leur soutien et leurs conseils continus, ainsi que le personnel du Secrétariat du GBIF, en particulier Laura Russell et Kyle Copas qui ont supervisé le projet."
+msgstr "De plus, je voudrais remercier John Wieczorek et Paula Zermoglio pour leur soutien et leurs conseils, ainsi que le personnel du Secrétariat du GBIF, en particulier Laura Russell et Kyle Copas qui ont supervisé le projet."
 
 #. type: Title ==
 #: bibliography.en.adoc:2
@@ -2389,7 +2389,7 @@ msgstr "Annexe 1 : Scénarios utilisant les critères 1 et 2 comme déclencheurs
 #. type: Plain text
 #: annex-a.en.adoc:5
 msgid "The following sets of scenarios show how the criteria statements given in the Chapter on <<Determining sensitivity>> may be used to develop summary statements for documenting the reasons why a taxon may be regarded as sensitive. Summary statements should also include supporting rationale, such as specific types of harm, etc. For example, in scenario B, the full statement may read something like:"
-msgstr "Les séries de scénarios suivantes illustrent comment les énoncés de critères présentés au chapitre <<Détermination de la sensibilité>> peuvent servir à élaborer des énoncés sommaires justifiant pourquoi un taxon peut être considéré comme sensible. Ces énoncés sommaires devraient également inclure une justification à l’appui, telle que la mention de types de préjudices particuliers, etc. Par exemple, dans le scénario B, l’énoncé complet pourrait se lire comme suit :"
+msgstr "Les scénarios suivants illustrent comment les énoncés de critères présentés dans le chapitre <<Détermination de la sensibilité>> peuvent servir à élaborer des énoncés sommaires justifiant pourquoi un taxon peut être considéré comme sensible. Ces énoncés sommaires devraient également inclure une justification à l’appui, telle que la mention de types de préjudices particuliers, etc. Par exemple, dans le scénario B, l’énoncé complet pourrait se lire comme suit :"
 
 #. type: Plain text
 #: annex-a.en.adoc:8
@@ -2471,7 +2471,7 @@ msgstr "|*Scénario E*\n\n"
 "|1a : Le taxon est menacé par une activité humaine néfaste.\n\n"
 "|1c : Il existe des preuves établies de dommages réels causés au taxon.\n\n"
 "|1e : La disponibilité de données sur la biodiversité augmentera la probabilité que l’activité humaine néfaste se produise.\n\n"
-"|*Le taxon est exposé à des risques de dommages, des preuves viennent étayer ce constat, et la disponibilité des données influe sur sa présence.*\n\n"
+"|*Le taxon est exposé à des risques de dommages, des preuves viennent étayer ce constat, et la disponibilité des données a une influence sur la survenue de ce phénomène.*\n\n"
 
 #. type: Title ===
 #: annex-a.en.adoc:83
