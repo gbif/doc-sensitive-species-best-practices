@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: sensitive-species-guide\n"
 "POT-Creation-Date: 2026-12-08 07:18+0000\n"
-"PO-Revision-Date: 2026-12-11 15:40\n"
+"PO-Revision-Date: 2026-12-18 07:51\n"
 "Last-Translator: \n"
 "Language-Team: French\n"
 "Language: fr_FR\n"
@@ -1030,7 +1030,7 @@ msgstr "Généralisation de l'information textuelle"
 #. type: Plain text
 #: 300.en.adoc:3
 msgid "In some cases, the information in text fields might be regarded as sensitive under certain circumstances. This may include such information as:"
-msgstr "Dans certains cas, les informations contenues dans les champs de texte peuvent être considérées comme sensibles dans certaines circonstances. Cela peut inclure des renseignements tels que :"
+msgstr "Il se peut que les informations contenues dans les champs de texte puissent être considérées comme sensibles dans certaines circonstances. Cela peut inclure des renseignements tels que :"
 
 #. type: Plain text
 #: 300.en.adoc:5
@@ -1137,7 +1137,7 @@ msgstr "Certains participants à l'enquête ont déclaré accepter que la prése
 #. type: Plain text
 #: 400.en.adoc:10
 msgid "In the fields of data mining and protection of privacy (including of individual privacy in census data), it is generally regarded that bottom-up <<generalization>> is far more practical and scientifically defensible than <<randomization>> (see for example, <<wyc,Wang et al. 2004>>, https://www.ijsr.net/archive/v4i1/SUB15769.pdf[Dalvi and Keole 2015^])."
-msgstr "Dans les domaines de l'exploration de données et de la protection de la vie privée (y compris la vie privée individuelle dans les données de recensement), il est généralement admis que la <<generalization,généralisation>> ascendante est beaucoup plus pratique et scientifiquement défendable que la <<randomization,randomisation>> (voir par exemple, <<wyc,Wang et al. 2004>>, https://www.ijsr.net/archive/v4i1/SUB15769.pdf[Dalvi et Keole 2015^])."
+msgstr "Dans les domaines de l'exploration de données et de la protection de la vie privée (y compris la vie privée des particuliers dans les données de recensement), il est généralement admis que la <<generalization,généralisation>> ascendante est beaucoup plus pratique et scientifiquement défendable que la <<randomization,randomisation>> (voir par exemple, <<wyc,Wang et al. 2004>>, https://www.ijsr.net/archive/v4i1/SUB15769.pdf[Dalvi et Keole 2015^])."
 
 #. type: Plain text
 #: 400.en.adoc:12
@@ -1183,7 +1183,7 @@ msgstr "L'une des exigences les plus courantes pour la généralisation d'inform
 #. type: Plain text
 #: 400.en.adoc:26
 msgid "<<generalization,Generalization>> (at least in a spatial sense) is usually of one of two types, namely:"
-msgstr "<<generalization,Généralisation>> (au moins au sens spatial) est généralement de l'un des deux types suivants :"
+msgstr "<<generalization,Généralisation>> (au moins au sens spatial) est généralement l'un des deux types suivants :"
 
 #. type: Plain text
 #: 400.en.adoc:28
@@ -1193,7 +1193,7 @@ msgstr "Généralisation à une grille (métrique ou géographique)"
 #. type: Plain text
 #: 400.en.adoc:29
 msgid "Generalization to a polygon (socio-political region, country, biogeographic region, watershed)"
-msgstr "Généralisation à une grille (métrique ou géographique)"
+msgstr "Généralisation par polygone (région sociopolitique, pays, région biogéographique, bassin hydrographique)"
 
 #. type: Plain text
 #: 400.en.adoc:31
@@ -1235,7 +1235,7 @@ msgstr "img/web/figure-01.jpg"
 #. type: Plain text
 #: 400.en.adoc:43
 msgid "<<figure-01,Figure 1>> shows two methods that are commonly used to grid data. The first (recommended here) is a geographic grid (e.g. cartographic grids such as those based on geographic coordinates), the second-a metric grid (e.g. Europe Equal Area Grid 2001 – https://epsg.io/19986[EPSG:19986]). How each of these should be handled with respect to determining location and uncertainty, see https://doi.org/10.15468/doc-gg7h-s853[Chapman and Wieczorek (2020)]. We recommend the use of a geographic grid, as discussed below, because of the ease of preparation and documentation, and because biological data being shared via the Darwin Core standard (https://doi.org/10.1371/journal.pone.0029715[Wieczorek et al. 2012]) would need to be converted from a metric grid to a geographic grid before publication, with subsequent loss of precision. However, as noted in https://doi.org/10.15468/doc-gg7h-s853[Chapman and Wieczorek (2020)],"
-msgstr "<<figure-01,Figure 1>> montre deux méthodes couramment utilisées pour griller les données. La première (recommandée ici) est une grille géographique (par exemple des grilles cartographiques telles que celles basées sur des coordonnées géographiques), la seconde une grille métrique (par exemple Europe Equal Area Grid 2001 – https://epsg.io/19986[EPSG:19986]). Comment chacun de ces éléments doit être traité en ce qui concerne la détermination de l'emplacement et de l'incertitude, voir https://doi.org/10.15468/doc-gg7h-s853[Chapman et Wieczorek (2020)]. Nous recommandons l'utilisation d'une grille géographique, comme indiqué ci-dessous, en raison de la facilité de préparation et de documentation, et parce que les données biologiques partagées via la norme Darwin Core (https://doi.org/10.1371/journal.pone.0029715[Wieczorek et al. 2012]) devraient être converties d'une grille métrique en une grille géographique avant publication, avec une perte de précision ultérieure. Cependant, comme indiqué dans https://doi.org/10.15468/doc-gg7h-s853[Chapman et Wieczorek (2020)],"
+msgstr "<<figure-01,Figure 1>> montre deux méthodes couramment utilisées pour griller les données. La première (recommandée ici) est une grille géographique (par exemple des grilles cartographiques telles que celles basées sur des coordonnées géographiques), la seconde une grille métrique (par exemple Europe Equal Area Grid 2001 – https://epsg.io/19986[EPSG:19986]). Voir https://doi.org/10.15468/doc-gg7h-s853[Chapman et Wieczorek (2020)] pour savoir comment chacune de ces méthodes doit être appliquée pour déterminer l'emplacement et l'incertitude. Nous recommandons l'utilisation d'une grille géographique, comme indiqué ci-dessous, en raison de la facilité de préparation et de documentation, et parce que les données biologiques partagées via la norme Darwin Core (https://doi.org/10.1371/journal.pone.0029715[Wieczorek et al. 2012]) devraient être converties d'une grille métrique en une grille géographique avant publication, avec une perte de précision ultérieure. Cependant, comme indiqué dans https://doi.org/10.15468/doc-gg7h-s853[Chapman et Wieczorek (2020)],"
 
 #. type: Plain text
 #: 400.en.adoc:46
@@ -1366,7 +1366,7 @@ msgstr "Documentation et métadonnées"
 #. type: Plain text
 #: 500.en.adoc:4
 msgid "It is important that data is accurately documented so that users and others know exactly what the data represents, and the reliance that can be placed in it. For example, a user needs the information to determine if the data is suitable for the analysis they are about to run. Many data providers reported in the survey (https://doi.org/10.35035/vs84-0p13[Chapman 2006^]) that one reason that they were reluctant to release some of their data was a fear that the data would be misused. If the data isn’t adequately documented, then the likelihood of inadvertent mis-use is greatly increased as the user may use the data in an analysis mistakenly thinking they are getting accurate point records, when in reality, the data had been generalized to a 10 km grid square, and could be anywhere in a 100 square kilometre area. If running a climate modelling algorithm, for example, then this sort of error could result in a quite misleading result. For this reason alone, it is important to data providers, data users, and end users (such as environmental managers, policy makers, etc.) that the data is accurately described."
-msgstr "Il est important que les données soient documentées avec précision, afin que les utilisateurs et les autres parties intéressées sachent exactement ce qu’elles représentent et dans quelle mesure on peut s’y fier. Par exemple, un utilisateur a besoin de cette information pour déterminer si les données conviennent à l’analyse qu’il s’apprête à effectuer. Dans le cadre d’un sondage (https://doi.org/10.35035/vs84-0p13[Chapman 2006^]), de nombreux fournisseurs de données ont indiqué qu’ils hésitaient à diffuser certaines de leurs données par crainte qu’elles ne soient utilisées de manière inappropriée. Si les données ne sont pas documentées adéquatement, le risque d’une utilisation inappropriée involontaire augmente considérablement : un utilisateur pourrait, par erreur, intégrer ces données dans une analyse en croyant disposer de données ponctuelles précises, alors qu’en réalité, elles ont été généralisées à l’échelle d’une maille de grille de 10 km et pourraient correspondre à n’importe quel point à l’intérieur d’une superficie de 100 kilomètres carrés. Dans le cas de l’exécution d’un algorithme de modélisation climatique, par exemple, une telle erreur pourrait mener à des résultats tout à fait trompeurs. Pour cette seule raison, il est essentiel — tant pour les fournisseurs de données que pour les utilisateurs et les utilisateurs finaux (comme les gestionnaires de l’environnement, les décideurs politiques, etc.) — que les données soient décrites avec exactitude."
+msgstr "Il est important que les données soient documentées avec précision, afin que les utilisateurs et les autres parties intéressées sachent exactement ce qu’elles représentent et dans quelle mesure on peut s’y fier. Par exemple, un utilisateur a besoin de cette information pour déterminer si les données conviennent à l’analyse qu’il s’apprête à effectuer. Dans le cadre d’un sondage (https://doi.org/10.35035/vs84-0p13[Chapman 2006^]), de nombreux fournisseurs de données ont indiqué qu’ils hésitaient à diffuser certaines de leurs données par crainte qu’elles ne soient utilisées de manière inappropriée. Si les données ne sont pas documentées adéquatement, le risque d’une utilisation inappropriée involontaire augmente considérablement : un utilisateur pourrait, par erreur, intégrer ces données dans une analyse en croyant disposer de données ponctuelles précises, alors qu’en réalité, elles ont été généralisées à l’échelle d’une maille de grille de 10 km et pourraient correspondre à n’importe quel point à l’intérieur d’une superficie de 100 kilomètres carrés. Dans le cas de l’exécution d’un algorithme de modélisation climatique, par exemple, une telle erreur pourrait mener à des résultats tout à fait trompeurs. Pour cette seule raison, il est essentiel — tant pour les fournisseurs de données que pour les utilisateurs de données et les utilisateurs finaux (comme les gestionnaires de l’environnement, les décideurs politiques, etc.) — que les données soient décrites avec exactitude."
 
 #. type: Plain text
 #: 500.en.adoc:6
