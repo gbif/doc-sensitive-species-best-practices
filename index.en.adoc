@@ -3,8 +3,11 @@ Arthur D. Chapman
 :toc: left
 :toclevels: 3
 :numbered:
-:revnumber: 1.1
-:revdate: {git-metadata-date} {git-metadata-time} {git-metadata-timezone}
+//:revnumber: 1.1
+ifdef::git-metadata-tag[:revnumber: {git-metadata-tag}]
+ifndef::git-metadata-tag[:revnumber: (Draft) {git-metadata-sha-short}]
+//:revdate: {git-metadata-date} {git-metadata-time} {git-metadata-timezone}
+:revdate: {git-metadata-date}
 :title-logo-image: img/web/photo.jpg
 :license: https://creativecommons.org/licenses/by-sa/4.0/
 :xrefstyle: basic
