@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: sensitive-species-guide\n"
 "POT-Creation-Date: 2026-12-08 07:18+0000\n"
-"PO-Revision-Date: 2026-12-18 08:47\n"
+"PO-Revision-Date: 2026-12-18 09:45\n"
 "Last-Translator: \n"
 "Language-Team: French\n"
 "Language: fr_FR\n"
@@ -1517,7 +1517,7 @@ msgstr "Mises en œuvre"
 #. type: Plain text
 #: 700.en.adoc:4
 msgid "Since the publication of the _Guide_ (https://doi.org/10.15468/doc-b02j-gt10[Chapman and Grafton 2008^]), several countries, state and local jurisdictions have developed their own sensitive taxa data policies. Jurisdictions often have individual circumstances (legal, ethical, practical, etc.) that may dictate the way their own policies need to be implemented. In developing your own policies, in addition to relying on this document, you may wish to look at those jurisdictional policies. I would caution, however, in diverting too far away from the criteria and principles laid out in this document, due to the complications that may arise in sharing data, especially through aggregating and publishing initiatives such as GBIF. The main purpose of this document is to encourage the adoption and use of standardized methodologies. Most of the jurisdictional documents will, of necessity, go further than this document which is only based around generalization. This document does not go into other aspects such as the privacy of individuals, licensing, etc. Any derived works should be made publicly accessible and clearly lay out the policies with respect to the publication and sharing of data. Where policies differ to those documented here, those differences should be noted along with explanations as to the reasons for differing."
-msgstr "Depuis la publication du _Guide_ (https://doi.org/10.15468/doc-b02j-gt10[Chapman et Grafton 2008^]), plusieurs pays, États et administrations locales ont élaboré leurs propres politiques concernant les données sur les taxons sensibles. Ces administrations font souvent face à des situations particulières (d’ordre juridique, éthique, pratique, etc.) qui peuvent dicter la manière dont leurs politiques doivent être mises en œuvre. Lorsque vous élaborerez vos propres politiques, vous pourriez, en plus de vous appuyer sur le présent document, examiner celles adoptées par ces administrations. Je vous conseille toutefois de faire preuve de prudence si vous vous éloignez trop des critères et des principes énoncés ici, car cela pourrait entraîner des complications lors du partage des données, notamment dans le cadre d’initiatives d’agrégation et de publication telles que le GBIF. L’objectif principal de ce document est d’encourager l’adoption et l’utilisation de méthodologies normalisées. La plupart des politiques adoptées par les administrations vont, par nécessité, plus loin que le présent document, qui repose essentiellement sur une approche de généralisation. Ce document n’aborde pas d’autres aspects, comme la protection des renseignements personnels ou les questions de licences. Toute œuvre dérivée devrait être rendue accessible au public et exposer clairement les politiques en matière de publication et de partage des données. Lorsque des politiques diffèrent de celles présentées ici, ces divergences doivent être signalées, accompagnées d’une explication des raisons qui les justifient."
+msgstr "Depuis la publication du _Guide_ (https://doi.org/10.15468/doc-b02j-gt10[Chapman et Grafton 2008^]), plusieurs pays, États et administrations locales ont élaboré leurs propres politiques concernant les données sur les taxons sensibles. Ces administrations font souvent face à des situations particulières (d’ordre juridique, éthique, pratique, etc.) qui peuvent dicter la manière dont leurs politiques doivent être mises en œuvre. Lorsque vous élaborerez vos propres politiques, vous pouvez choisir, en plus de vous appuyer sur le présent document, d'examiner celles adoptées par ces administrations. Je vous conseille toutefois de faire preuve de prudence si vous vous éloignez trop des critères et des principes énoncés ici, car cela pourrait entraîner des complications lors du partage des données, notamment dans le cadre d’initiatives d’agrégation et de publication telles que le GBIF. L’objectif principal de ce document est d’encourager l’adoption et l’utilisation de méthodologies normalisées. La plupart des politiques adoptées par les administrations vont, par nécessité, plus loin que le présent document qui repose essentiellement sur une approche de généralisation. Ce document n’aborde pas d’autres aspects, comme la protection des renseignements personnels ou les questions de licences. Toute œuvre dérivée devrait être rendue accessible au public et exposer clairement les politiques en matière de publication et de partage des données. Lorsque des politiques diffèrent de celles présentées ici, ces divergences doivent être signalées et être accompagnées d’une explication justificative."
 
 #. type: Plain text
 #: 700.en.adoc:6
@@ -1528,7 +1528,7 @@ msgstr "Le *South African National Biodiversity Institute* (SANBI) a répertori�
 #: 700.en.adoc:8
 #, no-wrap
 msgid "*Data on population sizes* or numbers of a sensitive taxon or its populations that might influence the rarity value or commercial value of the taxon;\n"
-msgstr "*Données sur la taille des populations* ou les effectifs d’un taxon sensible, ou de ses populations, susceptibles d’influer sur la valeur liée à la rareté ou la valeur commerciale du taxon;\n"
+msgstr "*Données sur la taille des populations* ou les effectifs d’un taxon sensible, ou de ses populations, susceptibles d'influencer la valeur liée à la rareté ou la valeur commerciale du taxon;\n"
 
 #. type: Plain text
 #: 700.en.adoc:9
@@ -1596,7 +1596,7 @@ msgstr "aider les autorités étatiques et fédérales à s’acquitter de leurs
 #. type: Plain text
 #: 700.en.adoc:26
 msgid "assisting State and federal authorities with Australia’s international trade obligations"
-msgstr "aider les autorités des États et les autorités fédérales à l’égard des obligations de l’Australie en matière de commerce international"
+msgstr "aider les autorités des étatiques et fédérales à l’égard des obligations de l’Australie en matière de commerce international"
 
 #. type: Plain text
 #: 700.en.adoc:27
@@ -1606,7 +1606,7 @@ msgstr "contribuer au partage de données détenues en fiducie par un dépositai
 #. type: Plain text
 #: 700.en.adoc:28
 msgid "respect for the differences of approach to sensitive data in jurisdictions across Australia"
-msgstr "respect des différences d'approche à l'égard des données sensibles dans les juridictions de l'Australie"
+msgstr "respect des différences d'approche à l'égard des données sensibles dans les juridictions australiennes"
 
 #. type: Plain text
 #: 700.en.adoc:29
@@ -1621,7 +1621,7 @@ msgstr "Malheureusement, à ce jour, chaque État australien applique des politi
 #. type: Plain text
 #: 700.en.adoc:33
 msgid "The *Australian Department of the Environment* (https://www.environment.gov.au/system/files/resources/246e674a-feb1-4399-a678-be9f4b6a6800/files/sensitive-ecological-data-access-mgt-policy.pdf[Australian Government 2016^]) have adopted the levels of generalization as set out in this document and the policy document provides a number of well worked examples. The policy includes some additional guiding principles including:"
-msgstr "Le ministère de l’Environnement de l’Australie (https://www.environment.gov.au/system/files/resources/246e674a-feb1-4399-a678-be9f4b6a6800/files/sensitive-ecological-data-access-mgt-policy.pdf[Gouvernement australien 2016^]) a adopté les niveaux de généralisation présentés dans le présent document; le document de politique fournit par ailleurs plusieurs exemples détaillés. La politique énonce des principes directeurs supplémentaires, notamment :"
+msgstr "Le ministère de l’Environnement australien (https://www.environment.gov.au/system/files/resources/246e674a-feb1-4399-a678-be9f4b6a6800/files/sensitive-ecological-data-access-mgt-policy.pdf[Gouvernement australien 2016^]) a adopté les niveaux de généralisation présentés dans le présent document; le document de politique fournit par ailleurs plusieurs exemples détaillés. Ce document contient en outre des principes directeurs supplémentaires, notamment :"
 
 #. type: Plain text
 #: 700.en.adoc:35
@@ -1662,12 +1662,12 @@ msgstr "*Examen périodique* : Les responsables des données devraient effectuer
 #. type: Plain text
 #: 700.en.adoc:42
 msgid "One principle that is emphasized by the policy is that if data on the identified sensitivities (e.g. location) is already publicly available, then it is unlikely that data can be considered sensitive."
-msgstr "Un principe mis en avant par la politique est que, si des données relatives aux sensibilités relevées (p. ex. l’emplacement) sont déjà accessibles au public, il est peu probable que ces données puissent être considérées comme sensibles."
+msgstr "Un principe mis en avant par la politique est que, si des données relatives aux sensibilités identifiées (p. ex. l’emplacement) sont déjà accessibles au public, il est peu probable que ces données puissent être considérées comme sensibles."
 
 #. type: Plain text
 #: 700.en.adoc:44
 msgid "The *New South Wales Office of Environment and Heritage* (https://www.environment.nsw.gov.au/resources/nature/SensitiveSpeciesPolicyDEC09.pdf[DECCW 2007^], https://www.environment.nsw.gov.au/topics/animals-and-plants/wildlife-management/wildlife-policies-and-guidelines/sensitive-species-data[OEH 2019a^]) notes that “some threatened species are very sensitive to disturbance and exploitation. Information about the location of these species is considered ‘sensitive’ and OEH will not provide it to third parties, with some limited exceptions. Precise locational information about sensitive species is exempt from freedom of information requests.” Their sensitive data policy has three categorized levels:"
-msgstr "Le *New South Wales Office of Environment and Heritage* (https://www.environment.nsw.gov.au/resources/nature/SensitiveSpeciesPolicyDEC09.pdf[DECCW 2007^], https://www.environment.nsw.gov.au/topics/animals-and-plants/wildlife-management/wildlife-policies-and-guidelines/sensitive-species-data[OEH 2019a^]) souligne que « certaines espèces menacées sont très sensibles aux perturbations et à l’exploitation. Les renseignements concernant l’emplacement de ces espèces sont considérés comme « sensibles » et l’OEH ne les communique pas à des tiers, sauf dans des cas très limités. Les données précises sur la localisation des espèces sensibles sont soustraites aux demandes d’accès à l’information. » Sa politique relative aux données sensibles prévoit trois niveaux de classification :"
+msgstr "Le *New South Wales Office of Environment and Heritage* (https://www.environment.nsw.gov.au/resources/nature/SensitiveSpeciesPolicyDEC09.pdf[DECCW 2007^], https://www.environment.nsw.gov.au/topics/animals-and-plants/wildlife-management/wildlife-policies-and-guidelines/sensitive-species-data[OEH 2019a^]) souligne que « certaines espèces menacées sont très sensibles aux perturbations et à l’exploitation. Les renseignements concernant l’emplacement de ces espèces sont considérés comme « sensibles » et l’OEH ne les communique pas à des tiers, sauf dans des cas très limités. Les données précises sur la localisation des espèces sensibles sont exemptées des obligations de divulgation dans le cadre des demandes d’accès à l’information. » Sa politique relative aux données sensibles prévoit trois niveaux de classification :"
 
 #. type: delimited block _
 #: 700.en.adoc:48
@@ -1708,7 +1708,7 @@ msgstr "*Catégorie 2* :\n"
 #: 700.en.adoc:60
 #, no-wrap
 msgid "records denatured to 0.1° (~10 km) for public web applications\n"
-msgstr "données dont la précision a été réduite à 0,1° (~10 km) pour les applications Web publiques\n"
+msgstr "données dont la précision a été réduite à 0,1° (~10 km) pour les applications Internet publiques\n"
 
 #. type: Plain text
 #: 700.en.adoc:61
@@ -1726,7 +1726,7 @@ msgstr "*Catégorie 3* : \n"
 #: 700.en.adoc:63
 #, no-wrap
 msgid "records denatured to 0.01° (~10 km) for public web applications\n"
-msgstr "données dénaturées à 0,01° (~1 km) pour les applications Web publiques\n"
+msgstr "données dénaturées à 0,01° (~1 km) pour les applications Internet publiques\n"
 
 #. type: Plain text
 #: 700.en.adoc:64
@@ -1737,7 +1737,7 @@ msgstr "dossiers fournis « tels quels » aux clients titulaires d’une licence
 #. type: Plain text
 #: 700.en.adoc:66
 msgid "A list of sensitive species, the category of sensitivity, and the reasons why they are regarded as sensitive is maintained and published on the agency’s website (https://www.environment.nsw.gov.au/topics/animals-and-plants/wildlife-management/wildlife-policies-and-guidelines/sensitive-species-data[OEH 2019a])."
-msgstr "Une liste des espèces sensibles, précisant leur catégorie de sensibilité ainsi que les raisons pour lesquelles elles sont considérées comme telles, est tenue à jour et publiée sur le site Web de l’organisme (https://www.environment.nsw.gov.au/topics/animals-and-plants/wildlife-management/wildlife-policies-and-guidelines/sensitive-species-data[OEH 2019a])."
+msgstr "Une liste des espèces sensibles, précisant leur catégorie de sensibilité ainsi que les raisons pour lesquelles elles sont considérées comme telles, est tenue à jour et publiée sur le site Internet de l’organisme (https://www.environment.nsw.gov.au/topics/animals-and-plants/wildlife-management/wildlife-policies-and-guidelines/sensitive-species-data[OEH 2019a])."
 
 #. type: Plain text
 #: 700.en.adoc:68
@@ -1778,7 +1778,7 @@ msgstr "Amateurs de faune adoptant un comportement intrusif, particulièrement e
 #. type: Plain text
 #: 700.en.adoc:77
 msgid "Trespassing/accessing private property or indigenous protected areas without a permit."
-msgstr "S’introduire sur une propriété privée ou dans des aires autochtones protégées sans permis."
+msgstr "Violation du droit de propriété/accés à une propriété privée ou à des aires autochtones protégées sans permis."
 
 #. type: Plain text
 #: 700.en.adoc:79
@@ -1788,7 +1788,7 @@ msgstr "Le *US Forest Service* (Service des forêts des États-Unis) a mis en pl
 #. type: Plain text
 #: 700.en.adoc:81
 msgid "No specific mention is made of different categories, or of generalizing location information for the public. However, according to https://doi.org/10.1371/journal.pbio.1001634[Hartter et al. (2013)^], the US Forest Service seeks to protect research sites by not disclosing geospatial references along with its data."
-msgstr "Il n’est pas fait mention explicite de différentes catégories, ni de la généralisation des données de localisation destinées au public. Toutefois, selon https://doi.org/10.1371/journal.pbio.1001634[Hartter et al. (2013)^], le Service des forêts des États-Unis cherche à protéger les sites de recherche en ne divulguant pas les références géospatiales avec ses données."
+msgstr "Il n’est pas fait mention explicite de différentes catégories, ni de la généralisation des données de localisation destinées au public. Toutefois, selon https://doi.org/10.1371/journal.pbio.1001634[Hartter et al. (2013)^], le Service des forêts des États-Unis cherche à protéger les sites de recherche en ne divulguant pas leurs références géospatiales avec leurs données."
 
 #. type: Plain text
 #: 700.en.adoc:83
@@ -1806,7 +1806,7 @@ msgstr "*Protection des ressources naturelles* : l’utilisation de l’informat
 #. type: Plain text
 #: 700.en.adoc:89
 msgid "The document recommends that as Canada is a member of GBIF, Canadian organizations, should incorporate the _Guide to Best Practices for Generalising Sensitive Species Occurrence Data_ (https://doi.org/10.15468/doc-b02j-gt10[Chapman and Grafton 2008^]) when assessing their environmental datasets. Without mentioning specific generalization levels, the document does site the categories of generalization in this and the previous Guide."
-msgstr "Le document recommande, étant donné que le Canada est membre du GBIF, que les organisations canadiennes intègrent le _Guide to Best Practices for Generalising Sensitive Species Occurrence Data_ (https://doi.org/10.15468/doc-b02j-gt10[Chapman et Grafton 2008^]) lorsqu’elles évaluent leurs ensembles de données environnementales. Sans préciser de niveaux de généralisation particuliers, le document mentionne tout de même les catégories de généralisation présentées dans ce guide ainsi que dans le précédent."
+msgstr "Etant donné que le Canada est membre du GBIF, le document recommande que les organisations canadiennes intègrent le _Guide to Best Practices for Generalising Sensitive Species Occurrence Data_ (https://doi.org/10.15468/doc-b02j-gt10[Chapman et Grafton 2008^]) lorsqu’elles évaluent leurs ensembles de données environnementales. Sans préciser de niveaux de généralisation particuliers, le document mentionne tout de même les catégories de généralisation présentées dans ce guide ainsi que dans le précédent."
 
 #. type: Plain text
 #: 700.en.adoc:91
@@ -1827,7 +1827,7 @@ msgstr "« iDigBio accepte toutes les données qu’elle reçoit par l’entrem
 #. type: quote
 #: 700.en.adoc:96
 msgid "In many cases, decisions on whether to release data to the public is done on a project to project basis. For example, https://doi.org/10.11646/zootaxa.2393.1.5[Fong and Qiao (2010)^] describe a project to map locations of an endangered species of turtle in China and argue that while this location data is valuable to researchers, it should not be made publicly available due to concerns about the safety of the animals."
-msgstr "Dans bien des cas, la décision de rendre des données accessibles au public est prise au cas par cas, selon le projet. Par exemple, https://doi.org/10.11646/zootaxa.2393.1.5[Fong et Qiao (2010)^] décrivent un projet visant à cartographier les lieux où se trouve une espèce de tortue en voie de disparition en Chine; ils soutiennent que, bien que ces données de localisation soient précieuses pour les chercheurs, elles ne devraient pas être rendues publiques, par souci pour la sécurité des animaux."
+msgstr "Dans bien des cas, la décision de rendre des données accessibles au public est prise au cas par cas, selon le projet. Par exemple, https://doi.org/10.11646/zootaxa.2393.1.5[Fong et Qiao (2010)^] décrivent un projet visant à cartographier les lieux où se trouve une espèce de tortue en voie de disparition en Chine; ils soutiennent que, bien que ces données de localisation soient précieuses pour les chercheurs, elles ne devraient pas être rendues publiques, pour la sécurité des animaux."
 
 #. type: Title ==
 #: afterword.en.adoc:1
@@ -1844,7 +1844,7 @@ msgstr "Dénombrement des taxons sensibles"
 #. type: Plain text
 #: afterword.en.adoc:6
 msgid "Data is already distributed around the globe through duplicate specimens, etc., and although data may be restricted from some institutions, others holding duplicates may be releasing the same information. This may be through ignorance of what may be regarded as sensitive in the home ranges of the taxon concerned as no universal list of what is regarded as ‘sensitive’ is currently available. Difficulties are compounded by the fact that a taxon may be sensitive in one area, but not in another (and indeed may even be an invasive weed or pest species in the second location). If identical data is publicly available through other sources, it cannot be considered sensitive (https://www.environment.gov.au/system/files/resources/246e674a-feb1-4399-a678-be9f4b6a6800/files/sensitive-ecological-data-access-mgt-policy.pdf[Australian Government 2016^])."
-msgstr "Les données sont déjà diffusées à l’échelle mondiale, notamment par l’entremise de spécimens en double; ainsi, bien que l’accès à certaines données puisse être restreint auprès de certains établissements, d’autres détenant des doublons pourraient rendre ces mêmes renseignements accessibles. Cela peut résulter d’une méconnaissance de ce qui est considéré comme « sensible » dans les aires de répartition du taxon concerné, puisqu’il n’existe actuellement aucune liste universelle définissant ce qui est jugé « sensible ». La situation est d’autant plus complexe qu’un taxon peut être considéré comme sensible dans une région, mais pas dans une autre (il peut même s’agir d’une plante envahissante ou d’une espèce nuisible dans cette seconde région). Si des données identiques sont accessibles au public par d’autres sources, elles ne peuvent être considérées comme sensibles (https://www.environment.gov.au/system/files/resources/246e674a-feb1-4399-a678-be9f4b6a6800/files/sensitive-ecological-data-access-mgt-policy.pdf[Gouvernement australien 2016^])."
+msgstr "Les données sont déjà diffusées à l’échelle mondiale, notamment via le partage de spécimens en double exemplaires; ainsi, bien que l’accès à certaines données puisse être restreint par certaines institutions, d’autres détenant des doublons pourraient rendre ces mêmes renseignements accessibles. Cela peut résulter d’une méconnaissance de ce qui est considéré comme « sensible » dans les aires de répartition du taxon concerné, puisqu’il n’existe actuellement aucune liste universelle définissant ce qui est jugé « sensible ». La situation est d’autant plus complexe qu’un taxon peut être considéré comme sensible dans une région, mais pas dans une autre (il peut même s’agir d’une plante envahissante ou d’une espèce nuisible dans cette seconde région). Si des données identiques sont accessibles au public par d’autres sources, elles ne peuvent pas être considérées comme sensibles (https://www.environment.gov.au/system/files/resources/246e674a-feb1-4399-a678-be9f4b6a6800/files/sensitive-ecological-data-access-mgt-policy.pdf[Gouvernement australien 2016^])."
 
 #. type: Plain text
 #: afterword.en.adoc:8
@@ -1854,7 +1854,7 @@ msgstr "Pour ces raisons, il a été recommandé d’établir une liste de taxon
 #. type: Plain text
 #: afterword.en.adoc:10
 msgid "The list should be created using <<table-01,Criteria 1 and 2>> and scenarios in <<annex-01,Annex 1>> and include additional information, such as:"
-msgstr "La liste doit être établie à l’aide des <<table-01,critères 1 et 2>> et des scénarios figurant à l’<<annex-01,Annexe 1>>, et comprendre des renseignements supplémentaires, notamment :"
+msgstr "La liste doit être établie à l’aide des <<table-01,critères 1 et 2>> et des scénarios figurant en<<annex-01,Annexe 1>>, et inclure des renseignements supplémentaires, notamment :"
 
 #. type: Plain text
 #: afterword.en.adoc:12
@@ -1889,12 +1889,12 @@ msgstr "Date de révision"
 #. type: Plain text
 #: afterword.en.adoc:19
 msgid "Jurisdictions may also wish to maintain a similar list for their own purposes, and it is recommended that if they do so, they include the above information in all cases.  The advantages of making the information more broadly available is that it will alert other data custodians that your jurisdiction regards the taxon as potentially sensitive, and alert users that they should take the sensitivity into account when publishing the results of their analyses, etc."
-msgstr "Les administrations pourraient également souhaiter tenir une liste semblable pour leurs propres besoins; le cas échéant, il est recommandé d’y inclure, dans tous les exemples, les renseignements susmentionnés. L’avantage d’élargir l’accès à ces renseignements est que cela informera les autres dépositaires de données que votre administration considère le taxon comme potentiellement sensible, et avisera les utilisateurs de tenir compte de cette sensibilité lorsqu’ils publieront les résultats de leurs analyses, etc."
+msgstr "Les administrations pourraient également souhaiter maintenir une liste semblable pour leurs propres besoins. Dans ce cas, il est recommandé qu'elles y incluent systématiquement les informations mentionnées ci-dessus. L’avantage d’élargir l’accès à ces renseignements est que cela informera les autres dépositaires de données que votre administration considère le taxon comme potentiellement sensible, et avisera les utilisateurs de tenir compte de cette sensibilité lorsqu’ils publieront les résultats de leurs analyses, etc."
 
 #. type: Plain text
 #: afterword.en.adoc:21
 msgid "Any list of potential environmentally sensitive taxa should be regarded as a trigger only and any restrictions on the availability of actual data should be made on a case by case basis taking into account the listed criteria."
-msgstr "Toute liste de taxons potentiellement sensibles sur le plan environnemental ne devrait être considérée que comme un élément déclencheur; par ailleurs, toute restriction relative à l’accès aux données réelles devrait être déterminée au cas par cas, en tenant compte des critères établis."
+msgstr "Toute liste de taxons potentiellement sensibles sur le plan environnemental devrait être considérée seulement comme un élément déclencheur; et toute restriction relative à l’accès aux données réelles devrait être décidée au cas par cas, en tenant compte des critères établis."
 
 #. type: Title ===
 #: afterword.en.adoc:22
@@ -1905,7 +1905,7 @@ msgstr "Recommandations relatives aux métadonnées"
 #. type: Plain text
 #: afterword.en.adoc:25
 msgid "A number of recommendations have been made to Biodiversity Information Standards (TDWG) for the inclusion of extra fields to the https://dwc.tdwg.org/terms/#location[Darwin Core Location Class^] (TDWG 2018). The recommendations included:"
-msgstr "Un certain nombre de recommandations ont été formulées auprès de Biodiversity Information Standards (TDWG) concernant l’ajout de champs supplémentaires à la classe « Location » du Darwin Core (https://dwc.tdwg.org/terms/#location[Darwin Core Location Class^]) (TDWG 2018). Ces recommandations comprenaient :"
+msgstr "Un certain nombre de recommandations ont été formulées auprès de Biodiversity Information Standards (TDWG) concernant l’ajout de champs supplémentaires à la classe « Location » du Darwin Core (https://dwc.tdwg.org/terms/#location[Darwin Core Location Class^]) (TDWG 2018). Ces recommandations comprennent :"
 
 #. type: Named 'caption' AttributeList argument for style 'caption'
 #: afterword.en.adoc:28
@@ -1917,7 +1917,7 @@ msgstr "Tableau 8. "
 #: afterword.en.adoc:29
 #, no-wrap
 msgid "Recommendations on extension to Darwin Core for Sensitive Taxa"
-msgstr "Recommandations concernant l'extension du noyau de Darwin aux taxons sensibles"
+msgstr "Recommandations concernant l'extension pour les taxons sensibles du Darwin Core"
 
 #. type: Table
 #: afterword.en.adoc:46
@@ -1931,7 +1931,7 @@ msgid "| Field | Comments\n\n"
 "a| The scale or the precision of the data made available via the Darwin Core record – may be done as coordinate precision, e.g.\n\n"
 msgstr "| Champ | Commentaires\n\n"
 "| dataSensitiveIndicator | Indicateur (O/N) précisant si l’observation est sensible.\n\n"
-"| dataSensitiveReason | La raison principale pour laquelle les données sont considérées comme sensibles. Le format suggéré est soit une liste de sélection dont les valeurs sont tirées des critères 1 à 4 ci-dessus, soit un champ texte regroupant les énoncés 1a à 4g associés à ces critères.\n\n"
+"| dataSensitiveReason | La raison principale pour laquelle les données sont considérées comme sensibles. Le format suggéré est soit une liste de sélection dont les valeurs sont issues des critères 1 à 4 ci-dessus, soit un champ texte regroupant les énoncés 1a à 4g associés à ces critères.\n\n"
 "| dataSensitiveComments | Renseignements supplémentaires en texte libre concernant la ou les raisons, ou la justification, ayant mené à déterminer la pertinence des critères pour cet enregistrement, tel que recommandé ci-dessus.\n\n"
 "| sensitiveDateForReview | Champ de date indiquant quand le caractère sensible de l’enregistrement devrait être réévalué. Ceci est particulièrement important lorsque la sensibilité est temporaire (p. ex. en attendant la publication des résultats).\n\n"
 "a| precisionDataProvided \n\n"
