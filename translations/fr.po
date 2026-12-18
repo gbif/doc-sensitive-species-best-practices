@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: sensitive-species-guide\n"
-"POT-Creation-Date: 2026-12-08 07:18+0000\n"
-"PO-Revision-Date: 2026-12-18 10:40\n"
+"POT-Creation-Date: 2026-12-18 12:59+0000\n"
+"PO-Revision-Date: 2026-12-18 13:04\n"
 "Last-Translator: \n"
 "Language-Team: French\n"
 "Language: fr_FR\n"
@@ -28,7 +28,7 @@ msgid "Arthur D. Chapman"
 msgstr "Arthur D. Chapman"
 
 #. type: Plain text
-#: index.en.adoc:17
+#: index.en.adoc:20
 msgid "languageLinks:combined[]"
 msgstr "languageLinks:combined[]"
 
@@ -124,8 +124,8 @@ msgstr "Contrôle du document"
 
 #. type: Plain text
 #: colophon.en.adoc:37
-msgid "Version 1.1, May 2023"
-msgstr "Version 1.1, mai 2023"
+msgid "{revnumber}, published {revdate}."
+msgstr "{revnumber}, publié le {revdate}."
 
 #.  NB Previous version uses spelling "Generalising"
 #. type: Plain text
