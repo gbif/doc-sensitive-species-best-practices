@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: sensitive-species-guide\n"
 "POT-Creation-Date: 2026-12-08 07:18+0000\n"
-"PO-Revision-Date: 2026-12-08 12:21\n"
+"PO-Revision-Date: 2026-12-18 10:40\n"
 "Last-Translator: \n"
 "Language-Team: French\n"
 "Language: fr_FR\n"
@@ -20,7 +20,7 @@ msgstr ""
 #: index.en.adoc:1
 #, no-wrap
 msgid "Current Best Practices for Generalizing Sensitive Species Occurrence Data"
-msgstr "Les bonnes pratiques actuelles pour la généralisation des données d'occurrences d'espèces sensibles"
+msgstr "Les meilleures pratiques actuelles pour la généralisation des données d'occurrences d'espèces sensibles"
 
 #. type: Plain text
 #: index.en.adoc:3
@@ -53,7 +53,7 @@ msgstr "Suggestion de citation"
 #. type: Plain text
 #: colophon.en.adoc:11
 msgid "Chapman AD (2020) Current Best Practices for Generalizing Sensitive Species Occurrence Data. Copenhagen: GBIF Secretariat. https://doi.org/10.15468/doc-5jp4-5g10."
-msgstr "Chapman AD (2020) Les bonnes pratiques actuelles pour la généralisation des données d'occurrences d'espèces sensibles. Copenhagen: GBIF Secretariat. https://doi.org/10.15468/doc-5jp4-5g10."
+msgstr "Chapman AD (2020) Les meilleures pratiques actuelles pour la généralisation des données d'occurrences d'espèces sensibles. Copenhague: Secrétariat du GBIF. https://doi.org/10.15468/doc-5jp4-5g10."
 
 #. type: Title ===
 #: colophon.en.adoc:12
@@ -103,7 +103,7 @@ msgstr "Licence"
 #. type: Plain text
 #: colophon.en.adoc:29
 msgid "The document _Current Best Practices for Generalizing Sensitive Species Occurrence Data_ is licensed under https://creativecommons.org/licenses/by-sa/4.0[Creative Commons Attribution-ShareAlike 4.0 Unported License]."
-msgstr "Le document _Les bonnes pratiques actuelles pour la généralisation des données sur les espèces sensibles_ est sous la licence https://creativecommons.org/licenses/by-sa/4.0[Creative Commons Attribution-Partage dans les Mêmes Conditions 4.0 Unported Licence]."
+msgstr "Le document _Les meilleures pratiques actuelles pour la généralisation des données sur les espèces sensibles_ est sous la licence https://creativecommons.org/licenses/by-sa/4.0[Creative Commons Attribution-Partage dans les Mêmes Conditions 4.0 Unported Licence]."
 
 #. type: Title ===
 #: colophon.en.adoc:30
@@ -162,13 +162,13 @@ msgstr "Introduction"
 #. type: Plain text
 #: introduction.en.adoc:4
 msgid "The unprotected distribution of Sensitive Primary Species Occurrence Data (for example the exact localities of rare, endangered or commercially valuable taxa) was a concern of https://www.gbif.org[GBIF] – the Global Biodiversity Information Facility – from its beginning. The GBIF Secretariat has a vested interest in making data available via its portals, but at the same time respecting the wishes of data providers to restrict information on sensitive taxa. In early 2006, GBIF initiated a process to address this issue, especially in relation to data to be shared through the GBIF network and made visible through https://www.gbif.org[GBIF.org^] and other data aggregating initiatives."
-msgstr "La distribution non protégée des données primaires d'occurrences d'espèces sensibles (par exemple la localisation exacte des espèces rares, des taxons en danger ou à valeur commerciale) était une préoccupation du https://www.gbif.org[GBIF] – Global Biodiversity Information Facility - (Système mondial d'information sur la biodiversité) depuis ses débuts. Le secrétariat du GBIF a tout intérêt à rendre les données disponibles via ses portails, tout en respectant la volonté des fournisseurs de données de restreindre l'information sur les taxons sensibles. Début 2006, le GBIF a initié un processus pour résoudre ce problème, particulièrement en ce qui concerne les données partagées via le réseau GBIF et rendues visibles via https://www.gbif.org[GBIF.org^] et d'autres initiatives d'agrégation des données."
+msgstr "La distribution non protégée des données primaires d'occurrences d'espèces sensibles (par exemple la localisation exacte des espèces rares, des taxons en danger ou à valeur commerciale) était une préoccupation du https://www.gbif.org[GBIF] – Global Biodiversity Information Facility - (Système mondial d'information sur la biodiversité) depuis ses débuts. Le Secrétariat du GBIF a un intérêt marqué à rendre les données disponibles via ses portails, tout en respectant la volonté des fournisseurs de données de restreindre l'accès aux informations sur les taxons sensibles. Début 2006, le GBIF a initié un processus pour résoudre ce problème, particulièrement en ce qui concerne les données partagées via le réseau GBIF et rendues visibles via https://www.gbif.org[GBIF.org^] et d'autres initiatives d'agrégation des données."
 
 #.  Previous edition uses "Generalising" spelling
 #. type: Plain text
 #: introduction.en.adoc:7
 msgid "This resulted in the https://doi.org/10.15468/doc-b02j-gt10[_Guide to Best Practices for Generalising Sensitive Primary Species Occurrence Data_^]. That document relied heavily on the results of an online survey conducted through https://www.surveymonkey.com[Survey Monkey] and subsequent workshops whose reports were originally made available on the GBIF website (https://doi.org/10.35035/vs84-0p13[Chapman 2006^])."
-msgstr "Cela s'est traduit par le https://doi.org/10.15468/doc-b02j-gt10[_Guide des bonnes pratiques pour la généralisation des données sur les occurrences d'espèces sensibles_^]. Ce document s'est largement appuyé sur les résultats d'une enquête en ligne menée sur https://www.surveymonkey.com[Survey Monkey] et les ateliers qui suivirent, dont les rapports ont été initialement publiés sur le site Web du GBIF (https://doi.org/10.35035/vs84-0p13[Chapman 2006^])."
+msgstr "Cela s'est traduit par le https://doi.org/10.15468/doc-b02j-gt10[_Guide des meilleures pratiques pour la généralisation des données sur les occurrences d'espèces sensibles_^]. Ce document s'est largement appuyé sur les résultats d'une enquête en ligne menée sur https://www.surveymonkey.com[Survey Monkey] et les ateliers qui suivirent, dont les rapports ont été initialement publiés sur le site Web du GBIF (https://doi.org/10.35035/vs84-0p13[Chapman 2006^])."
 
 #. type: Plain text
 #: introduction.en.adoc:9
@@ -178,12 +178,12 @@ msgstr "Un rapport final sur le traitement des données primaires sur les occurr
 #. type: Plain text
 #: introduction.en.adoc:11
 msgid "The final step in that process was to develop a _Guide to Best Practices for Primary Species Occurrence Data_. That document was proposed as an overriding guideline for institutions, data providers and GBIF Nodes to use to develop their own in-house guidelines. Organizations and institutions were encouraged to produce their own internal documents that incorporated the practices outlined in the _Guide_ and related documents such as the https://doi.org/10.15468/doc-2zpf-zf42[_Guide to Best Practices for Georeferencing_^] (Chapman and Wieczorek 2006) and incorporate them into their own working environment. Unfortunately, not as many institutions have taken up the challenge and produced their own internal documents as we had hoped. Two key agencies that have done so, however, are SANBI in South Africa (http://biodiversityadvisor.sanbi.org/wp-content/uploads/2012/09/SANBI-Biodiversity-Information-Policy-Series-Digital-Access-to-Sensitive-Taxon.pdf[SANBI 2010^]) and the Atlas of Living Australia (https://www.ala.org.au/wp-content/uploads/2010/07/ALA-sensitive-data-report-and-proposed-policy-v1.1.pdf[Tann and Flemons 2009^], https://support.ala.org.au/support/solutions/articles/6000195500-what-is-sensitive-data-[ALA 2018a^]) (see <<Implementations,Implementations>>)."
-msgstr "La dernière étape de ce processus consistait à élaborer un _Guide des bonnes pratiques pour les données primaires sur les occurrences d'espèces_. Ce document a été proposé comme directive importante pour les institutions, les fournisseurs de données et les nœuds GBIF à utiliser pour élaborer leurs propres lignes directrices internes. Les organisations et les institutions ont été encouragées à produire leurs propres documents internes en prenant en compte les pratiques décrites dans le _Guide_ et les documents connexes tels que le https://doi.org/10.15468/doc-2zpf-zf42[_Guide des bonnes pratiques pour le géoréférencement_^] (Chapman et Wieczorek 2006) et les incorporer dans leur propre environnement de travail. Malheureusement, pas autant d'institutions que nous l'avions espéré n'ont relevé le défi et produit leurs propres documents internes. Toutefois, deux agences clés l'ont fait : SANBI en Afrique du Sud (https://opus.sanbi.org/bitstreams/adce370f-bbfe-4ee5-b869-f401efb416d9/download[SANBI 2010^]) et Atlas of Living Australia (https://www.ala.org.au/wp-content/uploads/2010/07/ALA-sensitive-data-report-and-proposed-policy-v1.1.pdf[Tann and Flemons 2009^], https://support.ala.org.au/support/solutions/articles/6000195500-what-is-sensitive-data-[ALA 2018a^]) (voir <<Implementations,Implementations>>)."
+msgstr "La dernière étape de ce processus consistait à élaborer un _Guide des meilleures pratiques pour les données primaires sur les occurrences d'espèces_. Ce document a été proposé comme ligne directrice prépondérante pour les institutions, les fournisseurs de données et les nœuds GBIF à utiliser pour élaborer leurs propres lignes directrices internes. Les organisations et les institutions ont été encouragées à produire leurs propres documents internes en prenant en compte les pratiques décrites dans le _Guide_ et les documents connexes tels que le https://doi.org/10.15468/doc-2zpf-zf42[_Guide des meilleures pratiques pour le géoréférencement_^] (Chapman et Wieczorek 2006) et les incorporer dans leur propre contexte professionel. Malheureusement, pas autant d'institutions que nous l'avions espéré n'ont relevé le défi et produit leurs propres documents internes. Toutefois, deux agences clés l'ont fait : SANBI en Afrique du Sud (https://opus.sanbi.org/bitstreams/adce370f-bbfe-4ee5-b869-f401efb416d9/download[SANBI 2010^]) et Atlas of Living Australia (https://www.ala.org.au/wp-content/uploads/2010/07/ALA-sensitive-data-report-and-proposed-policy-v1.1.pdf[Tann and Flemons 2009^], https://support.ala.org.au/support/solutions/articles/6000195500-what-is-sensitive-data-[ALA 2018a^]) (voir <<Implementations,Implementations>>)."
 
 #. type: Plain text
 #: introduction.en.adoc:13
 msgid "It is also important to understand the possible impact that approaches for restricting sensitive data may have on biodiversity science and, while restricting the availability or resolution of certain data, not overly restricting the uses to which the data may be put. For that reason, a set of principles are elucidated below. Key among these is the need to make biodiversity information freely available wherever possible, in the interests of science, the environment and biodiversity itself."
-msgstr "Il est également important de comprendre l'impact possible que les approches de restriction des données sensibles peuvent avoir sur la science de la biodiversité et, tout en limitant la disponibilité ou la résolution de certaines données, ne pas restreindre excessivement les utilisations pour lesquelles les données peuvent être faites. Pour cette raison, un ensemble de principes est expliqué ci-dessous. L'un des principaux entre eux est la nécessité de rendre l'information sur la biodiversité librement disponible dans la mesure du possible, dans l'intérêt de la science, de l'environnement et de la biodiversité elle-même."
+msgstr "Il est également important de comprendre l'impact possible que les approches de restriction des données sensibles peuvent avoir sur la science de la biodiversité et, tout en limitant la disponibilité ou la résolution de certaines données, ne pas restreindre excessivement les utilisations pour lesquelles les données peuvent être faites. Pour cette raison, un ensemble de principes est expliqué ci-dessous. L'un des plus importants est la nécessité de rendre l'information sur la biodiversité librement disponible dans la mesure du possible, dans l'intérêt de la science, de l'environnement et de la biodiversité elle-même."
 
 #. type: Plain text
 #: introduction.en.adoc:15
@@ -199,28 +199,28 @@ msgstr "Objectifs"
 #. type: Plain text
 #: introduction.en.adoc:19
 msgid "This document aims to provide best practice (or best current practice) for dealing with sensitive primary species occurrence data, and provide guidance on how to make as much data available without at the same time opening up the species to harm because data has been placed in the public domain."
-msgstr "Ce document vise à fournir des bonnes pratiques (ou les bonnes pratiques actuelles) pour traiter des données primaires d'occurrence d'espèces sensibles, et fournir des conseils sur la façon de mettre à disposition le plus de données sans en même temps exposer l'espèce à des dommages parce que les données ont été placées dans le domaine public."
+msgstr "Ce document vise à fournir les meilleures pratiques (ou les meilleures pratiques actuelles) pour traiter les données primaires d'occurrence d'espèces sensibles, et à fournir des conseils sur la manière de mettre à disposition le plus grand nombre possible de données sans pour autant exposer les espèces concernées à des risques liés au placement des données dans le domaine public."
 
 #. type: Plain text
 #: introduction.en.adoc:21
 msgid "It is now more than a decade since the first _Guide_ was published, and this new publication is designed to bring those practices up to date and to incorporate the experiences gained by institutions that have implemented the _Guide_ in whole or in part."
-msgstr "Cela fait maintenant plus d'une décennie que le premier _Guide_ a été publié, et cette nouvelle publication a pour but de mettre à jour ces pratiques et d'intégrer les expériences acquises par les institutions qui ont mis en œuvre le _Guide_ en tout ou partie."
+msgstr "Cela fait maintenant plus d'une décennie que le premier _Guide_ a été publié, et cette nouvelle publication a pour but de mettre à jour ces pratiques et d'intégrer les expériences acquises par les institutions qui ont mis en œuvre le _Guide_ en totalité ou en partie."
 
 #. type: Title ===
 #: introduction.en.adoc:22
 #, no-wrap
 msgid "Audience"
-msgstr "Publics"
+msgstr "Audience"
 
 #. type: Plain text
 #: introduction.en.adoc:25
 msgid "This work is designed for those who need, or want to know how they can best make as much data available on sensitive taxa as possible without that published data leading to harm to the species. This document is also for individuals or organizations faced with developing a policy on dealing with sensitive primary species occurrence data and writing in-house documentation consistent with current best practice."
-msgstr "Ce travail est conçu pour ceux qui ont besoin ou veulent savoir comment ils peuvent mettre au mieux à disposition autant de données que possible sur les taxons sensibles sans que ces données publiées ne nuisent à l'espèce. Ce document s'adresse également aux personnes ou aux organisations confrontées à l'élaboration d'une politique sur le traitement des données primaires d'occurrence d'espèces sensibles et à la rédaction d'une documentation interne conforme aux bonnes pratiques actuelles."
+msgstr "Ce travail est conçu pour ceux qui ont besoin ou veulent savoir comment ils peuvent partager au mieux autant de données que possible sur les taxons sensibles sans que les données publiées ne nuisent à l'espèce. Ce document s'adresse également aux personnes ou aux organisations devant élaborer une politique sur le traitement des données primaires d'occurrence d'espèces sensibles et rédiger une documentation interne conforme aux meilleures pratiques actuelles."
 
 #. type: Plain text
 #: introduction.en.adoc:27
 msgid "Above all, this document will help end users of the data to understand the implications of trying to use records that may have been generalized to protect sensitive species, and how to understand the meaning of generalization at different precisions."
-msgstr "Surtout, ce document aidera les utilisateurs finaux des données à comprendre les implications qu'il y a à essayer d'utiliser des enregistrements qui peuvent avoir été généralisés pour protéger les espèces sensibles, et comment comprendre le sens de cette généralisation à différentes précisions."
+msgstr "Surtout, ce document aidera les utilisateurs finaux des données à comprendre les implications qu'il y a d'essayer d'utiliser des enregistrements qui peuvent avoir été généralisés pour protéger les espèces sensibles, et comment comprendre le sens de cette généralisation à différentes précisions."
 
 #. type: Title ===
 #: introduction.en.adoc:28
@@ -231,7 +231,7 @@ msgstr "Périmètre d'application"
 #. type: Plain text
 #: introduction.en.adoc:31
 msgid "The term “best practice” generally refers to the best possible way of doing something. It is commonly used in the fields of business management, software engineering, and medicine, and increasingly in government. The term “current best practice” (or best current practice) is more specific in that it indicates the possibility for future developments and better practice. Due to the immaturity of this topic, this publication generally refers to “current” best practice and is sure to mature over time as more institutions adopt and adapt the principles outlined herein."
-msgstr "Le terme « bonnes pratiques » fait généralement référence à la meilleure façon de faire quelque chose. Il est couramment utilisé dans les domaines de la gestion d'entreprise, du génie logiciel et de la médecine, et de plus en plus dans l'administration publique. Le terme « bonnes pratiques actuelles » (ou meilleures pratiques courantes) est plus spécifique dans la mesure où il indique la possibilité de développements futurs et de meilleures pratiques. En raison de l'immaturité de ce sujet, cette publication fait généralement référence aux bonnes pratiques « actuelles » et est certaine de mûrir avec le temps, au fur et à mesure qu’un plus grand nombre d’institutions adopteront et adapteront les principes décrits dans cette dernière."
+msgstr "Le terme « meilleures pratiques » fait généralement référence à la meilleure façon de faire quelque chose. Il est couramment utilisé dans les domaines de la gestion d'entreprise, du génie logiciel et de la médecine, et de plus en plus dans l'administration publique. Le terme « meilleures pratiques actuelles » (ou meilleures pratiques courantes) est plus spécifique dans la mesure où il indique la possibilité de développements futurs et de meilleures pratiques. En raison de l'immaturité de ce sujet, cette publication fait généralement référence aux meilleures pratiques « actuelles » et est certaine de mûrir avec le temps, au fur et à mesure qu’un plus grand nombre d’institutions adopteront et adapteront les principes décrits ici."
 
 #. type: Plain text
 #: introduction.en.adoc:33
@@ -241,7 +241,7 @@ msgstr "Deux questions que ce document et le document précédent n'ont pas couv
 #. type: Plain text
 #: introduction.en.adoc:35
 msgid "Ethics and biodiversity is a topic that has received little coverage, although for hundreds of years biologists have followed implied ethics in their work. The management of data on sensitive data requires considerable ethical practice and in many cases, a lot of trust and collaboration. Often amateur biologists and citizen scientists are aware of the locations of sensitive taxa, and it is up to the biologists to work with these groups to ensure the continued survival of the species. This won’t always be possible as there will always be rogues, but collaboration can work. For example, working with amateur groups to ethically bring rare plants into cultivation so that there is less pressure on the wild populations."
-msgstr "Éthique et biodiversité est un sujet qui a été peu couvert, bien que depuis des centaines d'années, les biologistes aient suivi une éthique implicite dans leur travail. La gestion de données sur des données sensibles nécessite une pratique éthique considérable et, dans de nombreux cas, une grande confiance et une grande collaboration. Souvent, les biologistes amateurs et les scientifiques citoyens sont conscients des emplacements des taxons sensibles, et il appartient aux biologistes de travailler avec ces groupes pour assurer la survie de l'espèce. Cela ne sera pas toujours possible car il y aura toujours des voyous, mais la collaboration peut fonctionner. Par exemple, travailler avec des groupes amateurs pour mettre en culture des plantes rares, de manière éthique, afin de réduire la pression sur les populations sauvages."
+msgstr "Éthique et biodiversité est un sujet qui a été peu couvert, bien que depuis des centaines d'années, les biologistes aient suivi une éthique implicite dans leur travail. La gestion des données sensibles nécessite une pratique éthique considérable et, dans de nombreux cas, une grande confiance et une grande collaboration. Souvent, les biologistes amateurs et les scientifiques citoyens sont conscients des emplacements des taxons sensibles, et il appartient aux biologistes de travailler avec ces groupes pour assurer la survie de l'espèce. Cela ne sera pas toujours possible car il y aura toujours des personnes peu scrupuleuses, mais la collaboration peut fonctionner. Par exemple, travailler avec des groupes amateurs pour mettre en culture des plantes rares, de manière éthique, afin de réduire la pression sur les populations sauvages."
 
 #. type: Plain text
 #: introduction.en.adoc:37
@@ -261,7 +261,7 @@ msgstr "Dix-neuf ans après, les archéologues continuent à y être confrontés
 #. type: Plain text
 #: introduction.en.adoc:44
 msgid "This publication is largely focused on sensitive primary species occurrence data (e.g. museum and herbarium specimen data, observations, images, tracking data), but does have impacts on related data such as population sizes, numbers and viability, habitats and ecosystems, biogeography, traits, bycatch, biosecurity, etc."
-msgstr "Cette publication est essentiellement axée sur les données primaires d'occurrence d'espèces sensibles (par ex. les données de spécimens de muséum et d'herbarium, les observations, les images, les données de suivi), mais a des impacts sur les données connexes telles que tailles de population, nombres et viabilité, habitats et écosystèmes, biogéographie, traits, captures de pêche accessoire, biosécurité, etc."
+msgstr "Cette publication est essentiellement axée sur les données primaires d'occurrence d'espèces sensibles (par ex. les données de spécimens de muséum et d'herbarium, les observations, les images, les données de suivi), mais a des impacts sur les données connexes telles que tailles de population, nombres et viabilité, habitats et écosystèmes, biogéographie, traits, prises accessoires, biosécurité, etc."
 
 #. type: Plain text
 #: introduction.en.adoc:46
@@ -282,7 +282,7 @@ msgstr "L'information sur la biodiversité devraient être librement accessibles
 #. type: Plain text
 #: 100.en.adoc:6
 msgid "Below are a set of high-level principles related to the sharing of data generally and the sharing of sensitive data in particular."
-msgstr "Vous trouverez ci-dessous un ensemble de principes généraux relatifs au partage des données en général et, en particulier, au partage des données sensibles."
+msgstr "Vous trouverez ci-dessous un ensemble de principes généraux relatifs au partage des données en général et au partage des données sensibles en particulier."
 
 #. type: Plain text
 #: 100.en.adoc:8
@@ -307,7 +307,7 @@ msgstr "Toutes les données considérées comme sensibles doivent comporter une 
 #. type: Plain text
 #: 100.en.adoc:13
 msgid "Whenever a data provider receives an application for enhanced access to restricted data, they should avoid assuming continued sensitivity and use it as an opportunity to revisit the determination."
-msgstr "Chaque fois qu'un fournisseur de données reçoit une demande d'accès amélioré à des données restreintes, il doit éviter de présumer que la sensibilité continue et utiliser cette opportunité pour revoir sa décision."
+msgstr "Chaque fois qu'un fournisseur de données reçoit une demande pour un accès accru à des données restreintes, il doit éviter de présumer que la sensibilité persiste et profiter de cette opportunité pour réexaminer sa décision."
 
 #. type: Plain text
 #: 100.en.adoc:16
@@ -317,27 +317,27 @@ msgstr "Si la diffusion des données doit être restreinte, cette restriction ne
 #. type: Plain text
 #: 100.en.adoc:17
 msgid "Documentation is essential for many reasons, and where data have been restricted or generalized, it is important that the reason(s) for the categorization is recorded as metadata that remains with the record."
-msgstr "La documentation est essentielle pour de nombreuses raisons, et lorsque les données ont été restreintes ou généralisées, il est important que la ou les raisons de la catégorisation soient enregistrées en tant que métadonnées qui restent associées à l'enregistrement."
+msgstr "La documentation est essentielle pour de nombreuses raisons, et lorsque les données ont été restreintes ou généralisées, il est important que la ou les raisons de la catégorisation soient enregistrées dans les métadonnées associées à l'enregistrement."
 
 #. type: Plain text
 #: 100.en.adoc:18
 msgid "Where data is restricted or generalized for distribution (such as the name of a collector, textual locality information, etc.), this should be documented by replacing with appropriate wording − the field should not be left blank or null."
-msgstr "Lorsque les données sont restreintes ou généralisées pour la distribution (comme le nom d'un collecteur, des informations textuelles sur la localité, etc.), cela doit être documenté en remplaçant par une formulation appropriée - le champ ne doit pas être laissé vide ou nul."
+msgstr "Lorsque les données sont restreintes ou généralisées pour la distribution (comme le nom d'un collecteur, des informations textuelles sur la localité, etc.), ces informations doivent être remplacées par une formulation appropriée - le champ ne doit pas être laissé vide ou nul."
 
 #. type: Plain text
 #: 100.en.adoc:19
 msgid "There are extremely strong reasons *not* to restrict data on related collections (e.g. collector’s numbers in sequence, collector’s name, etc.) because of the restrictions this places on data quality and data validation procedures, etc."
-msgstr "Il existe des raisons extrêmement fortes pour *ne pas* restreindre les données sur les collections associées (par exemple, les numéros des collectionneurs dans l'ordre, le nom du collectionneur, etc.) en raison des restrictions que cela impose sur la qualité des données et les procédures de validation des données, etc."
+msgstr "Il existe des raisons extrêmement importantes pour *ne pas* restreindre les données sur les collections associées (par exemple, les numéros des collectionneurs dans l'ordre, le nom du collectionneur, etc.) en raison des restrictions que cela impose sur la qualité des données, les procédures de validation des données, etc."
 
 #. type: Plain text
 #: 100.en.adoc:20
 msgid "Users of sensitive data should comply with any and all restrictions of access that the data provider has placed on the data. If granted enhanced access to restricted information, users must not compromise or otherwise infringe the confidentiality of such information."
-msgstr "Les utilisateurs de données sensibles doivent respecter toutes les restrictions d'accès imposées par le fournisseur de données. S'ils bénéficient d'un accès étendu à des renseignements confidentiels, ils ne doivent en aucun cas compromettre ni enfreindre leur confidentialité."
+msgstr "Les utilisateurs de données sensibles doivent respecter toutes les restrictions d'accès imposées par le fournisseur de données. S'ils bénéficient d'un accès accru incluant des renseignements confidentiels, ils ne doivent en aucun cas compromettre ni enfreindre leur confidentialité."
 
 #. type: Plain text
 #: 100.en.adoc:21
 msgid "Data providers should respect the needs of data users to have access to data and documentation in order to determine the ‘fitness for use’ of the data and to ensure that analyses are robust and not misleading."
-msgstr "Les fournisseurs de données doivent respecter le besoin des utilisateurs d'accéder aux données et à la documentation afin de déterminer l'adéquation des données à l'utilisation et de s'assurer que les analyses sont robustes et non trompeuses."
+msgstr "Les fournisseurs de données doivent respecter le besoin des utilisateurs d'accéder aux données et à la documentation nécessaire pour déterminer l'aptitude à l'emploie des données et de s'assurer que les analyses sont robustes et fiables."
 
 #. type: Title ==
 #: 200.en.adoc:1
@@ -401,7 +401,7 @@ msgstr "Critères de détermination de la sensibilité "
 #. type: Plain text
 #: 200.en.adoc:23
 msgid "The National Biodiversity Network (NBN) in the UK (<<oin,Countryside Agencies OIN 2007>>), and the Department of Environment and Conservation in New South Wales, Australia (<<nsw,Department of Environment and Conservation 2007>>) developed detailed sensitivity criteria, and the previous version of this publication (https://doi.org/10.15468/doc-b02j-gt10[Chapman and Oliver 2008^]) relied heavily on the work of those two agencies. Since the publication of the previous _Guide_, both these agencies (https://www.environment.nsw.gov.au/resources/nature/SensitiveSpeciesPolicyDEC09.pdf[DECCW 2009^], https://nbn.org.uk/the-national-biodiversity-network/archive-information/data-exchange-principles/[NBN 2019a^], https://nbn.org.uk/sensitive-data/[NBN 2019b^], https://www.environment.nsw.gov.au/topics/animals-and-plants/wildlife-management/wildlife-policies-and-guidelines/sensitive-species-data[OEH 2019a^]) along with the South African National Biodiversity Institute (http://biodiversityadvisor.sanbi.org/wp-content/uploads/2012/09/SANBI-Biodiversity-Information-Policy-Series-Digital-Access-to-Sensitive-Taxon.pdf[SANBI 2010^], http://biodiversityadvisor.sanbi.org/wp-content/uploads/2017/06/20160819-NSSL-Workshop-Report.pdf[SANBI 2016^]), the Atlas of Living Australia (https://support.ala.org.au/support/solutions/articles/6000195500-what-is-sensitive-data-[ALA 2018a^]) and others, have given a lot of thought to criteria for determining sensitivity within their jurisdictions. Documentation from all of them have contributed greatly to this document."
-msgstr "Le Réseau national de la biodiversité (NBN) au Royaume-Uni (<<oin,Countryside Agencies OIN 2007>>) et le ministère de l'Environnement et de la Conservation de la Nouvelle-Galles du Sud, en Australie (<<nsw,Department of Environment and Conservation 2007>>) ont élaboré des critères de sensibilité détaillés, et la version précédente de cette publication (https://doi.org/10.15468/doc-b02j-gt10[Chapman et Oliver 2008^]) s'appuyait fortement sur les travaux de ces deux organismes. Depuis la publication du précédent _Guide_, ces deux organismes (https://www.environment.nsw.gov.au/topics/animals-and-plants/wildlife-management/wildlife-policies-and-guidelines/sensitive-species-data-policy-wildlife-management[DECCW 2009^], https://nbn.org.uk/the-national-biodiversity-network/archive-information/data-exchange-principles/[NBN 2019a^], https://nbn.org.uk/sensitive-data/[NBN 2019b^]) ainsi que l'Institut national sud-africain de la biodiversité (https://opus.sanbi.org/sanbiserver/api/core/bitstreams/56f77737-4ceb-4e95-8c13-1bd9a13bc373/content[SANBI 2010^], http://biodiversityadvisor.sanbi.org/wp-content/uploads/2017/06/20160819-NSSL-Workshop-Report.pdf[SANBI 2016^]), l'Atlas de la vie en Australie (https://support.ala.org.au/support/solutions/articles/6000195500-what-is-sensitive-data-[ALA 2018a^]) et d'autres encore, ont longuement réfléchi aux critères de détermination de la sensibilité dans leurs juridictions respectives. Leurs contributions documentaires ont grandement enrichi le présent document."
+msgstr "Le Réseau national de la biodiversité (NBN) au Royaume-Uni (<<oin,Countryside Agencies OIN 2007>>) et le ministère de l'Environnement et de la Conservation de la Nouvelle-Galles du Sud, en Australie (<<nsw,Department of Environment and Conservation 2007>>) ont élaboré des critères de sensibilité détaillés, et la version précédente de cette publication (https://doi.org/10.15468/doc-b02j-gt10[Chapman et Oliver 2008^]) s'appuyait fortement sur les travaux de ces deux organismes. Depuis la publication du précédent _Guide_, ces deux organismes (https://www.environment.nsw.gov.au/topics/animals-and-plants/wildlife-management/wildlife-policies-and-guidelines/sensitive-species-data-policy-wildlife-management[DECCW 2009^], https://nbn.org.uk/the-national-biodiversity-network/archive-information/data-exchange-principles/[NBN 2019a^], https://nbn.org.uk/sensitive-data/[NBN 2019b^]) ainsi que l'Institut national sud-africain de la biodiversité (https://opus.sanbi.org/sanbiserver/api/core/bitstreams/56f77737-4ceb-4e95-8c13-1bd9a13bc373/content[SANBI 2010^], http://biodiversityadvisor.sanbi.org/wp-content/uploads/2017/06/20160819-NSSL-Workshop-Report.pdf[SANBI 2016^]), l'Atlas de la vie en Australie (https://support.ala.org.au/support/solutions/articles/6000195500-what-is-sensitive-data-[ALA 2018a^]) et d'autres encore, ont longuement réfléchi aux critères de détermination de la sensibilité dans leurs juridictions respectives. Leurs contributions ont grandement enrichi le présent document."
 
 #. type: Plain text
 #: 200.en.adoc:25
@@ -440,7 +440,7 @@ msgstr "| 1. *Risque de préjudice* | Évaluation de la vulnérabilité du taxon
 #. type: Plain text
 #: 200.en.adoc:44
 msgid "A set of scenarios using Criteria 1 and 2 above to determine triggers for sensitivity of taxa is attached as an <<annex-01,Annex>> to this document."
-msgstr "Un ensemble de scénarios utilisant les critères 1 et 2 ci-dessus pour déterminer les déclencheurs de sensibilité des taxons est joint en tant qu'annexe <<annex-01,Annexe>> à ce document."
+msgstr "Un ensemble de scénarios utilisant les critères 1 et 2 ci-dessus pour déterminer les déclencheurs de sensibilité des taxons est joint en tant qu' <<annex-01,Annexe>> à ce document."
 
 #. type: Plain text
 #: 200.en.adoc:46
@@ -516,13 +516,13 @@ msgid "2+^s|1.1. Is the taxon subject to a harmful human activity?\n\n"
 msgstr "2+^s|1.1. Le taxon est-il soumis à une activité humaine nuisible ?\n\n"
 "^a|*OUI* +\n"
 "↓ +\n"
-"Document justificatif utilisant l’énoncé 1a : +\n"
+"Documentez en utilisant l’énoncé 1a : +\n"
 "_« Le taxon est menacé par une activité humaine nuisible. »_ +\n"
 "↓ +\n"
 "Passer à 1.2\n\n"
 "^a|*NON* +\n"
 "↓ +\n"
-"_« Document justificatif utilisant l’énoncé 1b : +\n"
+"_« Documentez en utilisant l’énoncé 1b : +\n"
 "Il n’existe aucun risque significatif d’activité humaine nuisible. »_ +\n"
 "↓ + \n"
 "*_Le taxon n’est pas sensible_* +\n"
@@ -531,26 +531,26 @@ msgstr "2+^s|1.1. Le taxon est-il soumis à une activité humaine nuisible ?\n\
 "2+^s|1.2. Existe-t-il des preuves établies d’occurrences actuelles ou récentes de l’activité humaine nuisible ?\n\n"
 "^a|*OUI* +\n"
 "↓ +\n"
-"Document justifiant la réponse en utilisant l'énoncé 1c : +\n"
+"Documentez à l'aide de l'énoncé 1c : +\n"
 "_« Il existe des preuves établies de dommages réels ou récents causés au taxon. »_ +\n"
 "↓ +\n"
 "Passer à la question 1.3\n\n"
 "^a|*NON* +\n"
 "↓ +\n"
-"Document justifiant la réponse en utilisant l'énoncé 1d : +\n"
+"Documentez en utilisant l'énoncé 1d : +\n"
 "_« Il n’existe actuellement aucune preuve établie de dommages réels causés au taxon. »_ +\n"
 "↓ +\n"
 "Passer à la question 1.3\n\n"
 "2+^s|1.3. La disponibilité de données connexes sur la biodiversité augmentera-t-elle la probabilité que l'activité humaine nuisible se produise ?\n\n"
 "^a|*OUI* +\n"
 "↓ +\n"
-"Document justifiant l'affirmation selon l'énoncé 1e : +\n"
+"Documentez à l'aide de l'énoncé 1e : +\n"
 "_« La disponibilité des données sur la biodiversité augmentera la probabilité que l'activité humaine nuisible se produise. »_ +\n"
 "↓ +\n"
 "<<table-03,Allez à 2>>\n\n"
 "^a|*NON* +\n"
 "↓ +\n"
-"Document justifiant l'affirmation selon l'énoncé 1f : +\n"
+"Documentez en utilisant l'énoncé 1f : +\n"
 "_« La disponibilité des données sur la biodiversité n'augmentera pas la probabilité que l'activité humaine nuisible se produise. »_ +\n"
 "↓ +\n"
 "<<table-03,Allez à 2>>\n\n"
@@ -604,26 +604,26 @@ msgid "2+^s|2.1. Does the taxon have characteristics that make it significantly 
 msgstr "2+^s|2.1. Le taxon a-t-il des caractéristiques qui le rendent particulièrement vulnérable aux activités humaines nuisibles ?\n\n"
 "^a|*OUI* +\n"
 "↓ +\n"
-"Document justifiant la réponse en utilisant l’énoncé 2a : +\n"
+"Documentez en utilisant l’énoncé 2a : +\n"
 "_« Le taxon présente des caractéristiques qui le rendent particulièrement vulnérable aux activités humaines nuisibles. »_ +\n"
 "↓ +\n"
 "Passer à la question 2.2\n\n"
 "^a|*NON* +\n"
 "↓ +\n"
-"Document justifiant la réponse en utilisant l’énoncé 2b : +\n"
+"Documentez en utilisant l’énoncé 2b : +\n"
 "_« Le taxon n'est pas particulièrement vulnérable aux activités humaines nuisibles. »_ +\n"
 "↓ +\n"
 "Passer à la question 2.2\n\n"
 "2+^s|2.2. Le taxon est-il vulnérable aux activités humaines nuisibles sur l’ensemble de son aire de répartition, ou existe-t-il des zones (comme des aires protégées ou d’autres régions du monde) où le taxon n’est pas exposé au même niveau de risque ?\n\n"
 "^a|*OUI* +\n"
 "↓ +\n"
-"Document justifiant la réponse en utilisant l'énoncé 2c : +\n"
+"Documentez en utilisant l'énoncé 2c : +\n"
 "_« Le taxon est vulnérable aux activités humaines nuisibles sur l'ensemble de son aire de répartition. »_ +\n"
 "↓ +\n"
 "<<table-04,Allez à 3>>\n\n"
 "^a|*NON* +\n"
 "↓ +\n"
-"Document justifiant la réponse en utilisant l'énoncé 2d : +\n"
+"Documentez en utilisant l'énoncé 2d : +\n"
 "_« Le taxon n'est pas vulnérable aux activités humaines nuisibles sur l'ensemble de son aire de répartition *et/ou* il existe des zones où le taxon est présent mais n'est pas exposé à un risque significatif. »_ +\n"
 "↓ +\n"
 "<<table-04,Allez à 3>>\n\n"
@@ -704,52 +704,52 @@ msgid "2+^s|3.1. Is the content and detail of the biodiversity data such that th
 msgstr "2+^s|3.1. Le contenu et le niveau de détail des données sur la biodiversité sont-ils tels que leur diffusion permettrait à quiconque de mener une activité nuisible sur le taxon ou l'attribut ?\n\n"
 "^a|*OUI* +\n"
 "↓ +\n"
-"Document justifiant la réponse en utilisant l'énoncé 3a : +\n"
+"Documentez en utilisant l'énoncé 3a : +\n"
 "_« Le contenu et le niveau de détail des données sont tels que leur diffusion permettrait à quiconque de mener une activité nuisible sur le taxon ou l'attribut. »_ +\n"
 "↓ +\n"
 "Passer à 3.2\n\n"
 "^a|*NON* +\n"
 "↓ +\n"
 "*Données non sensibles* +\n"
-"Document justifiant la réponse en utilisant l'énoncé 3b : +\n"
+"Documentez en utilisant l'énoncé 3b : +\n"
 "_« Le contenu et le niveau de détail des données, s'ils étaient diffusés, ne permettraient *pas* à quiconque de mener une activité nuisible sur le taxon ou l'attribut. »_ +\n"
 "↓ +\n"
 "<<table-05,Passer à 4>>\n\n"
 "2+^s|3.2. Ces renseignements sont-ils déjà dans le domaine public ou déjà connus des personnes ou des groupes susceptibles de mener l'activité nuisible ?\n\n"
 "^a|*OUI* +\n"
 "↓ +\n"
-"Document justifiant la réponse en utilisant l'énoncé 3d : +\n"
+"Documentez en utilisant l'énoncé 3d : +\n"
 "_« L'information est déjà dans le domaine public ou est déjà connue des personnes ou des groupes susceptibles de se livrer à des activités nuisibles. »_ +\n"
 "↓ +\n"
 "Passer à la question 3.3\n\n"
 "^a|*NON* +\n"
-"↓ + Document justifiant la réponse en utilisant l'énoncé 3c : +\n"
+"↓ + Documentez en utilisant l'énoncé 3c : +\n"
 "_« L'information n'est pas dans le domaine public et n'est *pas* déjà connue des personnes ou des groupes susceptibles de se livrer à des activités nuisibles. »_ +\n"
 "↓ +\n"
 "Passer à la question 3.3\n\n"
 "2+^s|3.3. La divulgation nuirait-elle à un partenariat ou à une relation (surtout lorsque le maintien de cette relation est essentiel à la réalisation d'un objectif de conservation précis) ?\n\n"
 "^a|*OUI* +\n"
 "↓ +\n"
-"Document justifiant la position en utilisant l'énoncé 3e : +\n"
+"Documentez en utilisant l'énoncé 3e : +\n"
 "_« La divulgation des données est *susceptible* de nuire à un partenariat ou à une relation dont le maintien est essentiel à la réalisation d'un objectif de conservation précis. »_ +\n"
 "↓ +\n"
 "Passer à la question 3.4\n\n"
 "^a|*NON* +\n"
 "↓ +\n"
-"Document justifiant la position en utilisant l'énoncé 3f : +\n"
-"_« La divulgation des données *ne nuira *pas* à un partenariat ou à une relation essentielle à la conservation. »_ +\n"
+"Documentez en utilisant l'énoncé 3f : +\n"
+"_« La divulgation des données ne nuira *pas* à un partenariat ou à une relation essentielle à la conservation. »_ +\n"
 "↓ +\n"
 "Passer à la question 3.4\n\n"
 "2+^s|3.4. La divulgation permettrait-elle de déterminer l'emplacement des éléments sensibles en les combinant avec d'autres sources d'information publiques ?\n\n"
 "^a|*OUI* +\n"
 "↓ +\n"
-"Document justifiant la réponse en utilisant l'affirmation 3g : +\n"
+"Documentez en utilisant l'affirmation 3g : +\n"
 "_« La divulgation *permettrait* de déterminer l'emplacement des fonctionnalités sensibles en la combinant avec d'autres sources d'information publiques. »_ +\n\n"
 "↓ +\n"
 "<<table-05,Allez à 4>>\n\n"
 "^a|*NON* +\n"
 "↓ +\n"
-"Document justifiant la réponse en utilisant l'affirmation 3h : +\n"
+"Documentez en utilisant l'affirmation 3h : +\n"
 "_« La divulgation *ne permettra pas* de déterminer l'emplacement des fonctionnalités sensibles en la combinant avec d'autres sources d'information publiques. »_ +\n"
 "↓ +\n"
 "<<table-05,Allez à 4>>\n\n"
@@ -827,7 +827,7 @@ msgid "2+^s|4.1. On balance, considering criteria 1 to 3 above and any important
 "*Not Environmentally Sensitive* +\n"
 "↓ +\n"
 "Data should be publicly released\n\n"
-msgstr "2+^s|4.1. Dans l’ensemble, compte tenu des critères 1 à 3 ci-dessus et de tout contexte plus large important, la rétention d’informations augmentera-t-elle le risque de préjudice environnemental ou de préjudice pour une personne vivante ?\n\n"
+msgstr "2+^s|4.1. Dans l’ensemble, compte tenu des critères 1 à 3 ci-dessus et de tout autre contexte important, la rétention d’informations augmentera-t-elle le risque de préjudice environnemental ou de préjudice pour une personne vivante ?\n\n"
 "^a|*OUI* +\n"
 "↓ +\n"
 "Documentez en utilisant la déclaration 4a : +\n"
@@ -840,25 +840,25 @@ msgstr "2+^s|4.1. Dans l’ensemble, compte tenu des critères 1 à 3 ci-dessus 
 "_« Dans l’ensemble, la divulgation des données n’augmentera pas le risque de dommages environnementaux ou de dommages à une personne vivante. »_ +\n"
 "↓ +\n"
 "Aller à 4.5\n\n"
-"2+^s|4.2. Le taxon est-il distinctif et d'une grande importance biologique, soumis à une forte menace d'exploitation/maladie ou à toute autre menace identifiable là où même des informations *générales* sur la localité peuvent menacer le taxon ? Ou la diffusion de n’importe quelle partie du disque pourrait-elle causer un *préjudice irréparable* à l’environnement ou à un individu ?\n\n"
+"2+^s|4.2. Le taxon est-il distinctif et d'une grande importance biologique, soumis à une forte menace d'exploitation/maladie ou à toute autre menace identifiable là où même des informations *générales* sur la localité peuvent menacer le taxon ? Ou la diffusion de n’importe quelle partie de la donnée pourrait-elle causer un *préjudice irréparable* à l’environnement ou à un individu ?\n\n"
 "^a|*OUI* +\n"
 "↓ +\n"
 "Documentez à l'aide de la déclaration 4c, en rassemblant toutes les justifications à l'appui et en documentant la décision de retenir les données : +\n"
-"_« L'espèce est une espèce distincte de haute importance biologique, est fortement menacée d'exploitation/maladie ou autre menace identifiable et même des renseignements généraux sur la localité peuvent menacer le taxon, ou la divulgation de ces informations pourrait causer des dommages irréparables à l'environnement, à un individu ou à une autre caractéristique. »_ +\n"
+"_« L'espèce est une espèce distincte de haute importance biologique, est fortement menacée d'exploitation/maladie ou autre menace identifiable et même des renseignements généraux sur la localité peuvent menacer le taxon, ou la divulgation de ces informations pourrait causer des dommages irréparables à l'environnement, à un individu ou à d'autres composants. »_ +\n"
 "*<<cat1,Catégorie 1>>*\n\n"
 "^a|*NON* +\n"
 "↓ +\n"
 "Aller à 4.3\n\n"
-"2+^s|4.3. Le taxon est-il tel que la fourniture d'emplacements précis à une profondeur inférieure à 0,1 degré (~ 10 km) le soumettrait à des menaces telles que la perturbation et l'exploitation ? Ou le dossier contient-il des informations très sensibles, dont la divulgation pourrait causer un *préjudice extrême* à un individu ou à l'environnement ?\n\n"
+"2+^s|4.3. Le taxon est-il tel que la fourniture d'emplacements précis à une profondeur inférieure à 0,1 degré (~ 10 km) le soumettrait à des menaces telles que la perturbation et l'exploitation ? Ou la donnée contient-elle des informations très sensibles, dont la divulgation pourrait causer un *préjudice extrême* à un individu ou à l'environnement ?\n\n"
 "^a|*OUI* +\n"
 "↓ +\n"
 "Documentez à l'aide de la déclaration 4d, en rassemblant toutes les justifications à l'appui et en documentant la décision de divulguer les données : +\n"
-"_« L'espèce est classée comme très sensible, et la fourniture de localisations précises soumettrait l'espèce à des menaces telles que la perturbation et l'exploitation, et/ou le registre comprend des informations très sensibles, dont la divulgation pourrait causer des dommages extrêmes à l'environnement ou à un individu. »_ +\n"
+"_« L'espèce est classée comme très sensible, et le partage de localisations précises soumettrait l'espèce à des menaces telles que la perturbation et l'exploitation, et/ou le registre comprend des informations très sensibles, dont la divulgation pourrait causer des dommages extrêmes à l'environnement ou à un individu. »_ +\n"
 "*<<cat2,Catégorie 2>>*\n\n"
 "^a|*NON* +\n"
 "↓ +\n"
 "Aller à 4.4\n\n"
-"2+^s|4.4. Le taxon est-il tel que la fourniture d'emplacements précis à une précision inférieure à 0,01 degré (~ 1 km) soumettrait l'espèce à des menaces telles que la collecte ou des dommages délibérés ? Ou le dossier contient-il des renseignements sensibles dont la divulgation pourrait causer un *préjudice* à un individu ou à l'environnement ?\n\n"
+"2+^s|4.4. Le taxon est-il tel que la fourniture d'emplacements précis à une précision inférieure à 0,01 degré (~ 1 km) soumettrait l'espèce à des menaces telles que la collecte ou des dommages délibérés ? Ou la donnée contient-elle des renseignements sensibles dont la divulgation pourrait causer un *préjudice* à un individu ou à l'environnement ?\n\n"
 "^a|*OUI* +\n"
 "↓ +\n"
 "Documentez à l'aide de la déclaration 4e, en rassemblant toutes les justifications à l'appui et en documentant la décision de divulguer les données : +\n"
@@ -1030,7 +1030,7 @@ msgstr "Généralisation de l'information textuelle"
 #. type: Plain text
 #: 300.en.adoc:3
 msgid "In some cases, the information in text fields might be regarded as sensitive under certain circumstances. This may include such information as:"
-msgstr "Dans certains cas, les informations contenues dans les champs de texte peuvent être considérées comme sensibles dans certaines circonstances. Cela peut inclure des renseignements tels que :"
+msgstr "Il se peut que les informations contenues dans les champs de texte puissent être considérées comme sensibles dans certaines circonstances. Cela peut inclure des renseignements tels que :"
 
 #. type: Plain text
 #: 300.en.adoc:5
@@ -1137,7 +1137,7 @@ msgstr "Certains participants à l'enquête ont déclaré accepter que la prése
 #. type: Plain text
 #: 400.en.adoc:10
 msgid "In the fields of data mining and protection of privacy (including of individual privacy in census data), it is generally regarded that bottom-up <<generalization>> is far more practical and scientifically defensible than <<randomization>> (see for example, <<wyc,Wang et al. 2004>>, https://www.ijsr.net/archive/v4i1/SUB15769.pdf[Dalvi and Keole 2015^])."
-msgstr "Dans les domaines de l'exploration de données et de la protection de la vie privée (y compris la vie privée individuelle dans les données de recensement), il est généralement admis que la <<generalization,généralisation>> ascendante est beaucoup plus pratique et scientifiquement défendable que la <<randomization,randomisation>> (voir par exemple, <<wyc,Wang et al. 2004>>, https://www.ijsr.net/archive/v4i1/SUB15769.pdf[Dalvi et Keole 2015^])."
+msgstr "Dans les domaines de l'exploration de données et de la protection de la vie privée (y compris la vie privée des particuliers dans les données de recensement), il est généralement admis que la <<generalization,généralisation>> ascendante est beaucoup plus pratique et scientifiquement défendable que la <<randomization,randomisation>> (voir par exemple, <<wyc,Wang et al. 2004>>, https://www.ijsr.net/archive/v4i1/SUB15769.pdf[Dalvi et Keole 2015^])."
 
 #. type: Plain text
 #: 400.en.adoc:12
@@ -1183,7 +1183,7 @@ msgstr "L'une des exigences les plus courantes pour la généralisation d'inform
 #. type: Plain text
 #: 400.en.adoc:26
 msgid "<<generalization,Generalization>> (at least in a spatial sense) is usually of one of two types, namely:"
-msgstr "<<generalization,Généralisation>> (au moins au sens spatial) est généralement de l'un des deux types suivants :"
+msgstr "<<generalization,Généralisation>> (au moins au sens spatial) est généralement l'un des deux types suivants :"
 
 #. type: Plain text
 #: 400.en.adoc:28
@@ -1193,7 +1193,7 @@ msgstr "Généralisation à une grille (métrique ou géographique)"
 #. type: Plain text
 #: 400.en.adoc:29
 msgid "Generalization to a polygon (socio-political region, country, biogeographic region, watershed)"
-msgstr "Généralisation à une grille (métrique ou géographique)"
+msgstr "Généralisation par polygone (région sociopolitique, pays, région biogéographique, bassin hydrographique)"
 
 #. type: Plain text
 #: 400.en.adoc:31
@@ -1235,7 +1235,7 @@ msgstr "img/web/figure-01.jpg"
 #. type: Plain text
 #: 400.en.adoc:43
 msgid "<<figure-01,Figure 1>> shows two methods that are commonly used to grid data. The first (recommended here) is a geographic grid (e.g. cartographic grids such as those based on geographic coordinates), the second-a metric grid (e.g. Europe Equal Area Grid 2001 – https://epsg.io/19986[EPSG:19986]). How each of these should be handled with respect to determining location and uncertainty, see https://doi.org/10.15468/doc-gg7h-s853[Chapman and Wieczorek (2020)]. We recommend the use of a geographic grid, as discussed below, because of the ease of preparation and documentation, and because biological data being shared via the Darwin Core standard (https://doi.org/10.1371/journal.pone.0029715[Wieczorek et al. 2012]) would need to be converted from a metric grid to a geographic grid before publication, with subsequent loss of precision. However, as noted in https://doi.org/10.15468/doc-gg7h-s853[Chapman and Wieczorek (2020)],"
-msgstr "<<figure-01,Figure 1>> montre deux méthodes couramment utilisées pour griller les données. La première (recommandée ici) est une grille géographique (par exemple des grilles cartographiques telles que celles basées sur des coordonnées géographiques), la seconde une grille métrique (par exemple Europe Equal Area Grid 2001 – https://epsg.io/19986[EPSG:19986]). Comment chacun de ces éléments doit être traité en ce qui concerne la détermination de l'emplacement et de l'incertitude, voir https://doi.org/10.15468/doc-gg7h-s853[Chapman et Wieczorek (2020)]. Nous recommandons l'utilisation d'une grille géographique, comme indiqué ci-dessous, en raison de la facilité de préparation et de documentation, et parce que les données biologiques partagées via la norme Darwin Core (https://doi.org/10.1371/journal.pone.0029715[Wieczorek et al. 2012]) devraient être converties d'une grille métrique en une grille géographique avant publication, avec une perte de précision ultérieure. Cependant, comme indiqué dans https://doi.org/10.15468/doc-gg7h-s853[Chapman et Wieczorek (2020)],"
+msgstr "<<figure-01,Figure 1>> montre deux méthodes couramment utilisées pour griller les données. La première (recommandée ici) est une grille géographique (par exemple des grilles cartographiques telles que celles basées sur des coordonnées géographiques), la seconde une grille métrique (par exemple Europe Equal Area Grid 2001 – https://epsg.io/19986[EPSG:19986]). Voir https://doi.org/10.15468/doc-gg7h-s853[Chapman et Wieczorek (2020)] pour savoir comment chacune de ces méthodes doit être appliquée pour déterminer l'emplacement et l'incertitude. Nous recommandons l'utilisation d'une grille géographique, comme indiqué ci-dessous, en raison de la facilité de préparation et de documentation, et parce que les données biologiques partagées via la norme Darwin Core (https://doi.org/10.1371/journal.pone.0029715[Wieczorek et al. 2012]) devraient être converties d'une grille métrique en une grille géographique avant publication, avec une perte de précision ultérieure. Cependant, comme indiqué dans https://doi.org/10.15468/doc-gg7h-s853[Chapman et Wieczorek (2020)],"
 
 #. type: Plain text
 #: 400.en.adoc:46
@@ -1366,12 +1366,12 @@ msgstr "Documentation et métadonnées"
 #. type: Plain text
 #: 500.en.adoc:4
 msgid "It is important that data is accurately documented so that users and others know exactly what the data represents, and the reliance that can be placed in it. For example, a user needs the information to determine if the data is suitable for the analysis they are about to run. Many data providers reported in the survey (https://doi.org/10.35035/vs84-0p13[Chapman 2006^]) that one reason that they were reluctant to release some of their data was a fear that the data would be misused. If the data isn’t adequately documented, then the likelihood of inadvertent mis-use is greatly increased as the user may use the data in an analysis mistakenly thinking they are getting accurate point records, when in reality, the data had been generalized to a 10 km grid square, and could be anywhere in a 100 square kilometre area. If running a climate modelling algorithm, for example, then this sort of error could result in a quite misleading result. For this reason alone, it is important to data providers, data users, and end users (such as environmental managers, policy makers, etc.) that the data is accurately described."
-msgstr "Il est important que les données soient documentées avec précision, afin que les utilisateurs et les autres parties intéressées sachent exactement ce qu’elles représentent et dans quelle mesure on peut s’y fier. Par exemple, un utilisateur a besoin de cette information pour déterminer si les données conviennent à l’analyse qu’il s’apprête à effectuer. Dans le cadre d’un sondage (https://doi.org/10.35035/vs84-0p13[Chapman 2006^]), de nombreux fournisseurs de données ont indiqué qu’ils hésitaient à diffuser certaines de leurs données par crainte qu’elles ne soient utilisées de manière inappropriée. Si les données ne sont pas documentées adéquatement, le risque d’une utilisation inappropriée involontaire augmente considérablement : un utilisateur pourrait, par erreur, intégrer ces données dans une analyse en croyant disposer de données ponctuelles précises, alors qu’en réalité, elles ont été généralisées à l’échelle d’une maille de grille de 10 km et pourraient correspondre à n’importe quel point à l’intérieur d’une superficie de 100 kilomètres carrés. Dans le cas de l’exécution d’un algorithme de modélisation climatique, par exemple, une telle erreur pourrait mener à des résultats tout à fait trompeurs. Pour cette seule raison, il est essentiel — tant pour les fournisseurs de données que pour les utilisateurs et les utilisateurs finaux (comme les gestionnaires de l’environnement, les décideurs politiques, etc.) — que les données soient décrites avec exactitude."
+msgstr "Il est important que les données soient documentées avec précision, afin que les utilisateurs et les autres parties intéressées sachent exactement ce qu’elles représentent et dans quelle mesure on peut s’y fier. Par exemple, un utilisateur a besoin de cette information pour déterminer si les données conviennent à l’analyse qu’il s’apprête à effectuer. Dans le cadre d’un sondage (https://doi.org/10.35035/vs84-0p13[Chapman 2006^]), de nombreux fournisseurs de données ont indiqué qu’ils hésitaient à diffuser certaines de leurs données par crainte qu’elles ne soient utilisées de manière inappropriée. Si les données ne sont pas documentées adéquatement, le risque d’une utilisation inappropriée involontaire augmente considérablement : un utilisateur pourrait, par erreur, intégrer ces données dans une analyse en croyant disposer de données ponctuelles précises, alors qu’en réalité, elles ont été généralisées à l’échelle d’une maille de grille de 10 km et pourraient correspondre à n’importe quel point à l’intérieur d’une superficie de 100 kilomètres carrés. Dans le cas de l’exécution d’un algorithme de modélisation climatique, par exemple, une telle erreur pourrait mener à des résultats tout à fait trompeurs. Pour cette seule raison, il est essentiel — tant pour les fournisseurs de données que pour les utilisateurs de données et les utilisateurs finaux (comme les gestionnaires de l’environnement, les décideurs politiques, etc.) — que les données soient décrites avec exactitude."
 
 #. type: Plain text
 #: 500.en.adoc:6
 msgid "In particular, there should be a clear documentation of the access constraints which could include, for example, an indication of which parts of the data is sensitive (if any), reasons for sensitivity and conditions under which release is possible."
-msgstr "Il devrait notamment y avoir une documentation claire des contraintes d’accès, pouvant inclure, par exemple, l’indication des parties des données qui sont sensibles (le cas échéant), les raisons de cette sensibilité ainsi que les conditions dans lesquelles une diffusion est possible."
+msgstr "Il devrait notamment y avoir une documentation claire des contraintes d’accès, pouvant inclure, par exemple, des précisions sur les parties des données considérées comme sensibles (le cas échéant), les raisons de cette sensibilité ainsi que les conditions dans lesquelles une diffusion est possible."
 
 #. type: Title ===
 #: 500.en.adoc:7
@@ -1387,7 +1387,7 @@ msgstr "Les métadonnées jouent un rôle essentiel en communiquant aux tiers le
 #. type: Plain text
 #: 500.en.adoc:13
 msgid "Metadata has generally been used to refer to documentation of a whole dataset.  Documentation at the record level has usually been referred to just in comments. I prefer, however, to term this ‘<<record-level metadata>>’, and to formalize the process. In the previous chapter a recommendation was made that where data is generalized for distribution, to document the level of <<generalization>> – for example, that the data had been generalized using a decimal geographic grid, and to record both the precision of the data provided and the precision of the data ‘as-held’ or stored. Also, in the chapter on <<Determining sensitivity,Determining sensitivity>>, a series of documentation processes were recommended (<<table-01,Table 1>>). Some of these may be more appropriate for documenting the reasons for regarding a taxon as a potential environmentally sensitivity taxon (Criteria 1 and 2), while the others (Criteria 3 and 4) are appropriate to the data themselves and belong as part of the broader record-level metadata. To fully document the reasons for restricting data, however, it may be necessary to inherit the documentation from Criteria 1 and 2 to the record level – for example, the reason that data is restricted may include that the taxon is subject to harmful human activity."
-msgstr "Le terme « métadonnées » est généralement utilisé pour désigner la documentation d’un ensemble de données complet. La documentation au niveau de l’enregistrement, quant à elle, se limite habituellement à de simples commentaires. Je préfère toutefois employer l’expression « <<record-level metadata, métadonnées au niveau de l’enregistrement >> » et formaliser ce processus. Dans le chapitre précédent, il a été recommandé, lorsque les données sont généralisées en vue de leur diffusion, de documenter le niveau de <<generalization,généralisation>> — par exemple, en précisant que les données ont été généralisées au moyen d’une grille géographique décimale — et d’indiquer tant la précision des données fournies que celle des données « telles qu’elles sont détenues » ou stockées. Par ailleurs, dans le chapitre portant sur la <<Determining sensitivity,détermination de la sensibilité>>, une série de processus de documentation a été recommandée (<<table-01,tableau 1>>). Certains de ces processus conviennent davantage à la documentation des motifs pour lesquels un taxon est considéré comme potentiellement sensible sur le plan environnemental (critères 1 et 2), tandis que d’autres (critères 3 et 4) se rapportent aux données elles-mêmes et s’inscrivent dans le cadre plus large des métadonnées au niveau de l’enregistrement. Toutefois, pour documenter de manière exhaustive les raisons justifiant la restriction de l’accès aux données, il peut s’avérer nécessaire d’intégrer au niveau de l’enregistrement la documentation issue des critères 1 et 2; par exemple, la restriction pourrait être justifiée par le fait que le taxon est exposé à des activités humaines nuisibles."
+msgstr "Le terme « métadonnées » est généralement utilisé pour désigner la documentation d’un ensemble de données complet. La documentation au niveau de l’enregistrement, quant à elle, se limite habituellement à de simples commentaires. Je préfère toutefois employer l’expression « <<record-level metadata, métadonnées au niveau de l’enregistrement >> » et formaliser ce processus. Dans le chapitre précédent, il a été recommandé de documenter le niveau de <<generalization,généralisation>> — lorsque les données sont généralisées en vue de leur diffusion, par exemple, en précisant que les données ont été généralisées au moyen d’une grille géographique décimale — et d’indiquer la précision des données fournies ainsi que celle des données « telles que détenues » ou stockées. Par ailleurs, dans le chapitre portant sur la <<Determining sensitivity,détermination de la sensibilité>>, une série de processus de documentation a été recommandée (<<table-01,tableau 1>>). Certains de ces processus conviennent davantage à la documentation des motifs pour lesquels un taxon est considéré comme potentiellement sensible sur le plan environnemental (critères 1 et 2), tandis que d’autres (critères 3 et 4) se rapportent aux données elles-mêmes et s’inscrivent dans le cadre plus large des métadonnées au niveau de l’enregistrement. Toutefois, pour documenter de manière exhaustive les raisons justifiant la restriction de l’accès aux données, il peut s’avérer nécessaire d’intégrer au niveau de l’enregistrement la documentation issue des critères 1 et 2; par exemple, la restriction pourrait être justifiée par le fait que le taxon est exposé à des activités humaines nuisibles."
 
 #. type: Plain text
 #: 500.en.adoc:15
@@ -1432,23 +1432,23 @@ msgstr "Lorsque vous indiquez les contraintes d’accès dans les métadonnées 
 #. type: Plain text
 #: 500.en.adoc:28
 msgid "This dataset is only available to the public at a summary resolution for the following reason. Some of the information held within this dataset relates to species that are vulnerable to human disturbance or prejudice. Two species (_Adelanthus lindenbergianus_, _Athalamia hyaline_) are significantly vulnerable to collecting. The full detail of this sensitive information may be made available under licence to specific organizations and individuals that need to know to avoid harm to the environment. Please contact the provider for more information."
-msgstr "Cet ensemble de données n’est accessible au public qu’en version sommaire, pour la raison suivante : certaines des informations qu’il contient concernent des espèces vulnérables aux perturbations causées par l’humain ou aux préjudices. Deux espèces (_Adelanthus lindenbergianus_, _Athalamia hyaline_) sont particulièrement vulnérables à la collecte. Les détails complets de ces informations sensibles peuvent être communiqués, sous licence, à des organisations ou à des personnes qui ont besoin d’y avoir accès pour éviter de nuire à l’environnement. Veuillez communiquer avec le fournisseur pour obtenir plus de renseignements."
+msgstr "Ce jeux de données n’est accessible au public qu’en version sommaire, pour les raisons suivantes : certaines des informations qu’il contient concernent des espèces vulnérables aux perturbations causées par l’humain ou aux préjudices. Deux espèces (_Adelanthus lindenbergianus_, _Athalamia hyaline_) sont particulièrement vulnérables à la collecte. Les détails complets de ces informations sensibles peuvent être communiqués, sous licence, à des organisations ou à des personnes ayant besoin d’y avoir accès pour éviter de nuire à l’environnement. Veuillez contacter le fournisseur de données pour plus de renseignements."
 
 #. type: Title ===
 #: 500.en.adoc:30
 #, no-wrap
 msgid "Spatial fit"
-msgstr "Ajustement spatiale"
+msgstr "Ajustement spatial"
 
 #. type: Plain text
 #: 500.en.adoc:33
 msgid "Spatial Fit (https://doi.org/10.15468/doc-2zpf-zf42[Chapman and Wieczorek 2006^], https://doi.org/10.15468/doc-gg7h-s853[2020^]) is a concept that has arisen out of the BioGeomancer project (https://doi.org/10.1371/journal.pbio.0040381[Guralnick et al. 2006^]) and provides a measure of how well a geometric representation matches the original spatial representation. Spatial fit is a value of either zero, one or greater than 1, where 1 represents an exact match (i.e. the data has not been generalized). Details on how Spatial Fit may be calculated can be found in Chapman and Wieczorek (https://doi.org/10.15468/doc-2zpf-zf42[2006^], https://doi.org/10.15468/doc-gg7h-s853[2020^]), where the summary below can also be found:"
-msgstr "L'ajustement spatiale ou « Spatial Fit » (https://doi.org/10.15468/doc-2zpf-zf42[Chapman et Wieczorek 2006^], https://doi.org/10.15468/doc-gg7h-s853[2020^]) est un concept issu du projet BioGeomancer (https://doi.org/10.1371/journal.pbio.0040381[Guralnick et al. 2006^]) qui permet de mesurer dans quelle mesure une représentation géométrique correspond à la représentation spatiale originale. L'ajustement spatiale prend une valeur de 0, de 1 ou supérieure à 1; une valeur de 1 indique une correspondance exacte (c.-à-d. que les données n’ont pas été généralisées). Des précisions sur le calcul de l'ajustement spatiale se trouvent dans les travaux de Chapman et Wieczorek (https://doi.org/10.15468/doc-2zpf-zf42[2006^], https://doi.org/10.15468/doc-gg7h-s853[2020^]), où figure également le résumé ci-dessous :"
+msgstr "L'ajustement spatial ou « Spatial Fit » (https://doi.org/10.15468/doc-2zpf-zf42[Chapman et Wieczorek 2006^], https://doi.org/10.15468/doc-gg7h-s853[2020^]) est un concept issu du projet BioGeomancer (https://doi.org/10.1371/journal.pbio.0040381[Guralnick et al. 2006^]) qui permet de mesurer dans quelle mesure une représentation géométrique correspond à la représentation spatiale originale. L'ajustement spatial prend une valeur de 0, de 1 ou supérieure à 1; une valeur de 1 indique une correspondance exacte (c.-à-d. que les données n’ont pas été généralisées). Des précisions sur le calcul de l'ajustement spatial se trouvent dans les travaux de Chapman et Wieczorek (https://doi.org/10.15468/doc-2zpf-zf42[2006^], https://doi.org/10.15468/doc-gg7h-s853[2020^]), où figure également le résumé ci-dessous :"
 
 #. type: Plain text
 #: 500.en.adoc:36
 msgid "A spatial fit with a value of 1 is an exact match or 100% overlap. If the geometry given does not completely encompass the original spatial representation, then the spatial fit is zero (i.e., some of the original is outside the transformed version, which we interpret as not being a fit). If the transformed shape does completely encompass the original spatial representation, then the value of the spatial fit is the ratio of the area of the transformed geometry to the area of the original spatial representation. Special case: If the original spatial representation is a point and the geometry presented in not a point, then the spatial fit is undefined."
-msgstr "Une ajustement spatiale ayant une valeur de 1 indique une correspondance exacte ou un chevauchement de 100 %. Si la géométrie fournie ne englobe pas entièrement la représentation spatiale originale, l'ajustement spatiale est alors zero (c.-à-d. qu’une partie de l’élément original se trouve à l’extérieur de la version transformée, ce qui est interprété comme une absence de correspondance). Si la forme transformée englobe entièrement la représentation spatiale originale, la valeur de la correspondance spatiale correspond alors au rapport entre l’aire de la géométrie transformée et l’aire de la représentation spatiale originale. Cas particulier : si la représentation spatiale originale est un point et que la géométrie fournie n’est pas un point, la correspondance spatiale est alors indéfinie."
+msgstr "Un ajustement spatial ayant une valeur de 1 indique une correspondance exacte ou un chevauchement de 100 %. Si la géométrie fournie n'englobe pas entièrement la représentation spatiale originale, l'ajustement spatial est alors zero (c.-à-d. qu’une partie de l’élément original se trouve à l’extérieur de la version transformée, ce qui est interprété comme une absence de correspondance). Si la forme transformée englobe entièrement la représentation spatiale originale, la valeur de la correspondance spatiale correspond alors au rapport entre l’aire de la géométrie transformée et l’aire de la représentation spatiale originale. Cas particulier : si la représentation spatiale originale est un point et que la géométrie fournie n’est pas un point, la correspondance spatiale est alors indéfinie."
 
 #. type: Plain text
 #: 500.en.adoc:38
@@ -1458,18 +1458,18 @@ msgstr "En ce qui a trait à la généralisation des données, l’ajustement sp
 #. type: Plain text
 #: 500.en.adoc:41
 msgid "Spatial Fit = Generalized area/True area"
-msgstr "Ajustement spatiale = Superficie généralisée / Superficie réelle"
+msgstr "Ajustement spatial = Superficie généralisée / Superficie réelle"
 
 #. type: Plain text
 #: 500.en.adoc:43
 msgid "An example of its applicability is where a georeference with an uncertainty radius of 1 km (using a point radius method (<<wgh,Wieczorek et al. 2004>>)) is made available using a 10 km² grid (which completely covers the uncertainty). In this case the <<spatial-fit,Spatial Fit>> would be greater than 1 as it represents an area greater than the real uncertainty (as shown in <<figure-02,Figure 2>>)."
-msgstr "Un exemple de son applicabilité est lorsqu'un géoréférencement avec un rayon d'incertitude de 1 km (en utilisant une méthode de rayon ponctuel (<<wgh, Wieczorek et al. 2004>>)) est rendu disponible à l'aide d'une grille de 10 km² (qui couvre complètement l'incertitude). Dans ce cas, le <<spatial-fit,ajustement spatial>> serait supérieur à 1 car il représente une zone supérieure à l'incertitude réelle (comme le montre la <<figure-02, figure 2>>)."
+msgstr "Un exemple de son applicabilité est lorsqu'un géoréférencement avec un rayon d'incertitude de 1 km (en utilisant une méthode de rayon ponctuel (<<wgh, Wieczorek et al. 2004>>)) est rendu disponible à l'aide d'une grille de 10 km² (qui couvre complètement l'incertitude). Dans ce cas, l' <<spatial-fit,ajustement spatial>> serait supérieur à 1 car il représente une zone supérieure à l'incertitude réelle (comme le montre la <<figure-02, figure 2>>)."
 
 #. type: Block title
 #: 500.en.adoc:45
 #, no-wrap
 msgid "Example of calculating Spatial Fit for a collection with an uncertainty radius of 1 km (red circle), and which is distributed using a 10 km² grid (blue). Spatial Fit = 31.8."
-msgstr "Exemple de calcul de l’ajustement spatiale pour une collection ayant un rayon d’incertitude de 1 km (cercle rouge) et répartie selon une grille de 10 km² (bleue). Ajustement spatiale = 31,8."
+msgstr "Exemple de calcul de l’ajustement spatial pour une collection ayant un rayon d’incertitude de 1 km (cercle rouge) et répartie selon une grille de 10 km² (bleue). Ajustement spatial = 31,8."
 
 #. type: Target for macro image
 #: 500.en.adoc:46
@@ -1517,7 +1517,7 @@ msgstr "Mises en œuvre"
 #. type: Plain text
 #: 700.en.adoc:4
 msgid "Since the publication of the _Guide_ (https://doi.org/10.15468/doc-b02j-gt10[Chapman and Grafton 2008^]), several countries, state and local jurisdictions have developed their own sensitive taxa data policies. Jurisdictions often have individual circumstances (legal, ethical, practical, etc.) that may dictate the way their own policies need to be implemented. In developing your own policies, in addition to relying on this document, you may wish to look at those jurisdictional policies. I would caution, however, in diverting too far away from the criteria and principles laid out in this document, due to the complications that may arise in sharing data, especially through aggregating and publishing initiatives such as GBIF. The main purpose of this document is to encourage the adoption and use of standardized methodologies. Most of the jurisdictional documents will, of necessity, go further than this document which is only based around generalization. This document does not go into other aspects such as the privacy of individuals, licensing, etc. Any derived works should be made publicly accessible and clearly lay out the policies with respect to the publication and sharing of data. Where policies differ to those documented here, those differences should be noted along with explanations as to the reasons for differing."
-msgstr "Depuis la publication du _Guide_ (https://doi.org/10.15468/doc-b02j-gt10[Chapman et Grafton 2008^]), plusieurs pays, États et administrations locales ont élaboré leurs propres politiques concernant les données sur les taxons sensibles. Ces administrations font souvent face à des situations particulières (d’ordre juridique, éthique, pratique, etc.) qui peuvent dicter la manière dont leurs politiques doivent être mises en œuvre. Lorsque vous élaborerez vos propres politiques, vous pourriez, en plus de vous appuyer sur le présent document, examiner celles adoptées par ces administrations. Je vous conseille toutefois de faire preuve de prudence si vous vous éloignez trop des critères et des principes énoncés ici, car cela pourrait entraîner des complications lors du partage des données, notamment dans le cadre d’initiatives d’agrégation et de publication telles que le GBIF. L’objectif principal de ce document est d’encourager l’adoption et l’utilisation de méthodologies normalisées. La plupart des politiques adoptées par les administrations vont, par nécessité, plus loin que le présent document, qui repose essentiellement sur une approche de généralisation. Ce document n’aborde pas d’autres aspects, comme la protection des renseignements personnels ou les questions de licences. Toute œuvre dérivée devrait être rendue accessible au public et exposer clairement les politiques en matière de publication et de partage des données. Lorsque des politiques diffèrent de celles présentées ici, ces divergences doivent être signalées, accompagnées d’une explication des raisons qui les justifient."
+msgstr "Depuis la publication du _Guide_ (https://doi.org/10.15468/doc-b02j-gt10[Chapman et Grafton 2008^]), plusieurs pays, États et administrations locales ont élaboré leurs propres politiques concernant les données sur les taxons sensibles. Ces administrations font souvent face à des situations particulières (d’ordre juridique, éthique, pratique, etc.) qui peuvent dicter la manière dont leurs politiques doivent être mises en œuvre. Lorsque vous élaborerez vos propres politiques, vous pouvez choisir, en plus de vous appuyer sur le présent document, d'examiner celles adoptées par ces administrations. Je vous conseille toutefois de faire preuve de prudence si vous vous éloignez trop des critères et des principes énoncés ici, car cela pourrait entraîner des complications lors du partage des données, notamment dans le cadre d’initiatives d’agrégation et de publication telles que le GBIF. L’objectif principal de ce document est d’encourager l’adoption et l’utilisation de méthodologies normalisées. La plupart des politiques adoptées par les administrations vont, par nécessité, plus loin que le présent document qui repose essentiellement sur une approche de généralisation. Ce document n’aborde pas d’autres aspects, comme la protection des renseignements personnels ou les questions de licences. Toute œuvre dérivée devrait être rendue accessible au public et exposer clairement les politiques en matière de publication et de partage des données. Lorsque des politiques diffèrent de celles présentées ici, ces divergences doivent être signalées et être accompagnées d’une explication justificative."
 
 #. type: Plain text
 #: 700.en.adoc:6
@@ -1528,7 +1528,7 @@ msgstr "Le *South African National Biodiversity Institute* (SANBI) a répertori�
 #: 700.en.adoc:8
 #, no-wrap
 msgid "*Data on population sizes* or numbers of a sensitive taxon or its populations that might influence the rarity value or commercial value of the taxon;\n"
-msgstr "*Données sur la taille des populations* ou les effectifs d’un taxon sensible, ou de ses populations, susceptibles d’influer sur la valeur liée à la rareté ou la valeur commerciale du taxon;\n"
+msgstr "*Données sur la taille des populations* ou les effectifs d’un taxon sensible, ou de ses populations, susceptibles d'influencer la valeur liée à la rareté ou la valeur commerciale du taxon;\n"
 
 #. type: Plain text
 #: 700.en.adoc:9
@@ -1596,7 +1596,7 @@ msgstr "aider les autorités étatiques et fédérales à s’acquitter de leurs
 #. type: Plain text
 #: 700.en.adoc:26
 msgid "assisting State and federal authorities with Australia’s international trade obligations"
-msgstr "aider les autorités des États et les autorités fédérales à l’égard des obligations de l’Australie en matière de commerce international"
+msgstr "aider les autorités des étatiques et fédérales à l’égard des obligations de l’Australie en matière de commerce international"
 
 #. type: Plain text
 #: 700.en.adoc:27
@@ -1606,7 +1606,7 @@ msgstr "contribuer au partage de données détenues en fiducie par un dépositai
 #. type: Plain text
 #: 700.en.adoc:28
 msgid "respect for the differences of approach to sensitive data in jurisdictions across Australia"
-msgstr "respect des différences d'approche à l'égard des données sensibles dans les juridictions de l'Australie"
+msgstr "respect des différences d'approche à l'égard des données sensibles dans les juridictions australiennes"
 
 #. type: Plain text
 #: 700.en.adoc:29
@@ -1621,7 +1621,7 @@ msgstr "Malheureusement, à ce jour, chaque État australien applique des politi
 #. type: Plain text
 #: 700.en.adoc:33
 msgid "The *Australian Department of the Environment* (https://www.environment.gov.au/system/files/resources/246e674a-feb1-4399-a678-be9f4b6a6800/files/sensitive-ecological-data-access-mgt-policy.pdf[Australian Government 2016^]) have adopted the levels of generalization as set out in this document and the policy document provides a number of well worked examples. The policy includes some additional guiding principles including:"
-msgstr "Le ministère de l’Environnement de l’Australie (https://www.environment.gov.au/system/files/resources/246e674a-feb1-4399-a678-be9f4b6a6800/files/sensitive-ecological-data-access-mgt-policy.pdf[Gouvernement australien 2016^]) a adopté les niveaux de généralisation présentés dans le présent document; le document de politique fournit par ailleurs plusieurs exemples détaillés. La politique énonce des principes directeurs supplémentaires, notamment :"
+msgstr "Le ministère de l’Environnement australien (https://www.environment.gov.au/system/files/resources/246e674a-feb1-4399-a678-be9f4b6a6800/files/sensitive-ecological-data-access-mgt-policy.pdf[Gouvernement australien 2016^]) a adopté les niveaux de généralisation présentés dans le présent document; le document de politique fournit par ailleurs plusieurs exemples détaillés. Ce document contient en outre des principes directeurs supplémentaires, notamment :"
 
 #. type: Plain text
 #: 700.en.adoc:35
@@ -1662,12 +1662,12 @@ msgstr "*Examen périodique* : Les responsables des données devraient effectuer
 #. type: Plain text
 #: 700.en.adoc:42
 msgid "One principle that is emphasized by the policy is that if data on the identified sensitivities (e.g. location) is already publicly available, then it is unlikely that data can be considered sensitive."
-msgstr "Un principe mis en avant par la politique est que, si des données relatives aux sensibilités relevées (p. ex. l’emplacement) sont déjà accessibles au public, il est peu probable que ces données puissent être considérées comme sensibles."
+msgstr "Un principe mis en avant par la politique est que, si des données relatives aux sensibilités identifiées (p. ex. l’emplacement) sont déjà accessibles au public, il est peu probable que ces données puissent être considérées comme sensibles."
 
 #. type: Plain text
 #: 700.en.adoc:44
 msgid "The *New South Wales Office of Environment and Heritage* (https://www.environment.nsw.gov.au/resources/nature/SensitiveSpeciesPolicyDEC09.pdf[DECCW 2007^], https://www.environment.nsw.gov.au/topics/animals-and-plants/wildlife-management/wildlife-policies-and-guidelines/sensitive-species-data[OEH 2019a^]) notes that “some threatened species are very sensitive to disturbance and exploitation. Information about the location of these species is considered ‘sensitive’ and OEH will not provide it to third parties, with some limited exceptions. Precise locational information about sensitive species is exempt from freedom of information requests.” Their sensitive data policy has three categorized levels:"
-msgstr "Le *New South Wales Office of Environment and Heritage* (https://www.environment.nsw.gov.au/resources/nature/SensitiveSpeciesPolicyDEC09.pdf[DECCW 2007^], https://www.environment.nsw.gov.au/topics/animals-and-plants/wildlife-management/wildlife-policies-and-guidelines/sensitive-species-data[OEH 2019a^]) souligne que « certaines espèces menacées sont très sensibles aux perturbations et à l’exploitation. Les renseignements concernant l’emplacement de ces espèces sont considérés comme « sensibles » et l’OEH ne les communique pas à des tiers, sauf dans des cas très limités. Les données précises sur la localisation des espèces sensibles sont soustraites aux demandes d’accès à l’information. » Sa politique relative aux données sensibles prévoit trois niveaux de classification :"
+msgstr "Le *New South Wales Office of Environment and Heritage* (https://www.environment.nsw.gov.au/resources/nature/SensitiveSpeciesPolicyDEC09.pdf[DECCW 2007^], https://www.environment.nsw.gov.au/topics/animals-and-plants/wildlife-management/wildlife-policies-and-guidelines/sensitive-species-data[OEH 2019a^]) souligne que « certaines espèces menacées sont très sensibles aux perturbations et à l’exploitation. Les renseignements concernant l’emplacement de ces espèces sont considérés comme « sensibles » et l’OEH ne les communique pas à des tiers, sauf dans des cas très limités. Les données précises sur la localisation des espèces sensibles sont exemptées des obligations de divulgation dans le cadre des demandes d’accès à l’information. » Sa politique relative aux données sensibles prévoit trois niveaux de classification :"
 
 #. type: delimited block _
 #: 700.en.adoc:48
@@ -1708,7 +1708,7 @@ msgstr "*Catégorie 2* :\n"
 #: 700.en.adoc:60
 #, no-wrap
 msgid "records denatured to 0.1° (~10 km) for public web applications\n"
-msgstr "données dont la précision a été réduite à 0,1° (~10 km) pour les applications Web publiques\n"
+msgstr "données dont la précision a été réduite à 0,1° (~10 km) pour les applications Internet publiques\n"
 
 #. type: Plain text
 #: 700.en.adoc:61
@@ -1726,7 +1726,7 @@ msgstr "*Catégorie 3* : \n"
 #: 700.en.adoc:63
 #, no-wrap
 msgid "records denatured to 0.01° (~10 km) for public web applications\n"
-msgstr "données dénaturées à 0,01° (~1 km) pour les applications Web publiques\n"
+msgstr "données dénaturées à 0,01° (~1 km) pour les applications Internet publiques\n"
 
 #. type: Plain text
 #: 700.en.adoc:64
@@ -1737,7 +1737,7 @@ msgstr "dossiers fournis « tels quels » aux clients titulaires d’une licence
 #. type: Plain text
 #: 700.en.adoc:66
 msgid "A list of sensitive species, the category of sensitivity, and the reasons why they are regarded as sensitive is maintained and published on the agency’s website (https://www.environment.nsw.gov.au/topics/animals-and-plants/wildlife-management/wildlife-policies-and-guidelines/sensitive-species-data[OEH 2019a])."
-msgstr "Une liste des espèces sensibles, précisant leur catégorie de sensibilité ainsi que les raisons pour lesquelles elles sont considérées comme telles, est tenue à jour et publiée sur le site Web de l’organisme (https://www.environment.nsw.gov.au/topics/animals-and-plants/wildlife-management/wildlife-policies-and-guidelines/sensitive-species-data[OEH 2019a])."
+msgstr "Une liste des espèces sensibles, précisant leur catégorie de sensibilité ainsi que les raisons pour lesquelles elles sont considérées comme telles, est tenue à jour et publiée sur le site Internet de l’organisme (https://www.environment.nsw.gov.au/topics/animals-and-plants/wildlife-management/wildlife-policies-and-guidelines/sensitive-species-data[OEH 2019a])."
 
 #. type: Plain text
 #: 700.en.adoc:68
@@ -1778,7 +1778,7 @@ msgstr "Amateurs de faune adoptant un comportement intrusif, particulièrement e
 #. type: Plain text
 #: 700.en.adoc:77
 msgid "Trespassing/accessing private property or indigenous protected areas without a permit."
-msgstr "S’introduire sur une propriété privée ou dans des aires autochtones protégées sans permis."
+msgstr "Violation du droit de propriété/accés à une propriété privée ou à des aires autochtones protégées sans permis."
 
 #. type: Plain text
 #: 700.en.adoc:79
@@ -1788,7 +1788,7 @@ msgstr "Le *US Forest Service* (Service des forêts des États-Unis) a mis en pl
 #. type: Plain text
 #: 700.en.adoc:81
 msgid "No specific mention is made of different categories, or of generalizing location information for the public. However, according to https://doi.org/10.1371/journal.pbio.1001634[Hartter et al. (2013)^], the US Forest Service seeks to protect research sites by not disclosing geospatial references along with its data."
-msgstr "Il n’est pas fait mention explicite de différentes catégories, ni de la généralisation des données de localisation destinées au public. Toutefois, selon https://doi.org/10.1371/journal.pbio.1001634[Hartter et al. (2013)^], le Service des forêts des États-Unis cherche à protéger les sites de recherche en ne divulguant pas les références géospatiales avec ses données."
+msgstr "Il n’est pas fait mention explicite de différentes catégories, ni de la généralisation des données de localisation destinées au public. Toutefois, selon https://doi.org/10.1371/journal.pbio.1001634[Hartter et al. (2013)^], le Service des forêts des États-Unis cherche à protéger les sites de recherche en ne divulguant pas leurs références géospatiales avec leurs données."
 
 #. type: Plain text
 #: 700.en.adoc:83
@@ -1806,7 +1806,7 @@ msgstr "*Protection des ressources naturelles* : l’utilisation de l’informat
 #. type: Plain text
 #: 700.en.adoc:89
 msgid "The document recommends that as Canada is a member of GBIF, Canadian organizations, should incorporate the _Guide to Best Practices for Generalising Sensitive Species Occurrence Data_ (https://doi.org/10.15468/doc-b02j-gt10[Chapman and Grafton 2008^]) when assessing their environmental datasets. Without mentioning specific generalization levels, the document does site the categories of generalization in this and the previous Guide."
-msgstr "Le document recommande, étant donné que le Canada est membre du GBIF, que les organisations canadiennes intègrent le _Guide to Best Practices for Generalising Sensitive Species Occurrence Data_ (https://doi.org/10.15468/doc-b02j-gt10[Chapman et Grafton 2008^]) lorsqu’elles évaluent leurs ensembles de données environnementales. Sans préciser de niveaux de généralisation particuliers, le document mentionne tout de même les catégories de généralisation présentées dans ce guide ainsi que dans le précédent."
+msgstr "Etant donné que le Canada est membre du GBIF, le document recommande que les organisations canadiennes intègrent le _Guide to Best Practices for Generalising Sensitive Species Occurrence Data_ (https://doi.org/10.15468/doc-b02j-gt10[Chapman et Grafton 2008^]) lorsqu’elles évaluent leurs ensembles de données environnementales. Sans préciser de niveaux de généralisation particuliers, le document mentionne tout de même les catégories de généralisation présentées dans ce guide ainsi que dans le précédent."
 
 #. type: Plain text
 #: 700.en.adoc:91
@@ -1827,7 +1827,7 @@ msgstr "« iDigBio accepte toutes les données qu’elle reçoit par l’entrem
 #. type: quote
 #: 700.en.adoc:96
 msgid "In many cases, decisions on whether to release data to the public is done on a project to project basis. For example, https://doi.org/10.11646/zootaxa.2393.1.5[Fong and Qiao (2010)^] describe a project to map locations of an endangered species of turtle in China and argue that while this location data is valuable to researchers, it should not be made publicly available due to concerns about the safety of the animals."
-msgstr "Dans bien des cas, la décision de rendre des données accessibles au public est prise au cas par cas, selon le projet. Par exemple, https://doi.org/10.11646/zootaxa.2393.1.5[Fong et Qiao (2010)^] décrivent un projet visant à cartographier les lieux où se trouve une espèce de tortue en voie de disparition en Chine; ils soutiennent que, bien que ces données de localisation soient précieuses pour les chercheurs, elles ne devraient pas être rendues publiques, par souci pour la sécurité des animaux."
+msgstr "Dans bien des cas, la décision de rendre des données accessibles au public est prise au cas par cas, selon le projet. Par exemple, https://doi.org/10.11646/zootaxa.2393.1.5[Fong et Qiao (2010)^] décrivent un projet visant à cartographier les lieux où se trouve une espèce de tortue en voie de disparition en Chine; ils soutiennent que, bien que ces données de localisation soient précieuses pour les chercheurs, elles ne devraient pas être rendues publiques, pour la sécurité des animaux."
 
 #. type: Title ==
 #: afterword.en.adoc:1
@@ -1844,7 +1844,7 @@ msgstr "Dénombrement des taxons sensibles"
 #. type: Plain text
 #: afterword.en.adoc:6
 msgid "Data is already distributed around the globe through duplicate specimens, etc., and although data may be restricted from some institutions, others holding duplicates may be releasing the same information. This may be through ignorance of what may be regarded as sensitive in the home ranges of the taxon concerned as no universal list of what is regarded as ‘sensitive’ is currently available. Difficulties are compounded by the fact that a taxon may be sensitive in one area, but not in another (and indeed may even be an invasive weed or pest species in the second location). If identical data is publicly available through other sources, it cannot be considered sensitive (https://www.environment.gov.au/system/files/resources/246e674a-feb1-4399-a678-be9f4b6a6800/files/sensitive-ecological-data-access-mgt-policy.pdf[Australian Government 2016^])."
-msgstr "Les données sont déjà diffusées à l’échelle mondiale, notamment par l’entremise de spécimens en double; ainsi, bien que l’accès à certaines données puisse être restreint auprès de certains établissements, d’autres détenant des doublons pourraient rendre ces mêmes renseignements accessibles. Cela peut résulter d’une méconnaissance de ce qui est considéré comme « sensible » dans les aires de répartition du taxon concerné, puisqu’il n’existe actuellement aucune liste universelle définissant ce qui est jugé « sensible ». La situation est d’autant plus complexe qu’un taxon peut être considéré comme sensible dans une région, mais pas dans une autre (il peut même s’agir d’une plante envahissante ou d’une espèce nuisible dans cette seconde région). Si des données identiques sont accessibles au public par d’autres sources, elles ne peuvent être considérées comme sensibles (https://www.environment.gov.au/system/files/resources/246e674a-feb1-4399-a678-be9f4b6a6800/files/sensitive-ecological-data-access-mgt-policy.pdf[Gouvernement australien 2016^])."
+msgstr "Les données sont déjà diffusées à l’échelle mondiale, notamment via le partage de spécimens en double exemplaires; ainsi, bien que l’accès à certaines données puisse être restreint par certaines institutions, d’autres détenant des doublons pourraient rendre ces mêmes renseignements accessibles. Cela peut résulter d’une méconnaissance de ce qui est considéré comme « sensible » dans les aires de répartition du taxon concerné, puisqu’il n’existe actuellement aucune liste universelle définissant ce qui est jugé « sensible ». La situation est d’autant plus complexe qu’un taxon peut être considéré comme sensible dans une région, mais pas dans une autre (il peut même s’agir d’une plante envahissante ou d’une espèce nuisible dans cette seconde région). Si des données identiques sont accessibles au public par d’autres sources, elles ne peuvent pas être considérées comme sensibles (https://www.environment.gov.au/system/files/resources/246e674a-feb1-4399-a678-be9f4b6a6800/files/sensitive-ecological-data-access-mgt-policy.pdf[Gouvernement australien 2016^])."
 
 #. type: Plain text
 #: afterword.en.adoc:8
@@ -1854,7 +1854,7 @@ msgstr "Pour ces raisons, il a été recommandé d’établir une liste de taxon
 #. type: Plain text
 #: afterword.en.adoc:10
 msgid "The list should be created using <<table-01,Criteria 1 and 2>> and scenarios in <<annex-01,Annex 1>> and include additional information, such as:"
-msgstr "La liste doit être établie à l’aide des <<table-01,critères 1 et 2>> et des scénarios figurant à l’<<annex-01,Annexe 1>>, et comprendre des renseignements supplémentaires, notamment :"
+msgstr "La liste doit être établie à l’aide des <<table-01,critères 1 et 2>> et des scénarios figurant en<<annex-01,Annexe 1>>, et inclure des renseignements supplémentaires, notamment :"
 
 #. type: Plain text
 #: afterword.en.adoc:12
@@ -1889,12 +1889,12 @@ msgstr "Date de révision"
 #. type: Plain text
 #: afterword.en.adoc:19
 msgid "Jurisdictions may also wish to maintain a similar list for their own purposes, and it is recommended that if they do so, they include the above information in all cases.  The advantages of making the information more broadly available is that it will alert other data custodians that your jurisdiction regards the taxon as potentially sensitive, and alert users that they should take the sensitivity into account when publishing the results of their analyses, etc."
-msgstr "Les administrations pourraient également souhaiter tenir une liste semblable pour leurs propres besoins; le cas échéant, il est recommandé d’y inclure, dans tous les exemples, les renseignements susmentionnés. L’avantage d’élargir l’accès à ces renseignements est que cela informera les autres dépositaires de données que votre administration considère le taxon comme potentiellement sensible, et avisera les utilisateurs de tenir compte de cette sensibilité lorsqu’ils publieront les résultats de leurs analyses, etc."
+msgstr "Les administrations pourraient également souhaiter maintenir une liste semblable pour leurs propres besoins. Dans ce cas, il est recommandé qu'elles y incluent systématiquement les informations mentionnées ci-dessus. L’avantage d’élargir l’accès à ces renseignements est que cela informera les autres dépositaires de données que votre administration considère le taxon comme potentiellement sensible, et avisera les utilisateurs de tenir compte de cette sensibilité lorsqu’ils publieront les résultats de leurs analyses, etc."
 
 #. type: Plain text
 #: afterword.en.adoc:21
 msgid "Any list of potential environmentally sensitive taxa should be regarded as a trigger only and any restrictions on the availability of actual data should be made on a case by case basis taking into account the listed criteria."
-msgstr "Toute liste de taxons potentiellement sensibles sur le plan environnemental ne devrait être considérée que comme un élément déclencheur; par ailleurs, toute restriction relative à l’accès aux données réelles devrait être déterminée au cas par cas, en tenant compte des critères établis."
+msgstr "Toute liste de taxons potentiellement sensibles sur le plan environnemental devrait être considérée seulement comme un élément déclencheur; et toute restriction relative à l’accès aux données réelles devrait être décidée au cas par cas, en tenant compte des critères établis."
 
 #. type: Title ===
 #: afterword.en.adoc:22
@@ -1905,7 +1905,7 @@ msgstr "Recommandations relatives aux métadonnées"
 #. type: Plain text
 #: afterword.en.adoc:25
 msgid "A number of recommendations have been made to Biodiversity Information Standards (TDWG) for the inclusion of extra fields to the https://dwc.tdwg.org/terms/#location[Darwin Core Location Class^] (TDWG 2018). The recommendations included:"
-msgstr "Un certain nombre de recommandations ont été formulées auprès de Biodiversity Information Standards (TDWG) concernant l’ajout de champs supplémentaires à la classe « Location » du Darwin Core (https://dwc.tdwg.org/terms/#location[Darwin Core Location Class^]) (TDWG 2018). Ces recommandations comprenaient :"
+msgstr "Un certain nombre de recommandations ont été formulées auprès de Biodiversity Information Standards (TDWG) concernant l’ajout de champs supplémentaires à la classe « Location » du Darwin Core (https://dwc.tdwg.org/terms/#location[Darwin Core Location Class^]) (TDWG 2018). Ces recommandations comprennent :"
 
 #. type: Named 'caption' AttributeList argument for style 'caption'
 #: afterword.en.adoc:28
@@ -1917,7 +1917,7 @@ msgstr "Tableau 8. "
 #: afterword.en.adoc:29
 #, no-wrap
 msgid "Recommendations on extension to Darwin Core for Sensitive Taxa"
-msgstr "Recommandations concernant l'extension du noyau de Darwin aux taxons sensibles"
+msgstr "Recommandations concernant l'extension pour les taxons sensibles du Darwin Core"
 
 #. type: Table
 #: afterword.en.adoc:46
@@ -1931,7 +1931,7 @@ msgid "| Field | Comments\n\n"
 "a| The scale or the precision of the data made available via the Darwin Core record – may be done as coordinate precision, e.g.\n\n"
 msgstr "| Champ | Commentaires\n\n"
 "| dataSensitiveIndicator | Indicateur (O/N) précisant si l’observation est sensible.\n\n"
-"| dataSensitiveReason | La raison principale pour laquelle les données sont considérées comme sensibles. Le format suggéré est soit une liste de sélection dont les valeurs sont tirées des critères 1 à 4 ci-dessus, soit un champ texte regroupant les énoncés 1a à 4g associés à ces critères.\n\n"
+"| dataSensitiveReason | La raison principale pour laquelle les données sont considérées comme sensibles. Le format suggéré est soit une liste de sélection dont les valeurs sont issues des critères 1 à 4 ci-dessus, soit un champ texte regroupant les énoncés 1a à 4g associés à ces critères.\n\n"
 "| dataSensitiveComments | Renseignements supplémentaires en texte libre concernant la ou les raisons, ou la justification, ayant mené à déterminer la pertinence des critères pour cet enregistrement, tel que recommandé ci-dessus.\n\n"
 "| sensitiveDateForReview | Champ de date indiquant quand le caractère sensible de l’enregistrement devrait être réévalué. Ceci est particulièrement important lorsque la sensibilité est temporaire (p. ex. en attendant la publication des résultats).\n\n"
 "a| precisionDataProvided \n\n"
@@ -1983,7 +1983,7 @@ msgstr "4 = 0,0001 degré +\n"
 msgid "etc. +\n\n"
 "or maybe more free text – such as ‘1 minute’, ‘0.1 minute’, ‘1 second’ – depending on how data is stored.\n\n"
 msgstr "etc. +\n\n"
-"ou peut-être davantage de texte libre – comme « 1 minute », « 0,1 minute », « 1 seconde » – selon la façon dont les données sont stockées.\n\n"
+"ou, peut-être, davantage de texte libre – comme « 1 minute », « 0,1 minute », « 1 seconde » – selon la façon dont les données sont stockées.\n\n"
 
 #. type: Title ==
 #: glossary.en.adoc:2
@@ -2033,7 +2033,7 @@ msgstr "[[generalization]]généralisation"
 #. type: Plain text
 #: glossary.en.adoc:9
 msgid "refers here to any modifications carried out to source data to conceal sensitive content, typically by reducing the precision of the data (such as reporting at the level of a watershed, grid or county, citing just the nearest named place, or by deleting some parts of the data). In geographic terms it refers to the conversion of a geographic representation to one with less resolution and less information content; traditionally associated with a change in scale. Also referred elsewhere to as: _fuzzying_, _dummying-up_, etc."
-msgstr "désigne ici toute modification apportée aux données sources visant à dissimuler du contenu sensible, généralement par une réduction de la précision des données (p. ex. en effectuant des regroupements à l’échelle d’un bassin versant, d’une grille ou d’un comté, en indiquant seulement le lieu nommé le plus proche, ou en supprimant certaines parties des données). Dans un contexte géographique, cela renvoie à la conversion d’une représentation géographique en une autre offrant une résolution plus faible et une teneur en information réduite; ce processus est traditionnellement associé à un changement d’échelle. On utilise également d’autres termes pour désigner ce concept, notamment « _floutage_ », « _simplification_ », etc."
+msgstr "désigne ici toute modification apportée aux données sources visant à dissimuler des contenus sensibles, généralement par une réduction de la précision des données (p. ex. en effectuant des regroupements à l’échelle d’un bassin versant, d’une grille ou d’un comté, en indiquant seulement le lieu nommé le plus proche, ou en supprimant certaines parties des données). Dans un contexte géographique, cela renvoie à la conversion d’une représentation géographique en une autre offrant une résolution plus faible et une teneur en information réduite; ce processus est traditionnellement associé à un changement d’échelle. On utilise également d’autres termes pour désigner ce concept, notamment « _floutage_ », « _simplification_ », etc."
 
 #. type: Labeled list
 #: glossary.en.adoc:9
@@ -2044,7 +2044,7 @@ msgstr "[[geographic-coordinates]]coordonnées géographiques"
 #. type: Plain text
 #: glossary.en.adoc:10
 msgid "a measurement of a location on the earth's surface expressed in degrees of latitude and longitude."
-msgstr "une mesure d’un emplacement à la surface de la Terre, exprimée en degrés de latitude et de longitude."
+msgstr "une mesure d’un emplacement sur la surface de la Terre, exprimée en degrés de latitude et de longitude."
 
 #. type: Labeled list
 #: glossary.en.adoc:10
@@ -2088,7 +2088,7 @@ msgstr "[[record-level-metadata]]métadonnées au niveau de l’enregistrement"
 #. type: Plain text
 #: glossary.en.adoc:14
 msgid "refers to documentation at the level of a record rather than for a complete dataset. In this document it largely refers to documentation of the sensitivity status of the record (or the species of which it is a part) along with access constraints pertaining to the record and details of any generalization of the data."
-msgstr "désigne la documentation effectuée au niveau d’une donnée individuelle plutôt que pour un ensemble de données complet. Dans le présent document, il s’agit principalement de la documentation relative au statut de sensibilité de la donnée (ou de l’espèce à laquelle elle se rapporte), aux restrictions d’accès qui lui sont applicables, ainsi qu’aux détails concernant toute généralisation des données."
+msgstr "désigne la documentation effectuée au niveau d’une donnée individuelle plutôt que pour un jeu de données complet. Dans le présent document, il s’agit principalement de la documentation relative au statut de sensibilité de la donnée (ou de l’espèce à laquelle elle se rapporte), aux restrictions d’accès qui lui sont applicables, ainsi qu’aux détails concernant toute généralisation des données."
 
 #. type: Labeled list
 #: glossary.en.adoc:14
@@ -2126,7 +2126,7 @@ msgstr "Le document précédent (https://doi.org/10.15468/doc-b02j-gt10[Chapman 
 #. type: Plain text
 #: acknowledgements.en.adoc:6
 msgid "In addition, I would now like to thank John Wieczorek and Paula Zermoglio, for the on-going support and advice, as well as staff at the GBIF Secretariat, especially Laura Russell and Kyle Copas who oversaw the project."
-msgstr "De plus, je voudrais maintenant remercier John Wieczorek et Paula Zermoglio pour leur soutien et leurs conseils continus, ainsi que le personnel du Secrétariat du GBIF, en particulier Laura Russell et Kyle Copas qui ont supervisé le projet."
+msgstr "De plus, je voudrais remercier John Wieczorek et Paula Zermoglio pour leur soutien et leurs conseils, ainsi que le personnel du Secrétariat du GBIF, en particulier Laura Russell et Kyle Copas qui ont supervisé le projet."
 
 #. type: Title ==
 #: bibliography.en.adoc:2
@@ -2389,7 +2389,7 @@ msgstr "Annexe 1 : Scénarios utilisant les critères 1 et 2 comme déclencheurs
 #. type: Plain text
 #: annex-a.en.adoc:5
 msgid "The following sets of scenarios show how the criteria statements given in the Chapter on <<Determining sensitivity>> may be used to develop summary statements for documenting the reasons why a taxon may be regarded as sensitive. Summary statements should also include supporting rationale, such as specific types of harm, etc. For example, in scenario B, the full statement may read something like:"
-msgstr "Les séries de scénarios suivantes illustrent comment les énoncés de critères présentés au chapitre <<Détermination de la sensibilité>> peuvent servir à élaborer des énoncés sommaires justifiant pourquoi un taxon peut être considéré comme sensible. Ces énoncés sommaires devraient également inclure une justification à l’appui, telle que la mention de types de préjudices particuliers, etc. Par exemple, dans le scénario B, l’énoncé complet pourrait se lire comme suit :"
+msgstr "Les scénarios suivants illustrent comment les énoncés de critères présentés dans le chapitre <<Détermination de la sensibilité>> peuvent servir à élaborer des énoncés sommaires justifiant pourquoi un taxon peut être considéré comme sensible. Ces énoncés sommaires devraient également inclure une justification à l’appui, telle que la mention de types de préjudices particuliers, etc. Par exemple, dans le scénario B, l’énoncé complet pourrait se lire comme suit :"
 
 #. type: Plain text
 #: annex-a.en.adoc:8
@@ -2471,7 +2471,7 @@ msgstr "|*Scénario E*\n\n"
 "|1a : Le taxon est menacé par une activité humaine néfaste.\n\n"
 "|1c : Il existe des preuves établies de dommages réels causés au taxon.\n\n"
 "|1e : La disponibilité de données sur la biodiversité augmentera la probabilité que l’activité humaine néfaste se produise.\n\n"
-"|*Le taxon est exposé à des risques de dommages, des preuves viennent étayer ce constat, et la disponibilité des données influe sur sa présence.*\n\n"
+"|*Le taxon est exposé à des risques de dommages, des preuves viennent étayer ce constat, et la disponibilité des données a une influence sur la survenue de ce phénomène.*\n\n"
 
 #. type: Title ===
 #: annex-a.en.adoc:83
